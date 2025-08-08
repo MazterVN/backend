@@ -1,0 +1,62 @@
+query ListServiceTypes($datamanager: DatamanagerInput) {
+  listServiceTypes(datamanager: $datamanager) {
+    count
+    results {
+      id
+      value
+      insertedAt
+    }
+  }
+}
+
+mutation CreateRelatedServiceType($input: CreateRelatedServiceTypeInput!) {
+  createRelatedServiceType(input: $input) {
+    errors {
+      message
+      fields
+    }
+    result {
+      id
+      name
+      language
+      serviceTypes{
+        id
+        name
+        language
+      }
+    }
+  }
+}
+
+query EditServiceType($id: ID!) {
+  editServiceType(id: $id) {
+    id
+    name
+    language
+    serviceTypes {
+      id
+      name
+      language
+      languageValue
+    }
+  }
+}
+
+mutation UpdateRelatedServiceType($id: ID!, $input: UpdateRelatedServiceTypeInput!) {
+  updateRelatedServiceType(id: $id, input: $input) {
+    errors {
+      message
+      fields
+    }
+    result {
+      id
+      name
+      language
+      serviceTypes {
+        id
+        name
+        language
+      }
+    }
+  }
+}

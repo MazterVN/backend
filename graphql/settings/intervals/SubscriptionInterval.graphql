@@ -1,0 +1,32 @@
+query ListSubscriptionIntervals($datamanager: DatamanagerInput) {
+  listSubscriptionIntervals(datamanager: $datamanager) {
+    count
+    results {
+      id
+      day
+      mode
+    }
+  }
+}
+
+mutation CreateUpsertSubscriptionInterval($input: CreateUpsertSubscriptionIntervalInput!) {
+  createUpsertSubscriptionInterval(input: $input) {
+    errors {
+      fields
+      message
+    }
+    result {
+      id
+      day
+      mode
+    }
+  }
+}
+
+query EditSubscriptionInterval($id: ID) {
+  editSubscriptionInterval(id: $id) {
+    id
+    day
+    mode
+  }
+}

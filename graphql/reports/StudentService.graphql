@@ -1,0 +1,23 @@
+query ScoreTemplatePreparationData(
+  $serviceDetailId: ID!
+  $gradeScoreTemplateId: ID!
+  $subjectGroupingId: ID!
+) {
+  scoreTemplatePreparationData(
+    serviceDetailId: $serviceDetailId
+    gradeScoreTemplateId: $gradeScoreTemplateId
+    subjectGroupingId: $subjectGroupingId
+  ) {
+    studentServices {
+      id
+      scoreMonthTemplates {
+        id
+      }
+      studentServiceScoreTemplateDetails {
+        id
+        studentServiceId
+        gradeScoreTemplateDetailId
+      }
+    }
+  }
+}

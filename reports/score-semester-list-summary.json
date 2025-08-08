@@ -1,0 +1,537 @@
+{
+  "isAnnual": true,
+  "name": "ប្រចាំឆ្នាំ",
+  "printAt": "2025-01-16T06:36:49Z",
+  "serviceDetail": {
+    "serviceNameKm": "5 ក1"
+  },
+  "studentServiceCount": 37,
+  "studentServiceDropOutCount": 3,
+  "studentServiceDropOutFemaleCount": 1,
+  "studentServiceFailedGpaCount": 4,
+  "studentServiceFailedGpaFemaleCount": 2,
+  "studentServiceFemaleCount": 13,
+  "studentServicePassedGpaCount": 33,
+  "studentServicePassedGpaFemaleCount": 11,
+  "studentServices": [
+    {
+      "annualAvgGpa": 8.30555555555555,
+      "annualGradeLevelName": "ល្អណាស់",
+      "annualRank": 1,
+      "id": "c3f6dee6-fe14-4eb6-8002-a4e01942feb7",
+      "monthlyAvgGpa": 8.069444444444445,
+      "semesterGpa": 8.541666666666666,
+      "student": {
+        "i18nGender": {
+          "nameKm": "ស្រី"
+        },
+        "name": "ហ៊ឹង គីមជូ"
+      }
+    },
+    {
+      "annualAvgGpa": 7.9201388888889,
+      "annualGradeLevelName": "ល្អ",
+      "annualRank": 2,
+      "id": "5f2cdad7-0607-4552-9009-6d37a7ca6fa3",
+      "monthlyAvgGpa": 7.736111111111112,
+      "semesterGpa": 8.104166666666666,
+      "student": {
+        "i18nGender": {
+          "nameKm": "ប្រុស"
+        },
+        "name": "គុណ សុខសិរីតារា"
+      }
+    },
+    {
+      "annualAvgGpa": 7.875,
+      "annualGradeLevelName": "ល្អ",
+      "annualRank": 3,
+      "id": "d95dbc8c-c835-4904-9be6-71488c780913",
+      "monthlyAvgGpa": 7.583333333333333,
+      "semesterGpa": 8.166666666666666,
+      "student": {
+        "i18nGender": {
+          "nameKm": "ស្រី"
+        },
+        "name": "ស៊ីម ម៉ីយី"
+      }
+    },
+    {
+      "annualAvgGpa": 7.86805555555555,
+      "annualGradeLevelName": "ល្អ",
+      "annualRank": 4,
+      "id": "26326d81-63e7-484d-acfd-e18e666fbc09",
+      "monthlyAvgGpa": 7.527777777777778,
+      "semesterGpa": 8.208333333333332,
+      "student": {
+        "i18nGender": {
+          "nameKm": "ស្រី"
+        },
+        "name": "ស្រ៊ិន សុវណ្ណបញ្ញា"
+      }
+    },
+    {
+      "annualAvgGpa": 7.85520833333335,
+      "annualGradeLevelName": "ល្អ",
+      "annualRank": 5,
+      "id": "a7c63c62-ee76-43e1-a264-5b51f5cd678e",
+      "monthlyAvgGpa": 7.458333333333333,
+      "semesterGpa": 8.252083333333333,
+      "student": {
+        "i18nGender": {
+          "nameKm": "ស្រី"
+        },
+        "name": "ឆាយ សៀវមាន"
+      }
+    },
+    {
+      "annualAvgGpa": 7.7951388888889,
+      "annualGradeLevelName": "ល្អ",
+      "annualRank": 6,
+      "id": "6585de3e-0fff-42c5-a701-bfc73d9f02fd",
+      "monthlyAvgGpa": 7.548611111111111,
+      "semesterGpa": 8.041666666666668,
+      "student": {
+        "i18nGender": {
+          "nameKm": "ប្រុស"
+        },
+        "name": "ឈួន សុវិន័យ"
+      }
+    },
+    {
+      "annualAvgGpa": 7.7534722222222,
+      "annualGradeLevelName": "ល្អ",
+      "annualRank": 7,
+      "id": "ea93f581-e7d1-4da5-bcde-620e092e1ef6",
+      "monthlyAvgGpa": 7.402777777777778,
+      "semesterGpa": 8.104166666666666,
+      "student": {
+        "i18nGender": {
+          "nameKm": "ស្រី"
+        },
+        "name": "រិទ្ធ ទិត្យនីតា"
+      }
+    },
+    {
+      "annualAvgGpa": 7.6388888888889,
+      "annualGradeLevelName": "ល្អ",
+      "annualRank": 8,
+      "id": "caa5505b-a60a-40fa-b6b4-10cdb124cf7e",
+      "monthlyAvgGpa": 7.194444444444444,
+      "semesterGpa": 8.083333333333334,
+      "student": {
+        "i18nGender": {
+          "nameKm": "ប្រុស"
+        },
+        "name": "លី ឆាយតិច"
+      }
+    },
+    {
+      "annualAvgGpa": 7.58680555555555,
+      "annualGradeLevelName": "ល្អ",
+      "annualRank": 9,
+      "id": "235c0b1d-b792-4fbe-88ed-897bebb13078",
+      "monthlyAvgGpa": 7.340277777777778,
+      "semesterGpa": 7.833333333333333,
+      "student": {
+        "i18nGender": {
+          "nameKm": "ស្រី"
+        },
+        "name": "សាន សៀវម៉ី"
+      }
+    },
+    {
+      "annualAvgGpa": 7.4201388888889,
+      "annualGradeLevelName": "ល្អ",
+      "annualRank": 10,
+      "id": "6a16bf0e-ed4a-47ad-89c4-36dca68db7a5",
+      "monthlyAvgGpa": 7.340277777777778,
+      "semesterGpa": 7.5,
+      "student": {
+        "i18nGender": {
+          "nameKm": "ប្រុស"
+        },
+        "name": "ថេង នីហេង"
+      }
+    },
+    {
+      "annualAvgGpa": 7.3090277777778,
+      "annualGradeLevelName": "ល្អ",
+      "annualRank": 11,
+      "id": "a3d6bb75-8274-4989-8f4a-2f31c0613610",
+      "monthlyAvgGpa": 6.909722222222221,
+      "semesterGpa": 7.708333333333334,
+      "student": {
+        "i18nGender": {
+          "nameKm": "ស្រី"
+        },
+        "name": "មុំ បុល្លិកា"
+      }
+    },
+    {
+      "annualAvgGpa": 7.1875,
+      "annualGradeLevelName": "ល្អ",
+      "annualRank": 12,
+      "id": "30bcb662-5f7d-47db-ac00-ac3f091a6b6b",
+      "monthlyAvgGpa": 7.229166666666665,
+      "semesterGpa": 7.145833333333334,
+      "student": {
+        "i18nGender": {
+          "nameKm": "ស្រី"
+        },
+        "name": "អេង ស៊ូអ៊ី"
+      }
+    },
+    {
+      "annualAvgGpa": 7.18055555555555,
+      "annualGradeLevelName": "ល្អ",
+      "annualRank": 13,
+      "id": "4457b03c-b806-4e9b-8f61-8d769b80286f",
+      "monthlyAvgGpa": 6.736111111111111,
+      "semesterGpa": 7.625,
+      "student": {
+        "i18nGender": {
+          "nameKm": "ប្រុស"
+        },
+        "name": "អាង សុធា"
+      }
+    },
+    {
+      "annualAvgGpa": 6.9548611111111,
+      "annualGradeLevelName": "ល្អបង្គួរ",
+      "annualRank": 14,
+      "id": "5d4d3a64-a37b-4587-9131-c0eb9ccca9c1",
+      "monthlyAvgGpa": 6.534722222222221,
+      "semesterGpa": 7.375,
+      "student": {
+        "i18nGender": {
+          "nameKm": "ប្រុស"
+        },
+        "name": "ហាក់ លាងហុង"
+      }
+    },
+    {
+      "annualAvgGpa": 6.89930555555555,
+      "annualGradeLevelName": "ល្អបង្គួរ",
+      "annualRank": 15,
+      "id": "94e5eb24-1fdc-4b27-bd3f-0e147fe775a4",
+      "monthlyAvgGpa": 6.569444444444444,
+      "semesterGpa": 7.229166666666666,
+      "student": {
+        "i18nGender": {
+          "nameKm": "ប្រុស"
+        },
+        "name": "រិទ្ធ ម៉េងលាភ"
+      }
+    },
+    {
+      "annualAvgGpa": 6.85416666666665,
+      "annualGradeLevelName": "ល្អបង្គួរ",
+      "annualRank": 16,
+      "id": "618b8c01-6806-43f2-ab15-067737cda725",
+      "monthlyAvgGpa": 6.583333333333333,
+      "semesterGpa": 7.125,
+      "student": {
+        "i18nGender": {
+          "nameKm": "ស្រី"
+        },
+        "name": "ហេង វុឌ្ឍវឌ្ឍនា"
+      }
+    },
+    {
+      "annualAvgGpa": 6.8298611111111,
+      "annualGradeLevelName": "ល្អបង្គួរ",
+      "annualRank": 17,
+      "id": "5f61120d-efd8-497b-95f6-fb8fa29a67d7",
+      "monthlyAvgGpa": 6.451388888888889,
+      "semesterGpa": 7.208333333333333,
+      "student": {
+        "i18nGender": {
+          "nameKm": "ស្រី"
+        },
+        "name": "អ៊ឹង ហ្គិចហ៊ួយ"
+      }
+    },
+    {
+      "annualAvgGpa": 6.7951388888889,
+      "annualGradeLevelName": "ល្អបង្គួរ",
+      "annualRank": 18,
+      "id": "567048c1-b732-4400-9c42-44cf90019348",
+      "monthlyAvgGpa": 6.548611111111112,
+      "semesterGpa": 7.041666666666667,
+      "student": {
+        "i18nGender": {
+          "nameKm": "ប្រុស"
+        },
+        "name": "ធា សុកាន"
+      }
+    },
+    {
+      "annualAvgGpa": 6.79166666666665,
+      "annualGradeLevelName": "ល្អបង្គួរ",
+      "annualRank": 19,
+      "id": "3763e710-7b05-4b17-b580-41b448688eda",
+      "monthlyAvgGpa": 6.687499999999999,
+      "semesterGpa": 6.895833333333333,
+      "student": {
+        "i18nGender": {
+          "nameKm": "ប្រុស"
+        },
+        "name": "ហេង វុឌ្ឍីស័ក្ត"
+      }
+    },
+    {
+      "annualAvgGpa": 6.69444444444445,
+      "annualGradeLevelName": "ល្អបង្គួរ",
+      "annualRank": 20,
+      "id": "2263c425-0c9b-45fd-a416-84b079821f7f",
+      "monthlyAvgGpa": 6.576388888888889,
+      "semesterGpa": 6.8125,
+      "student": {
+        "i18nGender": {
+          "nameKm": "ប្រុស"
+        },
+        "name": "ឧត្តម បញ្ញាស័ក្ត"
+      }
+    },
+    {
+      "annualAvgGpa": 6.6215277777778,
+      "annualGradeLevelName": "ល្អបង្គួរ",
+      "annualRank": 21,
+      "id": "5a7855b9-9548-4f91-8ecd-95339c6d97c9",
+      "monthlyAvgGpa": 6.326388888888888,
+      "semesterGpa": 6.916666666666666,
+      "student": {
+        "i18nGender": {
+          "nameKm": "ប្រុស"
+        },
+        "name": "ហ៊ិន ម៉ានី"
+      }
+    },
+    {
+      "annualAvgGpa": 6.4409722222222,
+      "annualGradeLevelName": "ល្អបង្គួរ",
+      "annualRank": 22,
+      "id": "f7eb582a-e56d-49ea-a2df-87113e0aeea2",
+      "monthlyAvgGpa": 6.611111111111112,
+      "semesterGpa": 6.270833333333333,
+      "student": {
+        "i18nGender": {
+          "nameKm": "ប្រុស"
+        },
+        "name": "ផាណា ដូជីន"
+      }
+    },
+    {
+      "annualAvgGpa": 6.39930555555555,
+      "annualGradeLevelName": "ល្អបង្គួរ",
+      "annualRank": 23,
+      "id": "e4467184-4a3d-4fe6-ace1-ffec8f449f67",
+      "monthlyAvgGpa": 6.361111111111112,
+      "semesterGpa": 6.4375,
+      "student": {
+        "i18nGender": {
+          "nameKm": "ប្រុស"
+        },
+        "name": "កើយ គីមឈុន"
+      }
+    },
+    {
+      "annualAvgGpa": 6.2222222222222,
+      "annualGradeLevelName": "ល្អបង្គួរ",
+      "annualRank": 24,
+      "id": "fc5c435f-6ed6-47e7-9afc-7feec91f4b06",
+      "monthlyAvgGpa": 6.215277777777778,
+      "semesterGpa": 6.229166666666667,
+      "student": {
+        "i18nGender": {
+          "nameKm": "ស្រី"
+        },
+        "name": "ភ័ក្រ កាកា"
+      }
+    },
+    {
+      "annualAvgGpa": 6.19444444444445,
+      "annualGradeLevelName": "ល្អបង្គួរ",
+      "annualRank": 25,
+      "id": "e5c9b7ef-b2ef-41bb-9f5c-31e0d4ea8d9a",
+      "monthlyAvgGpa": 6.097222222222221,
+      "semesterGpa": 6.291666666666666,
+      "student": {
+        "i18nGender": {
+          "nameKm": "ប្រុស"
+        },
+        "name": "ខន សុខេម"
+      }
+    },
+    {
+      "annualAvgGpa": 6.1284722222222,
+      "annualGradeLevelName": "ល្អបង្គួរ",
+      "annualRank": 26,
+      "id": "71694c1a-4aad-4e09-aeeb-53ded7b6e52e",
+      "monthlyAvgGpa": 5.61111111111111,
+      "semesterGpa": 6.645833333333333,
+      "student": {
+        "i18nGender": {
+          "nameKm": "ប្រុស"
+        },
+        "name": "ថុល ឈៀវម៉េង"
+      }
+    },
+    {
+      "annualAvgGpa": 6.0590277777778,
+      "annualGradeLevelName": "ល្អបង្គួរ",
+      "annualRank": 27,
+      "id": "3e5c7f66-b66e-493b-8bcb-2d9b11349db6",
+      "monthlyAvgGpa": 6.034722222222222,
+      "semesterGpa": 6.083333333333333,
+      "student": {
+        "i18nGender": {
+          "nameKm": "ប្រុស"
+        },
+        "name": "ផាត់ គីមតេង"
+      }
+    },
+    {
+      "annualAvgGpa": 5.8090277777778,
+      "annualGradeLevelName": "មធ្យម",
+      "annualRank": 28,
+      "id": "ab1d790e-f8be-4cb6-a33d-41f61a4f1a43",
+      "monthlyAvgGpa": 5.493055555555556,
+      "semesterGpa": 6.125,
+      "student": {
+        "i18nGender": {
+          "nameKm": "ប្រុស"
+        },
+        "name": "លី យៀកឆែ"
+      }
+    },
+    {
+      "annualAvgGpa": 5.70833333333335,
+      "annualGradeLevelName": "មធ្យម",
+      "annualRank": 29,
+      "id": "90102487-2845-4aed-80bf-0ab0680dd283",
+      "monthlyAvgGpa": 5.416666666666667,
+      "semesterGpa": 6,
+      "student": {
+        "i18nGender": {
+          "nameKm": "ប្រុស"
+        },
+        "name": "កាន់ តុលា"
+      }
+    },
+    {
+      "annualAvgGpa": 5.6597222222222,
+      "annualGradeLevelName": "មធ្យម",
+      "annualRank": 30,
+      "id": "9a471191-b2d7-463e-b832-7457b61f4882",
+      "monthlyAvgGpa": 5.548611111111111,
+      "semesterGpa": 5.770833333333333,
+      "student": {
+        "i18nGender": {
+          "nameKm": "ប្រុស"
+        },
+        "name": "ទូច ជីម៉េង"
+      }
+    },
+    {
+      "annualAvgGpa": 5.4201388888889,
+      "annualGradeLevelName": "មធ្យម",
+      "annualRank": 31,
+      "id": "c0012422-c2b8-41f3-a1e2-66436636e37a",
+      "monthlyAvgGpa": 5.194444444444445,
+      "semesterGpa": 5.645833333333333,
+      "student": {
+        "i18nGender": {
+          "nameKm": "ប្រុស"
+        },
+        "name": "ហៀក ឈៀកឡេង"
+      }
+    },
+    {
+      "annualAvgGpa": 5.41666666666665,
+      "annualGradeLevelName": "មធ្យម",
+      "annualRank": 32,
+      "id": "20e4f2bb-ee77-4785-b5f8-46c0f440e0f2",
+      "monthlyAvgGpa": 5,
+      "semesterGpa": 5.833333333333334,
+      "student": {
+        "i18nGender": {
+          "nameKm": "ប្រុស"
+        },
+        "name": "ឃួន ធីរាជ"
+      }
+    },
+    {
+      "annualAvgGpa": 5.30555555555555,
+      "annualGradeLevelName": "មធ្យម",
+      "annualRank": 33,
+      "id": "6bec92c1-d222-4f28-b44e-11c5e6757d3e",
+      "monthlyAvgGpa": 5.381944444444444,
+      "semesterGpa": 5.229166666666667,
+      "student": {
+        "i18nGender": {
+          "nameKm": "ប្រុស"
+        },
+        "name": "ភីណៈ ប៊ុនរ៉ុង"
+      }
+    },
+    {
+      "annualAvgGpa": 0.78125,
+      "annualGradeLevelName": "ខ្សោយ",
+      "annualRank": 34,
+      "id": "24ff4fc7-2a4e-4ce1-880d-5650b42b125c",
+      "monthlyAvgGpa": 1.5625,
+      "semesterGpa": 0,
+      "student": {
+        "i18nGender": {
+          "nameKm": "ស្រី"
+        },
+        "name": "រឿន យ៉ាយី"
+      }
+    },
+    {
+      "annualAvgGpa": 0,
+      "annualGradeLevelName": "មិនចាត់ថ្នាក់",
+      "annualRank": 35,
+      "id": "daac6556-9ae8-4d62-ba9f-9768a0995716",
+      "monthlyAvgGpa": 0,
+      "semesterGpa": 0,
+      "student": {
+        "i18nGender": {
+          "nameKm": "ស្រី"
+        },
+        "name": "Apple Student"
+      }
+    },
+    {
+      "annualAvgGpa": 0,
+      "annualGradeLevelName": "មិនចាត់ថ្នាក់",
+      "annualRank": 35,
+      "id": "b35b7afa-2506-4d6b-804d-9c843fa20798",
+      "monthlyAvgGpa": 0,
+      "semesterGpa": 0,
+      "student": {
+        "i18nGender": {
+          "nameKm": "ប្រុស"
+        },
+        "name": "Google Student"
+      }
+    },
+    {
+      "annualAvgGpa": 0,
+      "annualGradeLevelName": "មិនចាត់ថ្នាក់",
+      "annualRank": 35,
+      "id": "31889619-f545-41fd-b119-4b18b53a2da7",
+      "monthlyAvgGpa": 0,
+      "semesterGpa": 0,
+      "student": {
+        "i18nGender": {
+          "nameKm": "ប្រុស"
+        },
+        "name": "ទុន ចំរ៉ើន"
+      }
+    }
+  ],
+  "studyYearNameKm": "២០២៣-២០២៤"
+}

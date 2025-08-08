@@ -1,0 +1,108 @@
+
+query ListRootMenu {
+  listRootMenus {
+    id
+    iconClass
+    localizedGettextId
+    position
+    gettextId
+    path
+    permissionKey
+    activePaths {
+      id
+      op
+      path
+    }
+    menuPermissions {
+      id
+      permissionId
+    }
+    menus {
+      id
+      iconClass
+      localizedGettextId
+      position
+      gettextId
+      path
+      permissionKey
+      activePaths {
+        id
+        op
+        path
+      }
+      menuPermissions {
+        id
+        permissionId
+      }
+      menus {
+        id
+        iconClass
+        localizedGettextId
+        position
+        gettextId
+        path
+        permissionKey
+        activePaths {
+          id
+          op
+          path
+        }
+        menuPermissions {
+          id
+          permissionId
+        }
+      }
+    }
+  }
+}
+
+# fragment Menu on Menus {
+#   id
+#   iconClass
+#   localizedGettextId
+#   position
+#   gettextId
+#   path
+#   permissionKey
+#   activePaths {
+#     ...ActiveMenuPath
+#   }
+#   menuPermissions {
+#     id
+#     permissionId
+#   }
+# }
+
+
+# fragment ActiveMenuPath on ActiveMenuPath {
+#   id
+#   op
+#   path
+# }
+
+mutation CreateRelatedUpsertMenu($input: CreateRelatedUpsertMenuInput!) {
+  createRelatedUpsertMenu(input: $input) {
+    errors {
+      fields
+      message
+    }
+    result {
+      id
+      iconClass
+      localizedGettextId
+      position
+      gettextId
+      path
+      permissionKey
+      activePaths {
+        id
+        op
+        path
+      }
+      menuPermissions {
+        id
+        permissionId
+      }
+    }
+  }
+}

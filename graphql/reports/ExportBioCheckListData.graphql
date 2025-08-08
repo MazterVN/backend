@@ -1,0 +1,53 @@
+query ExportBioCheckListData(
+  $studyYearId: ID!
+  $serviceDetailIds: [ID!]!
+  $studentServiceIds: [ID!]!
+) {
+  exportBioCheckListData(
+    studyYearId: $studyYearId
+    serviceDetailIds: $serviceDetailIds
+    studentServiceIds: $studentServiceIds
+  ) {
+    id
+    studyYear {
+      nameKm
+      nameEn
+    }
+    serviceName {
+      nameKm
+      nameEn
+    }
+    printAt
+    studentServices {
+      id
+      student {
+        id
+        name
+        latin
+        genderValue
+        dob
+        s3ProfileUri
+        pobAddress {
+          address
+        }
+        currentAddress {
+          address
+        }
+        father {
+          name
+          tel
+        }
+        mother {
+          name
+          tel
+        }
+      }
+    }
+  }
+}
+
+# {
+#   "studyYearId": "ab32b758-e0e0-4cdd-b9ee-3245e9498874",
+#   "serviceDetailIds": ["32037d3f-ad49-4729-8fa7-b0d6853a01b9", "8ac15d4e-4225-4337-af47-0f00bc4bafa0"]
+#   "studentServiceIds": []
+# }

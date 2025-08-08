@@ -1,0 +1,45 @@
+query ExportNewStudentListData(
+    $studentServiceIds: [ID!]!
+    $serviceDetailIds: [ID!]!
+) {
+    exportNewStudentListData(
+        studentServiceIds: $studentServiceIds
+        serviceDetailIds: $serviceDetailIds
+        sort: [{ field: STUDENT_NAME, order: ASC }]
+    ) {
+        id
+        serviceName {
+            nameKm
+        }
+        studyYear {
+            nameKm
+        }
+        student {
+            bookId
+            name
+            latin
+            i18nGender {
+                nameKm
+            }
+            dob
+            pobAddress {
+                address
+            }
+            currentAddress {
+                address
+            }
+            father {
+                name
+                tel
+            }
+            mother {
+                name
+                tel
+            }
+        }
+    }
+}
+# {
+#   "studentServiceIds": [],
+#   "serviceDetailIds": ["ac5c12eb-fe48-46c2-87fe-c3505b525427"]
+# }

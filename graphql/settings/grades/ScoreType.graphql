@@ -1,0 +1,63 @@
+query ListScoreTypes($datamanager: DatamanagerInput) {
+  listScoreTypes(datamanager: $datamanager) {
+    count
+    results {
+      id
+      value
+      insertedAt
+      sortOrder
+    }
+  }
+}
+
+mutation CreateRelatedScoreType($input: CreateRelatedScoreTypeInput!) {
+  createRelatedScoreType(input: $input) {
+    errors {
+      message
+      fields
+    }
+    result {
+      id
+      name
+      language
+      scoreTypes {
+        id
+        name
+        language
+      }
+    }
+  }
+}
+
+query EditScoreType($id: ID!) {
+  editScoreType(id: $id) {
+    id
+    name
+    language
+    scoreTypes {
+      id
+      name
+      language
+      languageValue
+    }
+  }
+}
+
+mutation UpdateRelatedScoreType($id: ID!, $input: UpdateRelatedScoreTypeInput!) {
+  updateRelatedScoreType(id: $id, input: $input) {
+    errors {
+      message
+      fields
+    }
+    result {
+      id
+      name
+      language
+      scoreTypes {
+        id
+        name
+        language
+      }
+    }
+  }
+}

@@ -1,0 +1,15 @@
+releases:
+  - name: sms-app
+    namespace: sms-app
+    createNamespace: false
+    chart: ./
+    version: 0.1.0
+    installed: true
+    wait: false
+    hooks:
+      - events: ["preapply"]
+        command: "kubectl"
+        args:
+          - "apply"
+          - "-f"
+          - "./namespace.yaml"

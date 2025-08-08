@@ -1,0 +1,51 @@
+query ScoreMonthlyCheckListTemplateData(
+  $subjectGroupingId: ID!
+  $studyYearId: ID!
+  $serviceDetailIds: [ID!]!
+  $monthsOfYearId: ID!
+) {
+  scoreMonthlyCheckListTemplateData(
+    subjectGroupingId: $subjectGroupingId
+    studyYearId: $studyYearId
+    serviceDetailIds: $serviceDetailIds
+    monthsOfYearId: $monthsOfYearId
+  ) {
+    nameKm
+    nameEn
+    monthsOfYear {
+      nameKm
+      nameEn
+    }
+    serviceDetails {
+      serviceName {
+        nameKm
+        nameEn
+      }
+      subjectGroupingDetails {
+        subject {
+          nameKm
+          nameEn
+        }
+      }
+      studentServices {
+        student {
+          id
+          name
+          latin
+          i18nGender {
+            nameKm
+          }
+          dob
+          s3ProfileUri
+        }
+      }
+    }
+  }
+}
+
+# {
+#   "subjectGroupingId": "56d3c536-020c-4bc3-a7de-9379a4147178",
+#   "serviceDetailIds": ["254baabb-2ec6-4bb2-92c4-0cf124522932"],
+#   "monthsOfYearId": "682aa70d-5c64-4d71-90ec-8fd27f24bbb6",
+#   "studyYearId": "76863586-4f40-4975-8ba8-08d0c16a872b"
+# }

@@ -1,0 +1,24 @@
+query SharedSemesterScorePreparation(
+  $serviceDetailId: ID!
+  $gradeScoreTemplateId: ID!
+  $subjectGroupingId: ID!
+) {
+  scoreSemesterListData(
+    serviceDetailId: $serviceDetailId
+    gradeScoreTemplateId: $gradeScoreTemplateId
+    subjectGroupingId: $subjectGroupingId
+  ) {
+    studentServices {
+      id
+      semesterStudentServiceScoreTemplateDetails {
+        scores {
+          id
+          studentServiceId
+          monthsOfYearId
+          subjectGroupingDetailId
+          score
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,63 @@
+query ListGradeLevels($datamanager: DatamanagerInput) {
+  listGradeLevels(datamanager: $datamanager) {
+    count
+    results {
+      id
+      value
+      insertedAt
+      sortOrder
+    }
+  }
+}
+
+mutation CreateRelatedGradeLevel($input: CreateRelatedGradeLevelInput!) {
+  createRelatedGradeLevel(input: $input) {
+    errors {
+      message
+      fields
+    }
+    result {
+      id
+      name
+      language
+      gradeLevels {
+        id
+        name
+        language
+      }
+    }
+  }
+}
+
+query EditGradeLevel($id: ID!) {
+  editGradeLevel(id: $id) {
+    id
+    name
+    language
+    gradeLevels {
+      id
+      name
+      language
+      languageValue
+    }
+  }
+}
+
+mutation UpdateRelatedGradeLevel($id: ID!, $input: UpdateRelatedGradeLevelInput!) {
+  updateRelatedGradeLevel(id: $id, input: $input) {
+    errors {
+      message
+      fields
+    }
+    result {
+      id
+      name
+      language
+      gradeLevels {
+        id
+        name
+        language
+      }
+    }
+  }
+}

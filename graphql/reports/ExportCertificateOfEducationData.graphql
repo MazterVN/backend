@@ -1,0 +1,100 @@
+query ExportCertificateOfEducationData(
+    $studyYearId: ID!
+    $serviceDetailIds: [ID!]!
+    $studentServiceIds: [ID!]!
+) {
+    exportCertificateOfEducationData(
+        studyYearId: $studyYearId
+        serviceDetailIds: $serviceDetailIds
+        studentServiceIds: $studentServiceIds
+    ) {
+        printAt
+        nameKm
+        nameEn
+        studentServices {
+            id
+            serviceName {
+                nameKm
+                nameEn
+            }
+            student {
+                id
+                name
+                latin
+                i18nGender {
+                    nameKm
+                    nameEn
+                }
+                dob
+                s3ProfileUri
+                pobAddress {
+                    village {
+                        nameKm
+                        nameEn
+                    }
+
+                    commune {
+                        nameKm
+                        nameEn
+                    }
+
+                    district {
+                        nameKm
+                        nameEn
+                    }
+
+                    province {
+                        nameKm
+                        nameEn
+                    }
+                }
+                currentAddress {
+                    village {
+                        nameKm
+                        nameEn
+                    }
+
+                    commune {
+                        nameKm
+                        nameEn
+                    }
+
+                    district {
+                        nameKm
+                        nameEn
+                    }
+
+                    province {
+                        nameKm
+                        nameEn
+                    }
+                }
+                father {
+                    name
+                    latin
+                    i18nJob {
+                        nameKm
+                        nameEn
+                    }
+                    job
+                    tel
+                }
+                mother {
+                    name
+                    latin
+                    i18nJob {
+                        nameKm
+                        nameEn
+                    }
+                    tel
+                }
+            }
+        }
+    }
+}
+
+# {
+#   "studyYearId": "ab32b758-e0e0-4cdd-b9ee-3245e9498874",
+#   "serviceDetailIds": ["32037d3f-ad49-4729-8fa7-b0d6853a01b9", "8ac15d4e-4225-4337-af47-0f00bc4bafa0"],
+#   "studentServiceIds": []
+# }

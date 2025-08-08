@@ -1,0 +1,62 @@
+query ListUsers($datamanager: DatamanagerInput) {
+    listUsers(datamanager: $datamanager) {
+        count
+        results {
+            id
+            fullName
+            emailOrPhone
+            bucket
+            bucketFolder
+            superUser
+            active
+            picture
+            employee {
+                employeeCalc
+            }
+        }
+    }
+}
+
+query EditUser($id: String!) {
+    editUser(id: $id) {
+        id
+        emailOrPhone
+        active
+        superUser
+        fullName
+        employeeId
+        studentId
+        bucket
+        bucketFolder
+        userRoles {
+            id
+            isDefault
+            roleId
+        }
+    }
+}
+
+mutation UpdateRelatedUser($id: ID!, $input: UpdateRelatedUserInput!) {
+    updateRelatedUser(id: $id, input: $input) {
+        errors {
+            fields
+            message
+        }
+        result {
+            id
+            emailOrPhone
+            active
+            superUser
+            fullName
+            employeeId
+            studentId
+            bucket
+            bucketFolder
+            userRoles {
+                id
+                isDefault
+                roleId
+            }
+        }
+    }
+}

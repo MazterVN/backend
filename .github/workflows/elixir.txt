@@ -1,0 +1,117 @@
+name: Test Phoenix + Ash
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+
+    services:
+      db:
+        image: postgres:14
+        env:
+          POSTGRES_USER: postgres
+          POSTGRES_PASSWORD: postgres
+          POSTGRES_DB: css_db_prod
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd pg_isready
+          --health-interval 10s
+          --health-timeout 5s
+          --health-retries 5
+    env:
+      MIX_ENV: test
+      DATABASE_URL: postgres://postgres:postgres@localhost:5432/css_db_prod
+      CLIENT_ORIGIN_URL: ${{ secrets.CLIENT_ORIGIN_URL }}
+      AWS_S3_BUCKET: ${{ secrets.AWS_S3_BUCKET }}
+      AWS_ACCESS_KEY_ID: ${{ secrets.AWS_ACCESS_KEY_ID }}
+      AWS_SECRET_ACCESS_KEY: ${{ secrets.AWS_SECRET_ACCESS_KEY }}
+      AWS_REGION: ${{ secrets.AWS_REGION }}
+      ASSET_HOST: ${{ secrets.ASSET_HOST }}
+      SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+      SUPABASE_JWT_SECRET: ${{ secrets.SUPABASE_JWT_SECRET }}
+      AUTH0_DOMAIN: ${{ secrets.AUTH0_DOMAIN }}
+      AUTH0_AUDIENCE: ${{ secrets.AUTH0_AUDIENCE }}
+      AUTH0_CLIENT_ID: ${{ secrets.AUTH0_CLIENT_ID }}
+      AUTH0_CLIENT_SECRET: ${{ secrets.AUTH0_CLIENT_SECRET }}
+      AUTH0_SCOPE: ${{ secrets.AUTH0_SCOPE }}
+      SECRET_KEY_BASE: ${{ secrets.SECRET_KEY_BASE }}
+      SMS_ACTOR_ID: ${{ secrets.SMS_ACTOR_ID }}
+      AUTH0_REDIRECT_URI: ${{ secrets.AUTH0_REDIRECT_URI }}
+      IMAGE_CDN: ${{ secrets.IMAGE_CDN }}
+      PORT: ${{ secrets.PORT }}
+      PHX_HOST: ${{ secrets.PHX_HOST }}
+      CLIENT_ORIGIN_URL2: ${{ secrets.CLIENT_ORIGIN_URL2 }}
+      USER_EMAIL: ${{ secrets.USER_EMAIL }}
+      USER_PASSWORD: ${{ secrets.USER_PASSWORD }}
+      CYPRESS_DOMAIN: ${{ secrets.CYPRESS_DOMAIN }}
+      MAX_BOT_CONCURRENCY: ${{ secrets.MAX_BOT_CONCURRENCY }}
+      WEBHOOK_HOST: ${{ secrets.WEBHOOK_HOST }}
+      WEBHOOK_PORT: ${{ secrets.WEBHOOK_PORT }}
+      WEBHOOK_LOCAL_PORT: ${{ secrets.WEBHOOK_LOCAL_PORT }}
+      TEMP_BUCKET: ${{ secrets.TEMP_BUCKET }}
+      TEST_USER_ID: ${{ secrets.TEST_USER_ID }}
+      CLOUDWARE_NOTIFIER_BOT_TOKEN: ${{ secrets.CLOUDWARE_NOTIFIER_BOT_TOKEN }}
+      CLOUDWARE_NOTIFIER_BOT_CHAT_ID: ${{ secrets.CLOUDWARE_NOTIFIER_BOT_CHAT_ID }}
+      NOTIFY_BOT_TOKEN: ${{ secrets.NOTIFY_BOT_TOKEN }}
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Write `.test.env` from secret
+        run: echo " " >> .test.env #Fake create .test.env
+
+      - uses: erlef/setup-beam@v1.20.4
+        with:
+          elixir-version: 1.18.2
+          otp-version: 27.0.0
+
+      - name: Install PostgreSQL client
+        run: sudo apt-get install -y postgresql-client
+
+      - name: Download SQL dump from another repo
+        run: |
+          git clone https://x-access-token:${{ secrets.DUMP_REPO_TOKEN }}@github.com/nakvanna/database-dump.git database-dump
+          cp database-dump/css_db_prod.sql .
+
+      - name: Restore test database from custom-format dump
+        run: |
+          pg_restore --no-owner --no-privileges --clean --if-exists --verbose \
+          --host=localhost \
+          --username=postgres \
+          --dbname=css_db_prod \
+          css_db_prod.sql
+        env:
+          PGPASSWORD: postgres
+
+      - uses: actions/cache@v4
+        env:
+          cache-name: deps-cache
+        with:
+          path: deps
+          key: ${{ runner.os }}-mix${{ env.cache-name }}-${{ hashFiles('**/mix.lock') }}
+          restore-keys: |
+            ${{ runner.os }}-mix${{ env.cache-name }}-
+
+      - uses: actions/cache@v4
+        env:
+          cache-name: compile-cache
+        with:
+          path: _build
+          key: ${{ runner.os }}-mix-${{ env.cache-name }}-${{ hashFiles('**/mix.lock') }}
+          restore-keys: |
+            ${{ runner.os }}-mix-${{ env.cache-name }}-
+            ${{ runner.os }}-mix-
+
+      - uses: nanasess/setup-chromedriver@v2.3.0
+
+      - run: mix local.rebar --force
+      - run: mix local.hex --force
+      - run: mix deps.clean --all
+      - run: mix deps.get
+      - run: mix deps.compile
+      - run: mix test

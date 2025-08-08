@@ -1,0 +1,59 @@
+query ScoreMonthlyCheckListData(
+  $subjectGroupingId: ID!
+  $studyYearId: ID!
+  $serviceDetailIds: [ID!]!
+  $monthsOfYearId: ID!
+) {
+  scoreMonthlyCheckListData(
+    subjectGroupingId: $subjectGroupingId
+    studyYearId: $studyYearId
+    serviceDetailIds: $serviceDetailIds
+    monthsOfYearId: $monthsOfYearId
+    withPreparation: true
+  ) {
+    printAt
+    nameKm
+    nameEn
+    monthsOfYear {
+      nameKm
+      nameEn
+    }
+    serviceDetails {
+      serviceName {
+        nameKm
+        nameEn
+      }
+      subjectGroupingDetails {
+        subject {
+          nameKm
+          nameEn
+        }
+      }
+      studentServices(sort: [{ field: NEW_GPA, order: DESC }]) {
+        newTotalScore
+        newGpa
+        newRank
+        gradeLevelNameKm
+        scores {
+          score
+        }
+        student {
+          id
+          name
+          latin
+          i18nGender {
+            nameKm
+          }
+          dob
+          s3ProfileUri
+        }
+      }
+    }
+  }
+}
+# {
+#   "subjectGroupingId": "5168a45b-c80b-4c41-ab60-2a5f60d15661",
+#   "serviceDetailIds": ["ac5c12eb-fe48-46c2-87fe-c3505b525427"],
+#   "monthsOfYearId": "682aa70d-5c64-4d71-90ec-8fd27f24bbb6",
+#   "studyYearId": "ab32b758-e0e0-4cdd-b9ee-3245e9498874"
+# }

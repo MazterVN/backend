@@ -1,0 +1,16 @@
+{{- if .Values.service.createHeadless -}}
+{{- $serviceName := print .Chart.Name "-headless-svc" -}}
+apiVersion: v1
+kind: Service
+metadata:
+  name: {{ $serviceName }}
+  labels:
+    app: {{ .Chart.Name }}
+spec:
+  type: {{ .Values.service.type }}
+  ports:
+    - port: 8080
+  selector:
+    app: {{ .Chart.Name }}
+  clusterIP: None
+{{- end -}}

@@ -1,0 +1,123 @@
+query ListStudents($datamanager: DatamanagerInput) {
+  listStudents(datamanager: $datamanager) {
+    count
+    results {
+      id
+      bookId
+      name
+      latin
+      localizedGender
+      studentImage {
+        uri
+      }
+      dob
+      tel
+    }
+  }
+}
+
+mutation CreateRelatedStudent($input: CreateRelatedStudentInput!) {
+  createRelatedStudent(input: $input) {
+    errors {
+      message
+      fields
+    }
+    result {
+      id
+      bookId
+      name
+      latin
+      gender
+      dob
+      tel
+      contacts {
+        id
+        type
+        value
+      }
+      studentRelatives {
+        id
+        relatedStudentId
+        relativeId
+      }
+    }
+  }
+}
+
+query EditStudent($id: ID!) {
+  editStudent(id: $id) {
+    id
+    bookId
+    name
+    latin
+    gender
+    dob
+    tel
+    contacts {
+      id
+      type
+      value
+    }
+    studentRelatives {
+      id
+      relatedStudentId
+      relativeId
+    }
+    studentParents {
+      id
+      parentId
+    }
+    studentAddresses {
+      id
+      villageId
+      studyYearId
+      type
+    }
+    studentImages {
+      id
+      uri
+    }
+  }
+}
+
+mutation UpdateRelatedStudent($id: ID!, $input: UpdateRelatedStudentInput!) {
+  updateRelatedStudent(id: $id, input: $input) {
+    errors {
+      message
+      fields
+    }
+    result {
+      id
+      bookId
+      name
+      latin
+      gender
+      dob
+      tel
+      contacts {
+        id
+        type
+        value
+      }
+      studentRelatives {
+        id
+        relatedStudentId
+        relativeId
+      }
+      studentParents {
+        id
+        parentId
+      }
+      studentAddresses {
+        id
+        villageId
+        studyYearId
+        type
+      }
+      studentImages {
+        id
+        uri
+      }
+    }
+  }
+}

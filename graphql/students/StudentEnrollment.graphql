@@ -1,0 +1,183 @@
+mutation CreateUpsertCurrentEnrollmentStudyYear($input: CreateUpsertCurrentEnrollmentStudyYearInput!) {
+  createUpsertCurrentEnrollmentStudyYear(input: $input) {
+    errors {
+      fields
+      message
+    }
+  }
+}
+mutation CreateRelatedEnrollmentSetting($input: CreateRelatedEnrollmentSettingInput!) {
+  createRelatedEnrollmentSetting(input: $input) {
+    errors {
+      message
+      fields
+    }
+    result {
+      id
+    }
+  }
+}
+query ListEnrollmentSettings($datamanager: DatamanagerInput) {
+  listEnrollmentSettings(datamanager: $datamanager) {
+    count
+    results {
+      id
+      name
+      sourceStudyYear {
+        nameLocalized
+      }
+      destinationStudyYear {
+        nameLocalized
+      }
+      sourceStudyYear {
+        nameLocalized
+      }
+      seatDatetimeStart
+      seatDatetimeEnd
+      insertedAt
+    }
+  }
+}
+mutation UpdateRelatedEnrollmentSetting($id: ID!, $input: UpdateRelatedEnrollmentSettingInput!) {
+  updateRelatedEnrollmentSetting(id: $id, input: $input) {
+    errors {
+      message
+      fields
+    }
+    result {
+      id
+    }
+  }
+}
+mutation CreateRelatedEnrollment($input: CreateRelatedEnrollmentInput!) {
+  createRelatedEnrollment(input: $input) {
+    errors {
+      message
+      fields
+    }
+    result {
+      id
+    }
+  }
+}
+query ListEnrollment($datamanager: DatamanagerInput) {
+  listEnrollments(datamanager: $datamanager) {
+    count
+    results {
+      id
+      studentService {
+        serviceName {
+          nameLocalized
+        }
+        student {
+          name
+          latin
+          i18nGender {
+            nameLocalized
+          }
+        }
+      }
+      enrollmentSettingDestination {
+        serviceName {
+          nameLocalized
+        }
+      }
+      stateNameLocalized
+    }
+  }
+}
+mutation UpdateRelatedEnrollment($id: ID!, $input: UpdateRelatedEnrollmentInput!) {
+  updateRelatedEnrollment(id: $id, input: $input) {
+    errors {
+      message
+      fields
+    }
+    result {
+      id
+    }
+  }
+}
+query EditEnrollmentSetting($id: ID!) {
+  editEnrollmentSetting(id: $id) {
+    id
+    sourceStudyYearId
+    destinationStudyYearId
+    name
+    seatDatetimeStart
+    seatDatetimeEnd
+    enrollmentSettingSources {
+      id
+      studyYearId
+      subjectGroupingId
+      serviceDetailId
+    }
+    enrollmentSettingDestinations {
+      id
+      academicDiscipline
+      buildingRoomId
+      maxSeat
+      serviceDetailId
+      serviceNameCalc
+      studyYearId
+      subjectGroupingId
+    }
+  }
+}
+
+query EditEnrollment($id: ID!) {
+  editEnrollment(id: $id) {
+    id
+    state
+    enrollmentSettingDestinationId
+    buildingRoomSeatId
+    studentServiceId
+    sourceStudyYearId
+    destinationStudyYearId
+    enrollmentStudentDrafts {
+      id
+      name
+      nameEditable
+      latin
+      latinEditable
+      dob
+      dobEditable
+      gender
+      genderEditable
+      tel
+      telEditable
+      email
+      emailEditable
+      facebook
+      facebookEditable
+      lineId
+      lineIdEditable
+    }
+    enrollmentAddressDrafts {
+      id
+      type
+      villageId
+      villageIdEditable
+    }
+    enrollmentParentDrafts {
+      id
+      name
+      nameEditable
+      latin
+      latinEditable
+      job
+      jobEditable
+      tel
+      telEditable
+      type
+      typeEditable
+    }
+    enrollmentPaymentAttachments {
+      id
+      bucket
+      key
+      type
+      namespace
+      note
+    }
+  }
+}

@@ -1,0 +1,6136 @@
+{
+  "monthsOfYear": {
+    "nameEn": "January",
+    "nameKm": "ខែមករា"
+  },
+  "nameEn": "2023-2024",
+  "nameKm": "២០២៣-២០២៤",
+  "printAt": "2025-01-13T07:05:20Z",
+  "studentServiceCount": 39,
+  "studentServiceFemaleCount": 15,
+  "studentServices": [
+    {
+      "gradeLevelNameEn": "NA",
+      "gradeLevelNameKm": "មិនចាត់ថ្នាក់",
+      "id": "cea1be98-2006-4fef-94dd-61b7e1a9c66f",
+      "newGpa": 0,
+      "newRank": 37,
+      "newTotalScore": 0,
+      "scores": [
+        {
+          "gradeLevelNameEn": "NA",
+          "gradeLevelNameKm": "មិនចាត់ថ្នាក់",
+          "id": "fe7d2ae9-5d67-4351-83ac-d10bcb460801",
+          "maxScore": 100,
+          "rank": 37,
+          "score": 0,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Khmer",
+            "subjectNameKm": "ភាសាខ្មែរ"
+          }
+        },
+        {
+          "gradeLevelNameEn": "NA",
+          "gradeLevelNameKm": "មិនចាត់ថ្នាក់",
+          "id": "9f93217c-85fa-4dc3-aea9-aaaa1c06c8dd",
+          "maxScore": 100,
+          "rank": 37,
+          "score": 0,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Mathematics ",
+            "subjectNameKm": "គណិតវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "NA",
+          "gradeLevelNameKm": "មិនចាត់ថ្នាក់",
+          "id": "676cf798-397f-4d1a-a468-1636facf3040",
+          "maxScore": 50,
+          "rank": 37,
+          "score": 0,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Physics ",
+            "subjectNameKm": "រូបវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "NA",
+          "gradeLevelNameKm": "មិនចាត់ថ្នាក់",
+          "id": "a9b7c805-1155-4e12-ada4-82a81287d232",
+          "maxScore": 50,
+          "rank": 37,
+          "score": 0,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Chemistry ",
+            "subjectNameKm": "គីមីវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "NA",
+          "gradeLevelNameKm": "មិនចាត់ថ្នាក់",
+          "id": "8f0c2f55-23a9-49e7-b7ed-dfe745fe1360",
+          "maxScore": 50,
+          "rank": 37,
+          "score": 0,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Biology ",
+            "subjectNameKm": "ជីវវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "NA",
+          "gradeLevelNameKm": "មិនចាត់ថ្នាក់",
+          "id": "a7b50ce3-3433-493f-a889-ddff0f34b949",
+          "maxScore": 50,
+          "rank": 37,
+          "score": 0,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Earth Science",
+            "subjectNameKm": "ផែនដីវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "NA",
+          "gradeLevelNameKm": "មិនចាត់ថ្នាក់",
+          "id": "cafc0280-ce72-4f4f-aa09-9f3f36ad2770",
+          "maxScore": 50,
+          "rank": 37,
+          "score": 0,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Geography ",
+            "subjectNameKm": "ភូមិវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "NA",
+          "gradeLevelNameKm": "មិនចាត់ថ្នាក់",
+          "id": "86e7ef1b-6072-4605-a7a4-fda52ec13fa4",
+          "maxScore": 50,
+          "rank": 36,
+          "score": 0,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "History ",
+            "subjectNameKm": "ប្រវត្តិវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "NA",
+          "gradeLevelNameKm": "មិនចាត់ថ្នាក់",
+          "id": "6e49f7ea-1680-423e-9f46-5c02c399c844",
+          "maxScore": 50,
+          "rank": 37,
+          "score": 0,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Morality ",
+            "subjectNameKm": "សីលធម៌"
+          }
+        },
+        {
+          "gradeLevelNameEn": "NA",
+          "gradeLevelNameKm": "មិនចាត់ថ្នាក់",
+          "id": "623a083e-9f12-4166-a3b2-7ccc808c1536",
+          "maxScore": 50,
+          "rank": 37,
+          "score": 0,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "English",
+            "subjectNameKm": "ភាសាអង់គ្លេស"
+          }
+        },
+        {
+          "gradeLevelNameEn": "NA",
+          "gradeLevelNameKm": "មិនចាត់ថ្នាក់",
+          "id": "b53223fd-41b5-4455-b625-ee55b18a2716",
+          "maxScore": 50,
+          "rank": 37,
+          "score": 0,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "HOME EDUCATION",
+            "subjectNameKm": "គេហវិទ្យា"
+          }
+        }
+      ],
+      "serviceName": {
+        "enValue": "8 A",
+        "kmValue": "8 ក"
+      },
+      "student": {
+        "dob": "2008-05-30",
+        "i18nGender": {
+          "nameEn": "Female",
+          "nameKm": "ស្រី"
+        },
+        "id": "1a71f580-a684-4a39-bf9c-0867e7012c6b",
+        "latin": "KEO KIMLEANG",
+        "name": "កែវ គឹមលាង",
+        "s3ProfileUri": "s3://pks-bucket-prod/uploads/1696394141-កែវ គីមលាង.jpg"
+      }
+    },
+    {
+      "gradeLevelNameEn": "E",
+      "gradeLevelNameKm": "មធ្យម",
+      "id": "614483ff-9d4a-457d-a9d7-00f5753ecf91",
+      "newGpa": 27.53846153846154,
+      "newRank": 18,
+      "newTotalScore": 358,
+      "scores": [
+        {
+          "gradeLevelNameEn": "B",
+          "gradeLevelNameKm": "ល្អណាស់",
+          "id": "d1f14f1e-25cd-442f-9962-f00f027e8700",
+          "maxScore": 100,
+          "rank": 5,
+          "score": 84,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Khmer",
+            "subjectNameKm": "ភាសាខ្មែរ"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "c0f4ee92-3f32-46da-b29d-237388c41012",
+          "maxScore": 100,
+          "rank": 34,
+          "score": 5,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Mathematics ",
+            "subjectNameKm": "គណិតវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "7438129b-c942-4efc-bdcc-a0c4b4c4b459",
+          "maxScore": 50,
+          "rank": 22,
+          "score": 11,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Physics ",
+            "subjectNameKm": "រូបវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "0f765c68-e22e-429e-a2c5-eff6376ed023",
+          "maxScore": 50,
+          "rank": 33,
+          "score": 12,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Chemistry ",
+            "subjectNameKm": "គីមីវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "E",
+          "gradeLevelNameKm": "មធ្យម",
+          "id": "265d957c-4634-4b28-8d16-0026c3c25d76",
+          "maxScore": 50,
+          "rank": 12,
+          "score": 25,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Biology ",
+            "subjectNameKm": "ជីវវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "C",
+          "gradeLevelNameKm": "ល្អ",
+          "id": "0e6df1ba-45c7-4288-8c75-42b43664a348",
+          "maxScore": 50,
+          "rank": 12,
+          "score": 38,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Earth Science",
+            "subjectNameKm": "ផែនដីវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "E",
+          "gradeLevelNameKm": "មធ្យម",
+          "id": "c11875e1-d817-4ee2-bf6f-ea5ffe90df03",
+          "maxScore": 50,
+          "rank": 17,
+          "score": 25,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Geography ",
+            "subjectNameKm": "ភូមិវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "E",
+          "gradeLevelNameKm": "មធ្យម",
+          "id": "96619c06-9508-4691-98e0-1cf1e3160795",
+          "maxScore": 50,
+          "rank": 17,
+          "score": 30,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "History ",
+            "subjectNameKm": "ប្រវត្តិវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "B",
+          "gradeLevelNameKm": "ល្អណាស់",
+          "id": "f3f7081c-0c80-4d7e-8785-f11fe485d355",
+          "maxScore": 50,
+          "rank": 17,
+          "score": 43,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Morality ",
+            "subjectNameKm": "សីលធម៌"
+          }
+        },
+        {
+          "gradeLevelNameEn": "B",
+          "gradeLevelNameKm": "ល្អណាស់",
+          "id": "ea921076-8a0c-4daf-9ff7-f64f12b0db8c",
+          "maxScore": 50,
+          "rank": 17,
+          "score": 45,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "English",
+            "subjectNameKm": "ភាសាអង់គ្លេស"
+          }
+        },
+        {
+          "gradeLevelNameEn": "C",
+          "gradeLevelNameKm": "ល្អ",
+          "id": "96ee43b8-ee54-41c5-9fbe-34714a0aa277",
+          "maxScore": 50,
+          "rank": 19,
+          "score": 40,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "HOME EDUCATION",
+            "subjectNameKm": "គេហវិទ្យា"
+          }
+        }
+      ],
+      "serviceName": {
+        "enValue": "8 A",
+        "kmValue": "8 ក"
+      },
+      "student": {
+        "dob": "2009-11-02",
+        "i18nGender": {
+          "nameEn": "Female",
+          "nameKm": "ស្រី"
+        },
+        "id": "68c623ab-23d3-4c16-a4ba-d92a7bcccaea",
+        "latin": "KHERM NAOMI",
+        "name": "ខឹម ណាអូមី",
+        "s3ProfileUri": "s3://pks-bucket-prod/uploads/1696394172-ខឹង ណាអូម៉ី.jpg"
+      }
+    },
+    {
+      "gradeLevelNameEn": "F",
+      "gradeLevelNameKm": "ខ្សោយ",
+      "id": "ab93b3db-1abb-4f29-941c-5b504999f6dc",
+      "newGpa": 14.384615384615385,
+      "newRank": 36,
+      "newTotalScore": 187,
+      "scores": [
+        {
+          "gradeLevelNameEn": "E",
+          "gradeLevelNameKm": "មធ្យម",
+          "id": "27bd5884-0506-4f16-bee3-577637a86d32",
+          "maxScore": 100,
+          "rank": 26,
+          "score": 52,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Khmer",
+            "subjectNameKm": "ភាសាខ្មែរ"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "79d8e56b-03ae-407f-9077-0b8848eeb0d2",
+          "maxScore": 100,
+          "rank": 34,
+          "score": 5,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Mathematics ",
+            "subjectNameKm": "គណិតវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "091a978d-c51d-4835-911f-b8970a644fb8",
+          "maxScore": 50,
+          "rank": 33,
+          "score": 5,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Physics ",
+            "subjectNameKm": "រូបវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "ac7a1aeb-357d-4eb7-a2e4-a4d71b7b779e",
+          "maxScore": 50,
+          "rank": 35,
+          "score": 5,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Chemistry ",
+            "subjectNameKm": "គីមីវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "3437b4b5-d5b5-449c-93a1-21ede8b7e681",
+          "maxScore": 50,
+          "rank": 35,
+          "score": 5,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Biology ",
+            "subjectNameKm": "ជីវវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "C",
+          "gradeLevelNameKm": "ល្អ",
+          "id": "d030eceb-dc68-4d47-b153-65aae324dbae",
+          "maxScore": 50,
+          "rank": 22,
+          "score": 37,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Earth Science",
+            "subjectNameKm": "ផែនដីវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "7dbedc3b-23db-421f-9636-4cc00480575f",
+          "maxScore": 50,
+          "rank": 33,
+          "score": 10,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Geography ",
+            "subjectNameKm": "ភូមិវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "2bee67e6-8d82-4809-92c8-29f3e61ccbb3",
+          "maxScore": 50,
+          "rank": 30,
+          "score": 20,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "History ",
+            "subjectNameKm": "ប្រវត្តិវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "362fb6f3-17f1-4956-ab6e-be3ab997e86e",
+          "maxScore": 50,
+          "rank": 35,
+          "score": 5,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Morality ",
+            "subjectNameKm": "សីលធម៌"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "9c3da29d-3d38-4ab0-a083-330c845e1d82",
+          "maxScore": 50,
+          "rank": 32,
+          "score": 5,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "English",
+            "subjectNameKm": "ភាសាអង់គ្លេស"
+          }
+        },
+        {
+          "gradeLevelNameEn": "C",
+          "gradeLevelNameKm": "ល្អ",
+          "id": "d058421e-6177-41a7-b154-7926cfd278b0",
+          "maxScore": 50,
+          "rank": 22,
+          "score": 38,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "HOME EDUCATION",
+            "subjectNameKm": "គេហវិទ្យា"
+          }
+        }
+      ],
+      "serviceName": {
+        "enValue": "8 A",
+        "kmValue": "8 ក"
+      },
+      "student": {
+        "dob": "2010-08-08",
+        "i18nGender": {
+          "nameEn": "Male",
+          "nameKm": "ប្រុស"
+        },
+        "id": "a6dd2115-5eb8-49e4-94c7-88d16775c084",
+        "latin": "KIM SEIHA",
+        "name": "គីម សីហា",
+        "s3ProfileUri": "s3://pks-bucket-prod/uploads/1696394172-គីម សីហា.jpg"
+      }
+    },
+    {
+      "gradeLevelNameEn": "E",
+      "gradeLevelNameKm": "មធ្យម",
+      "id": "d2feae90-2041-4ec1-95dc-aeddc1c42365",
+      "newGpa": 26.076923076923077,
+      "newRank": 23,
+      "newTotalScore": 339,
+      "scores": [
+        {
+          "gradeLevelNameEn": "E",
+          "gradeLevelNameKm": "មធ្យម",
+          "id": "339898e1-1769-469b-bf5f-3d9973ba7e9d",
+          "maxScore": 100,
+          "rank": 20,
+          "score": 55,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Khmer",
+            "subjectNameKm": "ភាសាខ្មែរ"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "bdb97342-b2d7-41b6-99c5-733ef9728c02",
+          "maxScore": 100,
+          "rank": 12,
+          "score": 40,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Mathematics ",
+            "subjectNameKm": "គណិតវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "113848fc-5e55-4264-abcc-f968060f944c",
+          "maxScore": 50,
+          "rank": 13,
+          "score": 20,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Physics ",
+            "subjectNameKm": "រូបវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "c2c1e64d-a58b-4808-816c-e73be56df9c0",
+          "maxScore": 50,
+          "rank": 31,
+          "score": 15,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Chemistry ",
+            "subjectNameKm": "គីមីវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "c44d8260-3e54-4219-83a2-915738b3e8a2",
+          "maxScore": 50,
+          "rank": 17,
+          "score": 20,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Biology ",
+            "subjectNameKm": "ជីវវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "C",
+          "gradeLevelNameKm": "ល្អ",
+          "id": "0fd1c522-b8d7-4af2-a6ce-dcdb4630cba1",
+          "maxScore": 50,
+          "rank": 27,
+          "score": 36,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Earth Science",
+            "subjectNameKm": "ផែនដីវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "d2f6b60e-18ab-4d12-a024-5243877e849f",
+          "maxScore": 50,
+          "rank": 31,
+          "score": 18,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Geography ",
+            "subjectNameKm": "ភូមិវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "699f0db4-0777-4ab6-a7c0-172075b5524e",
+          "maxScore": 50,
+          "rank": 30,
+          "score": 20,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "History ",
+            "subjectNameKm": "ប្រវត្តិវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "e9a907ef-cb75-410d-8d04-26f9fa22a1ea",
+          "maxScore": 50,
+          "rank": 32,
+          "score": 20,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Morality ",
+            "subjectNameKm": "សីលធម៌"
+          }
+        },
+        {
+          "gradeLevelNameEn": "A",
+          "gradeLevelNameKm": "ល្អប្រសើរ",
+          "id": "58a3fcae-3ea2-4138-b60c-aa1ae3f91e4c",
+          "maxScore": 50,
+          "rank": 1,
+          "score": 50,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "English",
+            "subjectNameKm": "ភាសាអង់គ្លេស"
+          }
+        },
+        {
+          "gradeLevelNameEn": "B",
+          "gradeLevelNameKm": "ល្អណាស់",
+          "id": "43acbb50-2047-4102-aa0c-3d0c735d71ef",
+          "maxScore": 50,
+          "rank": 14,
+          "score": 45,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "HOME EDUCATION",
+            "subjectNameKm": "គេហវិទ្យា"
+          }
+        }
+      ],
+      "serviceName": {
+        "enValue": "8 A",
+        "kmValue": "8 ក"
+      },
+      "student": {
+        "dob": "2011-05-19",
+        "i18nGender": {
+          "nameEn": "Male",
+          "nameKm": "ប្រុស"
+        },
+        "id": "62ae2cd3-03da-4130-981a-e1417b526264",
+        "latin": "KHY REAKSASAMBATH",
+        "name": "ឃី រក្សាសម្បត្តិ",
+        "s3ProfileUri": "s3://pks-bucket-prod/uploads/1696394173-ឃី រក្សាសម្បត្តិ.jpg"
+      }
+    },
+    {
+      "gradeLevelNameEn": "D",
+      "gradeLevelNameKm": "ល្អបង្គួរ",
+      "id": "7045efa7-d617-437f-943d-29d7060636c8",
+      "newGpa": 31.153846153846153,
+      "newRank": 14,
+      "newTotalScore": 405,
+      "scores": [
+        {
+          "gradeLevelNameEn": "D",
+          "gradeLevelNameKm": "ល្អបង្គួរ",
+          "id": "0f863639-4d42-4968-8b1a-8f01e12aec35",
+          "maxScore": 100,
+          "rank": 11,
+          "score": 70,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Khmer",
+            "subjectNameKm": "ភាសាខ្មែរ"
+          }
+        },
+        {
+          "gradeLevelNameEn": "D",
+          "gradeLevelNameKm": "ល្អបង្គួរ",
+          "id": "e5587e85-c730-4d55-9f5d-d77421eaf851",
+          "maxScore": 100,
+          "rank": 8,
+          "score": 64,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Mathematics ",
+            "subjectNameKm": "គណិតវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "a1c70385-3bc1-4d00-ae92-b231882a2978",
+          "maxScore": 50,
+          "rank": 33,
+          "score": 5,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Physics ",
+            "subjectNameKm": "រូបវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "E",
+          "gradeLevelNameKm": "មធ្យម",
+          "id": "6052297e-fd0d-4ac2-88b7-578d70598c31",
+          "maxScore": 50,
+          "rank": 14,
+          "score": 28,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Chemistry ",
+            "subjectNameKm": "គីមីវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "D",
+          "gradeLevelNameKm": "ល្អបង្គួរ",
+          "id": "e8764744-f887-4697-b855-e5431f0fe2c9",
+          "maxScore": 50,
+          "rank": 3,
+          "score": 33,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Biology ",
+            "subjectNameKm": "ជីវវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "D",
+          "gradeLevelNameKm": "ល្អបង្គួរ",
+          "id": "a3de638d-9df6-4b30-9908-bc04045edef6",
+          "maxScore": 50,
+          "rank": 31,
+          "score": 35,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Earth Science",
+            "subjectNameKm": "ផែនដីវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "318e6bf8-fc6b-43ba-8bd4-b15d07632a8e",
+          "maxScore": 50,
+          "rank": 35,
+          "score": 5,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Geography ",
+            "subjectNameKm": "ភូមិវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "E",
+          "gradeLevelNameKm": "មធ្យម",
+          "id": "d3664edc-ba6f-4c08-87ff-6dac22e8009d",
+          "maxScore": 50,
+          "rank": 17,
+          "score": 30,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "History ",
+            "subjectNameKm": "ប្រវត្តិវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "B",
+          "gradeLevelNameKm": "ល្អណាស់",
+          "id": "f1f4974f-f253-4f90-afbf-bb4d6db708c6",
+          "maxScore": 50,
+          "rank": 13,
+          "score": 45,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Morality ",
+            "subjectNameKm": "សីលធម៌"
+          }
+        },
+        {
+          "gradeLevelNameEn": "B",
+          "gradeLevelNameKm": "ល្អណាស់",
+          "id": "21a01bbc-14a5-41f0-b577-387665a8d668",
+          "maxScore": 50,
+          "rank": 17,
+          "score": 45,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "English",
+            "subjectNameKm": "ភាសាអង់គ្លេស"
+          }
+        },
+        {
+          "gradeLevelNameEn": "B",
+          "gradeLevelNameKm": "ល្អណាស់",
+          "id": "d8604801-4d5f-4288-819c-3c18bd1642dd",
+          "maxScore": 50,
+          "rank": 14,
+          "score": 45,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "HOME EDUCATION",
+            "subjectNameKm": "គេហវិទ្យា"
+          }
+        }
+      ],
+      "serviceName": {
+        "enValue": "8 A",
+        "kmValue": "8 ក"
+      },
+      "student": {
+        "dob": "2010-01-01",
+        "i18nGender": {
+          "nameEn": "Male",
+          "nameKm": "ប្រុស"
+        },
+        "id": "5253e4b1-a655-4a50-b091-329ddc1c21db",
+        "latin": "NGUON TOLA",
+        "name": "ងួន តុលា",
+        "s3ProfileUri": "s3://pks-bucket-prod/uploads/1696394174-ងួន តុលា.jpg"
+      }
+    },
+    {
+      "gradeLevelNameEn": "F",
+      "gradeLevelNameKm": "ខ្សោយ",
+      "id": "f5e60604-2012-4f1e-aad8-6b1d4cc3aa5a",
+      "newGpa": 21.461538461538463,
+      "newRank": 31,
+      "newTotalScore": 279,
+      "scores": [
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "ed344a5f-3bd2-4740-a48b-996c1894c105",
+          "maxScore": 100,
+          "rank": 33,
+          "score": 42,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Khmer",
+            "subjectNameKm": "ភាសាខ្មែរ"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "63d8f2a3-d85a-4b34-9287-663abcd657e2",
+          "maxScore": 100,
+          "rank": 32,
+          "score": 10,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Mathematics ",
+            "subjectNameKm": "គណិតវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "7c97b2c6-d2c1-405a-a8dd-185478d567e7",
+          "maxScore": 50,
+          "rank": 31,
+          "score": 10,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Physics ",
+            "subjectNameKm": "រូបវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "28dcd1d5-aeb7-47e3-84a2-8d1e9f2f23ce",
+          "maxScore": 50,
+          "rank": 27,
+          "score": 18,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Chemistry ",
+            "subjectNameKm": "គីមីវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "c5477acc-b146-49b9-a78f-8ce05a5b6d5f",
+          "maxScore": 50,
+          "rank": 25,
+          "score": 15,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Biology ",
+            "subjectNameKm": "ជីវវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "C",
+          "gradeLevelNameKm": "ល្អ",
+          "id": "faad4bcf-2ff1-4b25-93c6-70eecb58ee0e",
+          "maxScore": 50,
+          "rank": 22,
+          "score": 37,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Earth Science",
+            "subjectNameKm": "ផែនដីវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "E",
+          "gradeLevelNameKm": "មធ្យម",
+          "id": "478c869f-201d-4f91-8e9e-4d294a0bf388",
+          "maxScore": 50,
+          "rank": 17,
+          "score": 25,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Geography ",
+            "subjectNameKm": "ភូមិវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "E",
+          "gradeLevelNameKm": "មធ្យម",
+          "id": "3c26fe7a-54bd-4486-99e9-2ceaadc93679",
+          "maxScore": 50,
+          "rank": 17,
+          "score": 30,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "History ",
+            "subjectNameKm": "ប្រវត្តិវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "D",
+          "gradeLevelNameKm": "ល្អបង្គួរ",
+          "id": "c139c18c-c5b9-4b9a-afe7-fabb498c51e7",
+          "maxScore": 50,
+          "rank": 25,
+          "score": 32,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Morality ",
+            "subjectNameKm": "សីលធម៌"
+          }
+        },
+        {
+          "gradeLevelNameEn": "D",
+          "gradeLevelNameKm": "ល្អបង្គួរ",
+          "id": "9b72ef03-64b3-41dc-b801-d7dae89bc222",
+          "maxScore": 50,
+          "rank": 25,
+          "score": 35,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "English",
+            "subjectNameKm": "ភាសាអង់គ្លេស"
+          }
+        },
+        {
+          "gradeLevelNameEn": "E",
+          "gradeLevelNameKm": "មធ្យម",
+          "id": "f440b617-f3c8-4125-aa95-63c693db55ce",
+          "maxScore": 50,
+          "rank": 28,
+          "score": 25,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "HOME EDUCATION",
+            "subjectNameKm": "គេហវិទ្យា"
+          }
+        }
+      ],
+      "serviceName": {
+        "enValue": "8 A",
+        "kmValue": "8 ក"
+      },
+      "student": {
+        "dob": "2011-01-17",
+        "i18nGender": {
+          "nameEn": "Male",
+          "nameKm": "ប្រុស"
+        },
+        "id": "9b08e4ca-5e71-40fe-8114-f89d3ee9fe85",
+        "latin": "CHANG KIMHENG",
+        "name": "ចាំង គីមហេង",
+        "s3ProfileUri": "s3://pks-bucket-prod/uploads/1696394174-ចាំង គីមហេង.jpg"
+      }
+    },
+    {
+      "gradeLevelNameEn": "F",
+      "gradeLevelNameKm": "ខ្សោយ",
+      "id": "865cf2e8-7c7d-42e4-ae5f-dbb33db1e930",
+      "newGpa": 16.615384615384617,
+      "newRank": 35,
+      "newTotalScore": 216,
+      "scores": [
+        {
+          "gradeLevelNameEn": "E",
+          "gradeLevelNameKm": "មធ្យម",
+          "id": "c2a8390e-3795-4f79-941e-3ee9292e1ce4",
+          "maxScore": 100,
+          "rank": 23,
+          "score": 53,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Khmer",
+            "subjectNameKm": "ភាសាខ្មែរ"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "30c2c4d2-3aac-422f-b2a9-270a190f9f9d",
+          "maxScore": 100,
+          "rank": 27,
+          "score": 15,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Mathematics ",
+            "subjectNameKm": "គណិតវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "f2d2e514-e16b-4ee8-b963-7fdebe3a84b7",
+          "maxScore": 50,
+          "rank": 17,
+          "score": 15,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Physics ",
+            "subjectNameKm": "រូបវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "E",
+          "gradeLevelNameKm": "មធ្យម",
+          "id": "02e90658-08d6-4aef-8de1-ae7075f8e6b1",
+          "maxScore": 50,
+          "rank": 19,
+          "score": 25,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Chemistry ",
+            "subjectNameKm": "គីមីវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "2b867789-9451-47ee-af40-b2b8d9329bbf",
+          "maxScore": 50,
+          "rank": 34,
+          "score": 9,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Biology ",
+            "subjectNameKm": "ជីវវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "D",
+          "gradeLevelNameKm": "ល្អបង្គួរ",
+          "id": "558c6e92-aa57-4106-850c-0c37a399a472",
+          "maxScore": 50,
+          "rank": 31,
+          "score": 35,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Earth Science",
+            "subjectNameKm": "ផែនដីវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "E",
+          "gradeLevelNameKm": "មធ្យម",
+          "id": "f0dbde46-7342-442d-9efc-742dd907ad21",
+          "maxScore": 50,
+          "rank": 17,
+          "score": 25,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Geography ",
+            "subjectNameKm": "ភូមិវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "8743206e-63d0-48be-903b-7ea3fc3167da",
+          "maxScore": 50,
+          "rank": 33,
+          "score": 5,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "History ",
+            "subjectNameKm": "ប្រវត្តិវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "f5a513bb-7972-43dc-a060-d83edde1ce53",
+          "maxScore": 50,
+          "rank": 28,
+          "score": 24,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Morality ",
+            "subjectNameKm": "សីលធម៌"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "5c626aa8-58cc-4927-aeeb-d83af2fad7ae",
+          "maxScore": 50,
+          "rank": 32,
+          "score": 5,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "English",
+            "subjectNameKm": "ភាសាអង់គ្លេស"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "dce2a962-4699-4bf7-8cc2-7e978895377f",
+          "maxScore": 50,
+          "rank": 34,
+          "score": 5,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "HOME EDUCATION",
+            "subjectNameKm": "គេហវិទ្យា"
+          }
+        }
+      ],
+      "serviceName": {
+        "enValue": "8 A",
+        "kmValue": "8 ក"
+      },
+      "student": {
+        "dob": "2009-12-19",
+        "i18nGender": {
+          "nameEn": "Female",
+          "nameKm": "ស្រី"
+        },
+        "id": "f6056d3c-37e3-4122-8780-e7cb14b1b619",
+        "latin": "CHUN HENGLY",
+        "name": "ជុន ហេងលី",
+        "s3ProfileUri": "s3://pks-bucket-prod/uploads/1705827082-ជុន ហេងលី 8A 1x1.jpg"
+      }
+    },
+    {
+      "gradeLevelNameEn": "D",
+      "gradeLevelNameKm": "ល្អបង្គួរ",
+      "id": "fb4a0a27-cecf-4759-9b62-2bc54ed4edf9",
+      "newGpa": 35,
+      "newRank": 8,
+      "newTotalScore": 455,
+      "scores": [
+        {
+          "gradeLevelNameEn": "C",
+          "gradeLevelNameKm": "ល្អ",
+          "id": "6cc3226e-9e9d-4bc8-afff-bee3a53345a1",
+          "maxScore": 100,
+          "rank": 8,
+          "score": 75,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Khmer",
+            "subjectNameKm": "ភាសាខ្មែរ"
+          }
+        },
+        {
+          "gradeLevelNameEn": "E",
+          "gradeLevelNameKm": "មធ្យម",
+          "id": "a18f1823-77f0-488c-aa95-30d20fd1188b",
+          "maxScore": 100,
+          "rank": 9,
+          "score": 57,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Mathematics ",
+            "subjectNameKm": "គណិតវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "D",
+          "gradeLevelNameKm": "ល្អបង្គួរ",
+          "id": "682f884a-7ffb-48b8-b36a-ad2e8eca1d45",
+          "maxScore": 50,
+          "rank": 1,
+          "score": 35,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Physics ",
+            "subjectNameKm": "រូបវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "B",
+          "gradeLevelNameKm": "ល្អណាស់",
+          "id": "1b425cd6-5d25-4af6-9480-f89ada0769ad",
+          "maxScore": 50,
+          "rank": 3,
+          "score": 44,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Chemistry ",
+            "subjectNameKm": "គីមីវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "624b1f73-d37f-48c0-838d-f1287521778e",
+          "maxScore": 50,
+          "rank": 25,
+          "score": 15,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Biology ",
+            "subjectNameKm": "ជីវវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "C",
+          "gradeLevelNameKm": "ល្អ",
+          "id": "b85c9cd2-b993-4b12-bbc7-dd578352d111",
+          "maxScore": 50,
+          "rank": 12,
+          "score": 38,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Earth Science",
+            "subjectNameKm": "ផែនដីវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "E",
+          "gradeLevelNameKm": "មធ្យម",
+          "id": "e27d908f-bdb0-4194-8465-724b38bc5a12",
+          "maxScore": 50,
+          "rank": 17,
+          "score": 25,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Geography ",
+            "subjectNameKm": "ភូមិវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "E",
+          "gradeLevelNameKm": "មធ្យម",
+          "id": "8f2c2a4d-a339-4526-b28c-d0f503c69730",
+          "maxScore": 50,
+          "rank": 22,
+          "score": 28,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "History ",
+            "subjectNameKm": "ប្រវត្តិវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "A",
+          "gradeLevelNameKm": "ល្អប្រសើរ",
+          "id": "d56ca3ce-7b11-4839-844a-a7282546814d",
+          "maxScore": 50,
+          "rank": 1,
+          "score": 50,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Morality ",
+            "subjectNameKm": "សីលធម៌"
+          }
+        },
+        {
+          "gradeLevelNameEn": "C",
+          "gradeLevelNameKm": "ល្អ",
+          "id": "5ed9469c-262c-43f3-a243-14bd522b22a3",
+          "maxScore": 50,
+          "rank": 21,
+          "score": 40,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "English",
+            "subjectNameKm": "ភាសាអង់គ្លេស"
+          }
+        },
+        {
+          "gradeLevelNameEn": "A",
+          "gradeLevelNameKm": "ល្អប្រសើរ",
+          "id": "d07ceaa7-ea3a-4fc8-86ce-064bf551a4f6",
+          "maxScore": 50,
+          "rank": 7,
+          "score": 48,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "HOME EDUCATION",
+            "subjectNameKm": "គេហវិទ្យា"
+          }
+        }
+      ],
+      "serviceName": {
+        "enValue": "8 A",
+        "kmValue": "8 ក"
+      },
+      "student": {
+        "dob": "2009-09-13",
+        "i18nGender": {
+          "nameEn": "Female",
+          "nameKm": "ស្រី"
+        },
+        "id": "8ecdf177-5041-4eda-9c6e-1294ba6aea5e",
+        "latin": "CHHO GECHHO",
+        "name": "ឈ ហ្គេចហ៊",
+        "s3ProfileUri": "s3://pks-bucket-prod/uploads/1696394175-ឈ ហ្គេចហ៊.jpg"
+      }
+    },
+    {
+      "gradeLevelNameEn": "C",
+      "gradeLevelNameKm": "ល្អ",
+      "id": "e693a18d-f202-4698-8e3d-3fe131efc8ec",
+      "newGpa": 38.15384615384615,
+      "newRank": 4,
+      "newTotalScore": 496,
+      "scores": [
+        {
+          "gradeLevelNameEn": "C",
+          "gradeLevelNameKm": "ល្អ",
+          "id": "337ab3d0-5201-41f3-a553-63d9a06f4017",
+          "maxScore": 100,
+          "rank": 8,
+          "score": 75,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Khmer",
+            "subjectNameKm": "ភាសាខ្មែរ"
+          }
+        },
+        {
+          "gradeLevelNameEn": "B",
+          "gradeLevelNameKm": "ល្អណាស់",
+          "id": "36466071-62bf-4e77-9565-9df91795d5be",
+          "maxScore": 100,
+          "rank": 1,
+          "score": 87,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Mathematics ",
+            "subjectNameKm": "គណិតវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "D",
+          "gradeLevelNameKm": "ល្អបង្គួរ",
+          "id": "a8cdf10c-bb5a-420d-97e8-67ccd9841d9f",
+          "maxScore": 50,
+          "rank": 1,
+          "score": 35,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Physics ",
+            "subjectNameKm": "រូបវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "B",
+          "gradeLevelNameKm": "ល្អណាស់",
+          "id": "ce59ea3a-c6c1-4d9c-8e55-217a4264ec53",
+          "maxScore": 50,
+          "rank": 3,
+          "score": 44,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Chemistry ",
+            "subjectNameKm": "គីមីវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "9cee936f-3522-4d87-81c7-2866901b99de",
+          "maxScore": 50,
+          "rank": 16,
+          "score": 21,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Biology ",
+            "subjectNameKm": "ជីវវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "C",
+          "gradeLevelNameKm": "ល្អ",
+          "id": "aeabc6b2-3469-4bb8-8496-0a826fe4a63d",
+          "maxScore": 50,
+          "rank": 8,
+          "score": 39,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Earth Science",
+            "subjectNameKm": "ផែនដីវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "B",
+          "gradeLevelNameKm": "ល្អណាស់",
+          "id": "53eda87d-07c2-4c21-9067-c765ea3593b1",
+          "maxScore": 50,
+          "rank": 1,
+          "score": 45,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Geography ",
+            "subjectNameKm": "ភូមិវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "NA",
+          "gradeLevelNameKm": "មិនចាត់ថ្នាក់",
+          "id": "c60292b4-c2fc-440e-a03a-0b9b4898cfba",
+          "maxScore": 50,
+          "rank": 36,
+          "score": 0,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "History ",
+            "subjectNameKm": "ប្រវត្តិវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "A",
+          "gradeLevelNameKm": "ល្អប្រសើរ",
+          "id": "10d55f6a-9716-45ce-9f76-fbedbce26f7f",
+          "maxScore": 50,
+          "rank": 1,
+          "score": 50,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Morality ",
+            "subjectNameKm": "សីលធម៌"
+          }
+        },
+        {
+          "gradeLevelNameEn": "A",
+          "gradeLevelNameKm": "ល្អប្រសើរ",
+          "id": "196eaa23-0735-4e4a-a8a4-a7ba39f34f0a",
+          "maxScore": 50,
+          "rank": 1,
+          "score": 50,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "English",
+            "subjectNameKm": "ភាសាអង់គ្លេស"
+          }
+        },
+        {
+          "gradeLevelNameEn": "A",
+          "gradeLevelNameKm": "ល្អប្រសើរ",
+          "id": "4c67e7f1-8818-4068-a17a-2246fe769627",
+          "maxScore": 50,
+          "rank": 1,
+          "score": 50,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "HOME EDUCATION",
+            "subjectNameKm": "គេហវិទ្យា"
+          }
+        }
+      ],
+      "serviceName": {
+        "enValue": "8 A",
+        "kmValue": "8 ក"
+      },
+      "student": {
+        "dob": "2010-08-08",
+        "i18nGender": {
+          "nameEn": "Female",
+          "nameKm": "ស្រី"
+        },
+        "id": "db674ee4-aa4e-425b-a09f-4961c0384b62",
+        "latin": "CHHEA KIMCHOU",
+        "name": "ឈា គឹមជូ",
+        "s3ProfileUri": "s3://pks-bucket-prod/uploads/1696394175-ឈា គីមជូ.jpg"
+      }
+    },
+    {
+      "gradeLevelNameEn": "B",
+      "gradeLevelNameKm": "ល្អណាស់",
+      "id": "f08ab9c3-17fd-4cae-8bf9-0af6a3838c3e",
+      "newGpa": 42.92307692307693,
+      "newRank": 2,
+      "newTotalScore": 558,
+      "scores": [
+        {
+          "gradeLevelNameEn": "B",
+          "gradeLevelNameKm": "ល្អណាស់",
+          "id": "203b2f6a-2e78-4283-894d-5ea7da6614e9",
+          "maxScore": 100,
+          "rank": 6,
+          "score": 83,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Khmer",
+            "subjectNameKm": "ភាសាខ្មែរ"
+          }
+        },
+        {
+          "gradeLevelNameEn": "C",
+          "gradeLevelNameKm": "ល្អ",
+          "id": "45d84017-e0b4-4ca6-9850-1bb799e2566f",
+          "maxScore": 100,
+          "rank": 5,
+          "score": 75,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Mathematics ",
+            "subjectNameKm": "គណិតវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "D",
+          "gradeLevelNameKm": "ល្អបង្គួរ",
+          "id": "08ac07d4-5360-4b8a-b861-02a2219fa2fe",
+          "maxScore": 50,
+          "rank": 1,
+          "score": 35,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Physics ",
+            "subjectNameKm": "រូបវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "B",
+          "gradeLevelNameKm": "ល្អណាស់",
+          "id": "31fbadd8-ccd6-4cdd-bb23-7f68924e0cd9",
+          "maxScore": 50,
+          "rank": 3,
+          "score": 44,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Chemistry ",
+            "subjectNameKm": "គីមីវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "C",
+          "gradeLevelNameKm": "ល្អ",
+          "id": "2a590b08-7e9f-43c7-af8a-a332527405d7",
+          "maxScore": 50,
+          "rank": 1,
+          "score": 36,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Biology ",
+            "subjectNameKm": "ជីវវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "C",
+          "gradeLevelNameKm": "ល្អ",
+          "id": "2879ef1a-cc7b-4141-924b-e32aadace5ef",
+          "maxScore": 50,
+          "rank": 2,
+          "score": 40,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Earth Science",
+            "subjectNameKm": "ផែនដីវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "B",
+          "gradeLevelNameKm": "ល្អណាស់",
+          "id": "d4dd2128-dc70-4a3b-82e5-2b9af2423264",
+          "maxScore": 50,
+          "rank": 1,
+          "score": 45,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Geography ",
+            "subjectNameKm": "ភូមិវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "A",
+          "gradeLevelNameKm": "ល្អប្រសើរ",
+          "id": "118717e9-2e2c-4171-acf8-5407063d7331",
+          "maxScore": 50,
+          "rank": 1,
+          "score": 50,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "History ",
+            "subjectNameKm": "ប្រវត្តិវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "A",
+          "gradeLevelNameKm": "ល្អប្រសើរ",
+          "id": "0e1b882c-3e3c-404c-ba36-d1f919e6e7e6",
+          "maxScore": 50,
+          "rank": 1,
+          "score": 50,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Morality ",
+            "subjectNameKm": "សីលធម៌"
+          }
+        },
+        {
+          "gradeLevelNameEn": "A",
+          "gradeLevelNameKm": "ល្អប្រសើរ",
+          "id": "f2bf3e54-bb57-4a18-8633-59fa256a136e",
+          "maxScore": 50,
+          "rank": 1,
+          "score": 50,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "English",
+            "subjectNameKm": "ភាសាអង់គ្លេស"
+          }
+        },
+        {
+          "gradeLevelNameEn": "A",
+          "gradeLevelNameKm": "ល្អប្រសើរ",
+          "id": "cab6c115-b2a7-4f9e-aa01-1514cbfd374b",
+          "maxScore": 50,
+          "rank": 1,
+          "score": 50,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "HOME EDUCATION",
+            "subjectNameKm": "គេហវិទ្យា"
+          }
+        }
+      ],
+      "serviceName": {
+        "enValue": "8 A",
+        "kmValue": "8 ក"
+      },
+      "student": {
+        "dob": "2010-10-29",
+        "i18nGender": {
+          "nameEn": "Female",
+          "nameKm": "ស្រី"
+        },
+        "id": "c4df3e32-4135-4d28-b762-7fd31228fb3d",
+        "latin": "CHHEANG CHANNIZA",
+        "name": "ឈៀង ចន្ទនិហ្សា",
+        "s3ProfileUri": "s3://pks-bucket-prod/uploads/dd1f4e2b-2a5d-4ed3-95c2-cda3fda8f030-4b865913-cc8f-47be-83db-37f21ad974ad-ឈៀង ចន្ទនិហ្សា ៩A.jpg"
+      }
+    },
+    {
+      "gradeLevelNameEn": "B",
+      "gradeLevelNameKm": "ល្អណាស់",
+      "id": "faa02e26-586a-46bb-849e-3902b96d0ea1",
+      "newGpa": 44.76923076923077,
+      "newRank": 1,
+      "newTotalScore": 582,
+      "scores": [
+        {
+          "gradeLevelNameEn": "A",
+          "gradeLevelNameKm": "ល្អប្រសើរ",
+          "id": "49da5e24-b355-4e5c-9d50-d33210d5a638",
+          "maxScore": 100,
+          "rank": 1,
+          "score": 100,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Khmer",
+            "subjectNameKm": "ភាសាខ្មែរ"
+          }
+        },
+        {
+          "gradeLevelNameEn": "B",
+          "gradeLevelNameKm": "ល្អណាស់",
+          "id": "e882ec17-5f7c-417b-b51e-2ffec4ce1cdf",
+          "maxScore": 100,
+          "rank": 2,
+          "score": 85,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Mathematics ",
+            "subjectNameKm": "គណិតវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "D",
+          "gradeLevelNameKm": "ល្អបង្គួរ",
+          "id": "a1c172a2-6eb2-42b2-83e8-74781828a51f",
+          "maxScore": 50,
+          "rank": 1,
+          "score": 35,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Physics ",
+            "subjectNameKm": "រូបវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "B",
+          "gradeLevelNameKm": "ល្អណាស់",
+          "id": "5c749d1e-3829-4994-a1b6-5e9dcd45ae5d",
+          "maxScore": 50,
+          "rank": 7,
+          "score": 41,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Chemistry ",
+            "subjectNameKm": "គីមីវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "D",
+          "gradeLevelNameKm": "ល្អបង្គួរ",
+          "id": "02908ffd-3c76-4370-b14f-8afb28280d36",
+          "maxScore": 50,
+          "rank": 2,
+          "score": 35,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Biology ",
+            "subjectNameKm": "ជីវវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "B",
+          "gradeLevelNameKm": "ល្អណាស់",
+          "id": "04915ed8-c17e-41c8-968c-1bce39c37342",
+          "maxScore": 50,
+          "rank": 1,
+          "score": 41,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Earth Science",
+            "subjectNameKm": "ផែនដីវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "B",
+          "gradeLevelNameKm": "ល្អណាស់",
+          "id": "74addf22-93ab-4663-8096-fad17d157f86",
+          "maxScore": 50,
+          "rank": 1,
+          "score": 45,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Geography ",
+            "subjectNameKm": "ភូមិវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "A",
+          "gradeLevelNameKm": "ល្អប្រសើរ",
+          "id": "6221d4ae-f554-475a-9f2e-751d63ebf426",
+          "maxScore": 50,
+          "rank": 1,
+          "score": 50,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "History ",
+            "subjectNameKm": "ប្រវត្តិវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "A",
+          "gradeLevelNameKm": "ល្អប្រសើរ",
+          "id": "ca1d0977-a858-48c0-8e9e-5eccfc9709ef",
+          "maxScore": 50,
+          "rank": 1,
+          "score": 50,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Morality ",
+            "subjectNameKm": "សីលធម៌"
+          }
+        },
+        {
+          "gradeLevelNameEn": "A",
+          "gradeLevelNameKm": "ល្អប្រសើរ",
+          "id": "ec990ae4-601d-43ee-b4c8-699fab2a4c19",
+          "maxScore": 50,
+          "rank": 1,
+          "score": 50,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "English",
+            "subjectNameKm": "ភាសាអង់គ្លេស"
+          }
+        },
+        {
+          "gradeLevelNameEn": "A",
+          "gradeLevelNameKm": "ល្អប្រសើរ",
+          "id": "f87a9547-91f3-482a-9c98-c71455c471af",
+          "maxScore": 50,
+          "rank": 1,
+          "score": 50,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "HOME EDUCATION",
+            "subjectNameKm": "គេហវិទ្យា"
+          }
+        }
+      ],
+      "serviceName": {
+        "enValue": "8 A",
+        "kmValue": "8 ក"
+      },
+      "student": {
+        "dob": "2010-10-02",
+        "i18nGender": {
+          "nameEn": "Male",
+          "nameKm": "ប្រុស"
+        },
+        "id": "bcad51b6-8ad0-4c88-9e83-b8fbf7baed27",
+        "latin": "TAL VICHEA",
+        "name": "តាល់ វិជ្ជា",
+        "s3ProfileUri": "s3://pks-bucket-prod/uploads/1696394176-តាល់ វិជ្ជា.jpg"
+      }
+    },
+    {
+      "gradeLevelNameEn": "F",
+      "gradeLevelNameKm": "ខ្សោយ",
+      "id": "d4b553d5-c8cd-4386-a10b-d7c544552983",
+      "newGpa": 23.923076923076923,
+      "newRank": 27,
+      "newTotalScore": 311,
+      "scores": [
+        {
+          "gradeLevelNameEn": "D",
+          "gradeLevelNameKm": "ល្អបង្គួរ",
+          "id": "585fb0b2-bd0e-4b87-8f6c-5f6cf0cca15a",
+          "maxScore": 100,
+          "rank": 11,
+          "score": 70,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Khmer",
+            "subjectNameKm": "ភាសាខ្មែរ"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "5a5be51f-56eb-4315-8d2e-a77d2958b0f8",
+          "maxScore": 100,
+          "rank": 15,
+          "score": 35,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Mathematics ",
+            "subjectNameKm": "គណិតវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "89e3670b-4c8e-44ca-a5e8-4fd883bf694d",
+          "maxScore": 50,
+          "rank": 33,
+          "score": 5,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Physics ",
+            "subjectNameKm": "រូបវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "D",
+          "gradeLevelNameKm": "ល្អបង្គួរ",
+          "id": "8282f6e8-61c5-44ca-8ced-fb2927e66b00",
+          "maxScore": 50,
+          "rank": 12,
+          "score": 31,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Chemistry ",
+            "subjectNameKm": "គីមីវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "307f25c2-02e0-47ba-ac10-6c46e0c5e46e",
+          "maxScore": 50,
+          "rank": 33,
+          "score": 10,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Biology ",
+            "subjectNameKm": "ជីវវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "C",
+          "gradeLevelNameKm": "ល្អ",
+          "id": "d047c3af-4d40-4e33-86c1-5be404b57aee",
+          "maxScore": 50,
+          "rank": 8,
+          "score": 39,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Earth Science",
+            "subjectNameKm": "ផែនដីវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "acb41e21-faee-4128-b73d-6d03ae41c431",
+          "maxScore": 50,
+          "rank": 35,
+          "score": 5,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Geography ",
+            "subjectNameKm": "ភូមិវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "D",
+          "gradeLevelNameKm": "ល្អបង្គួរ",
+          "id": "6195a3e6-b1d3-407f-b95e-0e3cf904565f",
+          "maxScore": 50,
+          "rank": 12,
+          "score": 35,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "History ",
+            "subjectNameKm": "ប្រវត្តិវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "C",
+          "gradeLevelNameKm": "ល្អ",
+          "id": "f389cffb-214a-45b7-b73e-f63a6186a4be",
+          "maxScore": 50,
+          "rank": 21,
+          "score": 36,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Morality ",
+            "subjectNameKm": "សីលធម៌"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "7f8eb87d-32b8-4d38-b3c9-7d59a181c83f",
+          "maxScore": 50,
+          "rank": 32,
+          "score": 5,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "English",
+            "subjectNameKm": "ភាសាអង់គ្លេស"
+          }
+        },
+        {
+          "gradeLevelNameEn": "C",
+          "gradeLevelNameKm": "ល្អ",
+          "id": "2612d0fe-ce1b-4f2d-add0-3a578ff82592",
+          "maxScore": 50,
+          "rank": 19,
+          "score": 40,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "HOME EDUCATION",
+            "subjectNameKm": "គេហវិទ្យា"
+          }
+        }
+      ],
+      "serviceName": {
+        "enValue": "8 A",
+        "kmValue": "8 ក"
+      },
+      "student": {
+        "dob": "2011-03-28",
+        "i18nGender": {
+          "nameEn": "Male",
+          "nameKm": "ប្រុស"
+        },
+        "id": "75d7cf50-bed8-4879-95b6-0b1a872a0147",
+        "latin": "TAING UONGMENG",
+        "name": "តាំង អ៊ួងម៉េង",
+        "s3ProfileUri": "s3://pks-bucket-prod/uploads/1696394177-តាំង អ៊ួងម៉េង.jpg"
+      }
+    },
+    {
+      "gradeLevelNameEn": "C",
+      "gradeLevelNameKm": "ល្អ",
+      "id": "3443acc7-bff6-4cd9-95b6-8fdf34463e79",
+      "newGpa": 36.46153846153846,
+      "newRank": 7,
+      "newTotalScore": 474,
+      "scores": [
+        {
+          "gradeLevelNameEn": "B",
+          "gradeLevelNameKm": "ល្អណាស់",
+          "id": "074e845f-c7f0-4efd-a2b4-2657554efad9",
+          "maxScore": 100,
+          "rank": 3,
+          "score": 87,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Khmer",
+            "subjectNameKm": "ភាសាខ្មែរ"
+          }
+        },
+        {
+          "gradeLevelNameEn": "C",
+          "gradeLevelNameKm": "ល្អ",
+          "id": "549ec2a6-3bf7-40c1-aaf7-88e610476872",
+          "maxScore": 100,
+          "rank": 5,
+          "score": 75,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Mathematics ",
+            "subjectNameKm": "គណិតវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "ee12bfa4-d15c-4fde-aff1-57d60f6b03d8",
+          "maxScore": 50,
+          "rank": 33,
+          "score": 5,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Physics ",
+            "subjectNameKm": "រូបវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "C",
+          "gradeLevelNameKm": "ល្អ",
+          "id": "dd3bf46d-7501-40fe-99da-8a5ee9dd77f3",
+          "maxScore": 50,
+          "rank": 10,
+          "score": 38,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Chemistry ",
+            "subjectNameKm": "គីមីវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "E",
+          "gradeLevelNameKm": "មធ្យម",
+          "id": "ba723cd2-8163-4c0d-ad59-01680da5cb00",
+          "maxScore": 50,
+          "rank": 12,
+          "score": 25,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Biology ",
+            "subjectNameKm": "ជីវវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "C",
+          "gradeLevelNameKm": "ល្អ",
+          "id": "e2dc1de5-2c62-4e0a-b6a0-432224dde0b1",
+          "maxScore": 50,
+          "rank": 12,
+          "score": 38,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Earth Science",
+            "subjectNameKm": "ផែនដីវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "E",
+          "gradeLevelNameKm": "មធ្យម",
+          "id": "72ebb3cc-2d70-4887-8cb5-25ef2712a7d3",
+          "maxScore": 50,
+          "rank": 17,
+          "score": 25,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Geography ",
+            "subjectNameKm": "ភូមិវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "C",
+          "gradeLevelNameKm": "ល្អ",
+          "id": "c1e17209-b6f8-4e10-bc64-a830c34af8f6",
+          "maxScore": 50,
+          "rank": 6,
+          "score": 40,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "History ",
+            "subjectNameKm": "ប្រវត្តិវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "B",
+          "gradeLevelNameKm": "ល្អណាស់",
+          "id": "150057a0-9239-4a62-a2e6-2abc650d9c1f",
+          "maxScore": 50,
+          "rank": 13,
+          "score": 45,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Morality ",
+            "subjectNameKm": "សីលធម៌"
+          }
+        },
+        {
+          "gradeLevelNameEn": "A",
+          "gradeLevelNameKm": "ល្អប្រសើរ",
+          "id": "ef655285-a873-47d8-b757-3ee0e3d439ea",
+          "maxScore": 50,
+          "rank": 16,
+          "score": 46,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "English",
+            "subjectNameKm": "ភាសាអង់គ្លេស"
+          }
+        },
+        {
+          "gradeLevelNameEn": "A",
+          "gradeLevelNameKm": "ល្អប្រសើរ",
+          "id": "5c3ee217-97f0-4a0b-b797-51973e2844a7",
+          "maxScore": 50,
+          "rank": 1,
+          "score": 50,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "HOME EDUCATION",
+            "subjectNameKm": "គេហវិទ្យា"
+          }
+        }
+      ],
+      "serviceName": {
+        "enValue": "8 A",
+        "kmValue": "8 ក"
+      },
+      "student": {
+        "dob": "2009-05-09",
+        "i18nGender": {
+          "nameEn": "Male",
+          "nameKm": "ប្រុស"
+        },
+        "id": "4fdb724a-9a45-45db-a78c-8df711e89fb3",
+        "latin": "THY CHANNY",
+        "name": "ធី ចាន់នី",
+        "s3ProfileUri": "s3://pks-bucket-prod/uploads/1712298420-ធី ចាន់នី.jpg"
+      }
+    },
+    {
+      "gradeLevelNameEn": "E",
+      "gradeLevelNameKm": "មធ្យម",
+      "id": "a31be5bc-a307-415b-98fa-dd0402f3e2f1",
+      "newGpa": 27.153846153846157,
+      "newRank": 20,
+      "newTotalScore": 353,
+      "scores": [
+        {
+          "gradeLevelNameEn": "E",
+          "gradeLevelNameKm": "មធ្យម",
+          "id": "233fcf8b-ba67-4cf9-996c-0a473aca5326",
+          "maxScore": 100,
+          "rank": 19,
+          "score": 57,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Khmer",
+            "subjectNameKm": "ភាសាខ្មែរ"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "90b28aee-5fe7-433c-815b-e76efeef90a6",
+          "maxScore": 100,
+          "rank": 17,
+          "score": 30,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Mathematics ",
+            "subjectNameKm": "គណិតវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "f78af3f6-c98c-429d-b263-da5067e7fd40",
+          "maxScore": 50,
+          "rank": 22,
+          "score": 11,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Physics ",
+            "subjectNameKm": "រូបវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "E",
+          "gradeLevelNameKm": "មធ្យម",
+          "id": "274c9b63-3aa0-468e-87ae-5decdd819e30",
+          "maxScore": 50,
+          "rank": 16,
+          "score": 27,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Chemistry ",
+            "subjectNameKm": "គីមីវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "7dce5880-d105-4b86-bc07-e7e27edfed0b",
+          "maxScore": 50,
+          "rank": 17,
+          "score": 20,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Biology ",
+            "subjectNameKm": "ជីវវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "C",
+          "gradeLevelNameKm": "ល្អ",
+          "id": "b400e1c9-78f7-4f1f-873c-b728b6d76142",
+          "maxScore": 50,
+          "rank": 22,
+          "score": 37,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Earth Science",
+            "subjectNameKm": "ផែនដីវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "E",
+          "gradeLevelNameKm": "មធ្យម",
+          "id": "6f17e8ec-2d4b-436b-a280-602ec071679c",
+          "maxScore": 50,
+          "rank": 17,
+          "score": 25,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Geography ",
+            "subjectNameKm": "ភូមិវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "C",
+          "gradeLevelNameKm": "ល្អ",
+          "id": "906ca1a3-7788-4618-9059-5c7f5ce18ea7",
+          "maxScore": 50,
+          "rank": 6,
+          "score": 40,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "History ",
+            "subjectNameKm": "ប្រវត្តិវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "E",
+          "gradeLevelNameKm": "មធ្យម",
+          "id": "0c043109-9f52-4c8d-b989-60c8aa6eb989",
+          "maxScore": 50,
+          "rank": 27,
+          "score": 26,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Morality ",
+            "subjectNameKm": "សីលធម៌"
+          }
+        },
+        {
+          "gradeLevelNameEn": "A",
+          "gradeLevelNameKm": "ល្អប្រសើរ",
+          "id": "5fc56651-7267-465c-bb42-763c15228920",
+          "maxScore": 50,
+          "rank": 1,
+          "score": 50,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "English",
+            "subjectNameKm": "ភាសាអង់គ្លេស"
+          }
+        },
+        {
+          "gradeLevelNameEn": "E",
+          "gradeLevelNameKm": "មធ្យម",
+          "id": "aa4169c3-3308-4296-8412-54db394c0106",
+          "maxScore": 50,
+          "rank": 26,
+          "score": 30,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "HOME EDUCATION",
+            "subjectNameKm": "គេហវិទ្យា"
+          }
+        }
+      ],
+      "serviceName": {
+        "enValue": "8 A",
+        "kmValue": "8 ក"
+      },
+      "student": {
+        "dob": "2010-08-07",
+        "i18nGender": {
+          "nameEn": "Male",
+          "nameKm": "ប្រុស"
+        },
+        "id": "74e9aff3-807a-4dcf-852f-655723af6e29",
+        "latin": "BRAK VATHANA",
+        "name": "ប្រាក់ វឌ្ឍនា",
+        "s3ProfileUri": "s3://pks-bucket-prod/uploads/1696394178-ប្រាក់ វឌ្ឍនា.jpg"
+      }
+    },
+    {
+      "gradeLevelNameEn": "E",
+      "gradeLevelNameKm": "មធ្យម",
+      "id": "192e2df8-9a8a-418e-85c6-e2cae2bf8059",
+      "newGpa": 28.384615384615387,
+      "newRank": 17,
+      "newTotalScore": 369,
+      "scores": [
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "a643efaa-161c-4494-837e-5177179cc2a3",
+          "maxScore": 100,
+          "rank": 31,
+          "score": 45,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Khmer",
+            "subjectNameKm": "ភាសាខ្មែរ"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "c59765f3-7744-44db-8f88-f446f271cf63",
+          "maxScore": 100,
+          "rank": 17,
+          "score": 30,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Mathematics ",
+            "subjectNameKm": "គណិតវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "E",
+          "gradeLevelNameKm": "មធ្យម",
+          "id": "67bb5189-4979-4b32-b727-ac4a5964c93f",
+          "maxScore": 50,
+          "rank": 8,
+          "score": 28,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Physics ",
+            "subjectNameKm": "រូបវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "C",
+          "gradeLevelNameKm": "ល្អ",
+          "id": "ffb4d4cb-47b1-4914-bc3e-b9091c2a11e6",
+          "maxScore": 50,
+          "rank": 9,
+          "score": 39,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Chemistry ",
+            "subjectNameKm": "គីមីវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "D",
+          "gradeLevelNameKm": "ល្អបង្គួរ",
+          "id": "56c2db54-3ec3-4850-a56c-4943a7d12e57",
+          "maxScore": 50,
+          "rank": 4,
+          "score": 32,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Biology ",
+            "subjectNameKm": "ជីវវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "C",
+          "gradeLevelNameKm": "ល្អ",
+          "id": "d37629e7-de49-4523-9e8a-41549851dee2",
+          "maxScore": 50,
+          "rank": 27,
+          "score": 36,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Earth Science",
+            "subjectNameKm": "ផែនដីវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "D",
+          "gradeLevelNameKm": "ល្អបង្គួរ",
+          "id": "5d466718-33da-4248-a213-bccc8e4ad240",
+          "maxScore": 50,
+          "rank": 8,
+          "score": 35,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Geography ",
+            "subjectNameKm": "ភូមិវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "E",
+          "gradeLevelNameKm": "មធ្យម",
+          "id": "7b7f2b62-f61e-4e48-839e-efa724aa34a5",
+          "maxScore": 50,
+          "rank": 22,
+          "score": 28,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "History ",
+            "subjectNameKm": "ប្រវត្តិវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "E",
+          "gradeLevelNameKm": "មធ្យម",
+          "id": "711a557f-4ecb-45ff-886b-2339f104211b",
+          "maxScore": 50,
+          "rank": 26,
+          "score": 28,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Morality ",
+            "subjectNameKm": "សីលធម៌"
+          }
+        },
+        {
+          "gradeLevelNameEn": "E",
+          "gradeLevelNameKm": "មធ្យម",
+          "id": "e9390a70-c1d2-4a13-829c-6799c9537215",
+          "maxScore": 50,
+          "rank": 27,
+          "score": 30,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "English",
+            "subjectNameKm": "ភាសាអង់គ្លេស"
+          }
+        },
+        {
+          "gradeLevelNameEn": "C",
+          "gradeLevelNameKm": "ល្អ",
+          "id": "38e185d6-485d-42c6-a71f-aa584deb5503",
+          "maxScore": 50,
+          "rank": 22,
+          "score": 38,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "HOME EDUCATION",
+            "subjectNameKm": "គេហវិទ្យា"
+          }
+        }
+      ],
+      "serviceName": {
+        "enValue": "8 A",
+        "kmValue": "8 ក"
+      },
+      "student": {
+        "dob": "2009-04-26",
+        "i18nGender": {
+          "nameEn": "Male",
+          "nameKm": "ប្រុស"
+        },
+        "id": "58d2ec2a-2790-4561-80e5-56c552947411",
+        "latin": "POV DANATT",
+        "name": "ពៅ ដាណាត់ ",
+        "s3ProfileUri": "s3://pks-bucket-prod/uploads/9d3ddd7f-f5b1-4ec2-95fc-7ace58c0d3a0-bea90c63-90e3-43de-a571-7bd1c6872a16-ពៅ ចាណាត់ 1x1.jpg"
+      }
+    },
+    {
+      "gradeLevelNameEn": "D",
+      "gradeLevelNameKm": "ល្អបង្គួរ",
+      "id": "1ddb5aaf-f870-49c8-a2e1-8d0ea685b281",
+      "newGpa": 30.538461538461537,
+      "newRank": 15,
+      "newTotalScore": 397,
+      "scores": [
+        {
+          "gradeLevelNameEn": "D",
+          "gradeLevelNameKm": "ល្អបង្គួរ",
+          "id": "72d603b6-216c-4026-9807-52411083c388",
+          "maxScore": 100,
+          "rank": 11,
+          "score": 70,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Khmer",
+            "subjectNameKm": "ភាសាខ្មែរ"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "15c4fb6e-ce86-4ebc-89b4-b4500965793f",
+          "maxScore": 100,
+          "rank": 24,
+          "score": 20,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Mathematics ",
+            "subjectNameKm": "គណិតវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "76b07476-7e34-438b-8e49-9ffb676d62b9",
+          "maxScore": 50,
+          "rank": 22,
+          "score": 11,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Physics ",
+            "subjectNameKm": "រូបវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "E",
+          "gradeLevelNameKm": "មធ្យម",
+          "id": "53dbaa74-7273-4c01-b6fa-8e9cb1e06f9c",
+          "maxScore": 50,
+          "rank": 18,
+          "score": 26,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Chemistry ",
+            "subjectNameKm": "គីមីវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "E",
+          "gradeLevelNameKm": "មធ្យម",
+          "id": "da841ef6-3c9c-476e-9b3d-782e83787af1",
+          "maxScore": 50,
+          "rank": 9,
+          "score": 28,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Biology ",
+            "subjectNameKm": "ជីវវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "D",
+          "gradeLevelNameKm": "ល្អបង្គួរ",
+          "id": "0cac454d-1de3-46b5-a475-57854fdb096a",
+          "maxScore": 50,
+          "rank": 31,
+          "score": 35,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Earth Science",
+            "subjectNameKm": "ផែនដីវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "E",
+          "gradeLevelNameKm": "មធ្យម",
+          "id": "9c1c561c-5def-4377-99f8-810f5efee2df",
+          "maxScore": 50,
+          "rank": 11,
+          "score": 30,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Geography ",
+            "subjectNameKm": "ភូមិវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "C",
+          "gradeLevelNameKm": "ល្អ",
+          "id": "8dd1feb3-1049-423b-b2b3-5c15cc5c9a35",
+          "maxScore": 50,
+          "rank": 6,
+          "score": 40,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "History ",
+            "subjectNameKm": "ប្រវត្តិវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "C",
+          "gradeLevelNameKm": "ល្អ",
+          "id": "90bbc7cf-90a6-4bff-be23-7bbc1fa82387",
+          "maxScore": 50,
+          "rank": 19,
+          "score": 40,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Morality ",
+            "subjectNameKm": "សីលធម៌"
+          }
+        },
+        {
+          "gradeLevelNameEn": "A",
+          "gradeLevelNameKm": "ល្អប្រសើរ",
+          "id": "7545fb61-9d9f-4556-b6ea-0d71d4d1f064",
+          "maxScore": 50,
+          "rank": 1,
+          "score": 50,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "English",
+            "subjectNameKm": "ភាសាអង់គ្លេស"
+          }
+        },
+        {
+          "gradeLevelNameEn": "A",
+          "gradeLevelNameKm": "ល្អប្រសើរ",
+          "id": "bb443694-cb1f-43a1-9204-18879c81c331",
+          "maxScore": 50,
+          "rank": 10,
+          "score": 47,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "HOME EDUCATION",
+            "subjectNameKm": "គេហវិទ្យា"
+          }
+        }
+      ],
+      "serviceName": {
+        "enValue": "8 A",
+        "kmValue": "8 ក"
+      },
+      "student": {
+        "dob": "2011-08-02",
+        "i18nGender": {
+          "nameEn": "Female",
+          "nameKm": "ស្រី"
+        },
+        "id": "b6bc6ba8-53b6-4400-9d9d-b1af2b50c4f0",
+        "latin": "YEM SOKHANINA",
+        "name": "យ៉ែម សុខានីណា",
+        "s3ProfileUri": "s3://pks-bucket-prod/uploads/1696394178-យ៉ែម សុខានីណា.jpg"
+      }
+    },
+    {
+      "gradeLevelNameEn": "C",
+      "gradeLevelNameKm": "ល្អ",
+      "id": "078f406a-a355-4604-8c30-319d3e020497",
+      "newGpa": 39.92307692307692,
+      "newRank": 3,
+      "newTotalScore": 519,
+      "scores": [
+        {
+          "gradeLevelNameEn": "A",
+          "gradeLevelNameKm": "ល្អប្រសើរ",
+          "id": "b86ba63a-c2e8-436d-b1e0-fcbd279dc17a",
+          "maxScore": 100,
+          "rank": 2,
+          "score": 95,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Khmer",
+            "subjectNameKm": "ភាសាខ្មែរ"
+          }
+        },
+        {
+          "gradeLevelNameEn": "B",
+          "gradeLevelNameKm": "ល្អណាស់",
+          "id": "7bc06670-e09d-49f2-872d-b1a4af0f9d56",
+          "maxScore": 100,
+          "rank": 4,
+          "score": 84,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Mathematics ",
+            "subjectNameKm": "គណិតវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "abed1c07-320b-481f-9516-d428cbbae44e",
+          "maxScore": 50,
+          "rank": 22,
+          "score": 11,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Physics ",
+            "subjectNameKm": "រូបវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "D",
+          "gradeLevelNameKm": "ល្អបង្គួរ",
+          "id": "9ab63c66-dff9-43e7-97df-56ffcba6fede",
+          "maxScore": 50,
+          "rank": 12,
+          "score": 31,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Chemistry ",
+            "subjectNameKm": "គីមីវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "D",
+          "gradeLevelNameKm": "ល្អបង្គួរ",
+          "id": "0646bb6b-b50e-4fa2-935f-24e14933d90a",
+          "maxScore": 50,
+          "rank": 4,
+          "score": 32,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Biology ",
+            "subjectNameKm": "ជីវវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "C",
+          "gradeLevelNameKm": "ល្អ",
+          "id": "d9575e09-b72d-4264-afcb-894bc38f6ba6",
+          "maxScore": 50,
+          "rank": 27,
+          "score": 36,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Earth Science",
+            "subjectNameKm": "ផែនដីវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "C",
+          "gradeLevelNameKm": "ល្អ",
+          "id": "a40b2c02-3cbc-4efe-b27a-1711c8fbba7a",
+          "maxScore": 50,
+          "rank": 5,
+          "score": 40,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Geography ",
+            "subjectNameKm": "ភូមិវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "C",
+          "gradeLevelNameKm": "ល្អ",
+          "id": "a6bd0e9b-baeb-4587-bd41-c1285eb0b1b8",
+          "maxScore": 50,
+          "rank": 6,
+          "score": 40,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "History ",
+            "subjectNameKm": "ប្រវត្តិវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "A",
+          "gradeLevelNameKm": "ល្អប្រសើរ",
+          "id": "4478bf6b-fc69-41f4-9aa2-f53e0e570fb9",
+          "maxScore": 50,
+          "rank": 1,
+          "score": 50,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Morality ",
+            "subjectNameKm": "សីលធម៌"
+          }
+        },
+        {
+          "gradeLevelNameEn": "A",
+          "gradeLevelNameKm": "ល្អប្រសើរ",
+          "id": "7a9c64ab-9c60-4b51-8686-1b5ddb151983",
+          "maxScore": 50,
+          "rank": 1,
+          "score": 50,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "English",
+            "subjectNameKm": "ភាសាអង់គ្លេស"
+          }
+        },
+        {
+          "gradeLevelNameEn": "A",
+          "gradeLevelNameKm": "ល្អប្រសើរ",
+          "id": "ce9cf6fc-b1dd-4c5d-9a00-e47b9efaea14",
+          "maxScore": 50,
+          "rank": 1,
+          "score": 50,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "HOME EDUCATION",
+            "subjectNameKm": "គេហវិទ្យា"
+          }
+        }
+      ],
+      "serviceName": {
+        "enValue": "8 A",
+        "kmValue": "8 ក"
+      },
+      "student": {
+        "dob": "2010-12-17",
+        "i18nGender": {
+          "nameEn": "Male",
+          "nameKm": "ប្រុស"
+        },
+        "id": "af1e08e4-0245-460f-852a-05854189a11f",
+        "latin": "RAWDH LYHENG",
+        "name": "រតន៍​ លីហេង",
+        "s3ProfileUri": "s3://pks-bucket-prod/uploads/1696394179-រតន៏ លីហេង.jpg"
+      }
+    },
+    {
+      "gradeLevelNameEn": "D",
+      "gradeLevelNameKm": "ល្អបង្គួរ",
+      "id": "1807fac8-b622-4b7d-b36f-f23544516911",
+      "newGpa": 31.384615384615383,
+      "newRank": 12,
+      "newTotalScore": 408,
+      "scores": [
+        {
+          "gradeLevelNameEn": "C",
+          "gradeLevelNameKm": "ល្អ",
+          "id": "8197cf0e-3eb9-4a37-aff8-265455618401",
+          "maxScore": 100,
+          "rank": 7,
+          "score": 80,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Khmer",
+            "subjectNameKm": "ភាសាខ្មែរ"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "a51b21df-da82-47af-a0ba-eaa424a44bc3",
+          "maxScore": 100,
+          "rank": 27,
+          "score": 15,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Mathematics ",
+            "subjectNameKm": "គណិតវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "D",
+          "gradeLevelNameKm": "ល្អបង្គួរ",
+          "id": "56bb9654-f49e-4768-82fb-7bcd921f1607",
+          "maxScore": 50,
+          "rank": 1,
+          "score": 35,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Physics ",
+            "subjectNameKm": "រូបវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "971d7940-0d67-4f1b-a94e-4a9e0570991f",
+          "maxScore": 50,
+          "rank": 30,
+          "score": 16,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Chemistry ",
+            "subjectNameKm": "គីមីវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "bd895771-d30b-4dec-8de3-90d5806db43b",
+          "maxScore": 50,
+          "rank": 17,
+          "score": 20,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Biology ",
+            "subjectNameKm": "ជីវវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "C",
+          "gradeLevelNameKm": "ល្អ",
+          "id": "c7783c71-476f-47c2-ab42-2bb542264633",
+          "maxScore": 50,
+          "rank": 8,
+          "score": 39,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Earth Science",
+            "subjectNameKm": "ផែនដីវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "E",
+          "gradeLevelNameKm": "មធ្យម",
+          "id": "207a88dd-f58c-443c-86bf-ef97ecf02e58",
+          "maxScore": 50,
+          "rank": 11,
+          "score": 30,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Geography ",
+            "subjectNameKm": "ភូមិវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "D",
+          "gradeLevelNameKm": "ល្អបង្គួរ",
+          "id": "3d3cf0c8-d293-4130-ad9e-4d9126d24910",
+          "maxScore": 50,
+          "rank": 12,
+          "score": 35,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "History ",
+            "subjectNameKm": "ប្រវត្តិវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "A",
+          "gradeLevelNameKm": "ល្អប្រសើរ",
+          "id": "6591a3ad-d0a8-4965-8e34-a50eddfa9f58",
+          "maxScore": 50,
+          "rank": 1,
+          "score": 50,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Morality ",
+            "subjectNameKm": "សីលធម៌"
+          }
+        },
+        {
+          "gradeLevelNameEn": "B",
+          "gradeLevelNameKm": "ល្អណាស់",
+          "id": "fef976f9-4719-4f00-a205-86ab993ff1a4",
+          "maxScore": 50,
+          "rank": 17,
+          "score": 45,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "English",
+            "subjectNameKm": "ភាសាអង់គ្លេស"
+          }
+        },
+        {
+          "gradeLevelNameEn": "B",
+          "gradeLevelNameKm": "ល្អណាស់",
+          "id": "e7d3c315-37da-4860-a29e-c3e16f10bfb4",
+          "maxScore": 50,
+          "rank": 18,
+          "score": 43,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "HOME EDUCATION",
+            "subjectNameKm": "គេហវិទ្យា"
+          }
+        }
+      ],
+      "serviceName": {
+        "enValue": "8 A",
+        "kmValue": "8 ក"
+      },
+      "student": {
+        "dob": "2010-01-03",
+        "i18nGender": {
+          "nameEn": "Female",
+          "nameKm": "ស្រី"
+        },
+        "id": "34dab6f2-a2ba-49fd-8856-97322f7c5ce1",
+        "latin": "RIN SONITA",
+        "name": "រិន សុនីតា",
+        "s3ProfileUri": "s3://pks-bucket-prod/uploads/1696394179-រិន សុនីតា.jpg"
+      }
+    },
+    {
+      "gradeLevelNameEn": "NA",
+      "gradeLevelNameKm": "មិនចាត់ថ្នាក់",
+      "id": "93095c3e-d396-4423-97d3-62d9f0918560",
+      "newGpa": 0,
+      "newRank": 37,
+      "newTotalScore": 0,
+      "scores": [
+        {
+          "gradeLevelNameEn": "NA",
+          "gradeLevelNameKm": "មិនចាត់ថ្នាក់",
+          "id": "c2ac1bf6-dc46-4fd5-a24d-ec09f78947bd",
+          "maxScore": 100,
+          "rank": 37,
+          "score": 0,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Khmer",
+            "subjectNameKm": "ភាសាខ្មែរ"
+          }
+        },
+        {
+          "gradeLevelNameEn": "NA",
+          "gradeLevelNameKm": "មិនចាត់ថ្នាក់",
+          "id": "9d7d4637-3732-419d-8ff3-b959926c9027",
+          "maxScore": 100,
+          "rank": 37,
+          "score": 0,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Mathematics ",
+            "subjectNameKm": "គណិតវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "NA",
+          "gradeLevelNameKm": "មិនចាត់ថ្នាក់",
+          "id": "acf22172-d3c8-4b34-9e23-57fe3deaa2c1",
+          "maxScore": 50,
+          "rank": 37,
+          "score": 0,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Physics ",
+            "subjectNameKm": "រូបវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "NA",
+          "gradeLevelNameKm": "មិនចាត់ថ្នាក់",
+          "id": "e1d95534-2ba1-43de-a96f-dbcec15f81d4",
+          "maxScore": 50,
+          "rank": 37,
+          "score": 0,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Chemistry ",
+            "subjectNameKm": "គីមីវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "NA",
+          "gradeLevelNameKm": "មិនចាត់ថ្នាក់",
+          "id": "d97e8841-e2b8-46cb-be53-19855fac822c",
+          "maxScore": 50,
+          "rank": 37,
+          "score": 0,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Biology ",
+            "subjectNameKm": "ជីវវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "NA",
+          "gradeLevelNameKm": "មិនចាត់ថ្នាក់",
+          "id": "eae6cb71-f079-448f-b5e6-7d5af54a8895",
+          "maxScore": 50,
+          "rank": 37,
+          "score": 0,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Earth Science",
+            "subjectNameKm": "ផែនដីវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "NA",
+          "gradeLevelNameKm": "មិនចាត់ថ្នាក់",
+          "id": "dbca30d7-2c55-4ecd-a708-354ec4001756",
+          "maxScore": 50,
+          "rank": 37,
+          "score": 0,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Geography ",
+            "subjectNameKm": "ភូមិវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "NA",
+          "gradeLevelNameKm": "មិនចាត់ថ្នាក់",
+          "id": "a7584cdf-d28b-49ab-83e0-3daddf46cbac",
+          "maxScore": 50,
+          "rank": 36,
+          "score": 0,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "History ",
+            "subjectNameKm": "ប្រវត្តិវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "NA",
+          "gradeLevelNameKm": "មិនចាត់ថ្នាក់",
+          "id": "4d26fd20-e29b-43dd-846e-db59635da167",
+          "maxScore": 50,
+          "rank": 37,
+          "score": 0,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Morality ",
+            "subjectNameKm": "សីលធម៌"
+          }
+        },
+        {
+          "gradeLevelNameEn": "NA",
+          "gradeLevelNameKm": "មិនចាត់ថ្នាក់",
+          "id": "aeedcd3e-d358-4e78-9b1e-c99d1914bcb3",
+          "maxScore": 50,
+          "rank": 37,
+          "score": 0,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "English",
+            "subjectNameKm": "ភាសាអង់គ្លេស"
+          }
+        },
+        {
+          "gradeLevelNameEn": "NA",
+          "gradeLevelNameKm": "មិនចាត់ថ្នាក់",
+          "id": "7812c133-2c27-4cb3-8b90-fd21fa91cc83",
+          "maxScore": 50,
+          "rank": 37,
+          "score": 0,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "HOME EDUCATION",
+            "subjectNameKm": "គេហវិទ្យា"
+          }
+        }
+      ],
+      "serviceName": {
+        "enValue": "8 A",
+        "kmValue": "8 ក"
+      },
+      "student": {
+        "dob": "2009-12-27",
+        "i18nGender": {
+          "nameEn": "Male",
+          "nameKm": "ប្រុស"
+        },
+        "id": "93e8d0b1-d598-4e95-8aff-9b27317f6dfb",
+        "latin": "RONG CHINGVOR",
+        "name": "រ៉ុង ជីងវ័រ",
+        "s3ProfileUri": "s3://pks-bucket-prod/uploads/1696394207-រ៉ុង ជីងវ័រ.jpg"
+      }
+    },
+    {
+      "gradeLevelNameEn": "E",
+      "gradeLevelNameKm": "មធ្យម",
+      "id": "4ea681f5-8a52-44c3-9493-7b37760e112a",
+      "newGpa": 27.307692307692307,
+      "newRank": 19,
+      "newTotalScore": 355,
+      "scores": [
+        {
+          "gradeLevelNameEn": "D",
+          "gradeLevelNameKm": "ល្អបង្គួរ",
+          "id": "735a25b6-6502-439c-b815-9b741bd67b74",
+          "maxScore": 100,
+          "rank": 16,
+          "score": 69,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Khmer",
+            "subjectNameKm": "ភាសាខ្មែរ"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "6870182b-7b67-437d-945b-534bceb49881",
+          "maxScore": 100,
+          "rank": 11,
+          "score": 45,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Mathematics ",
+            "subjectNameKm": "គណិតវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "52e9beb8-d8d1-47b3-b5c5-bc488daecc46",
+          "maxScore": 50,
+          "rank": 22,
+          "score": 11,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Physics ",
+            "subjectNameKm": "រូបវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "B",
+          "gradeLevelNameKm": "ល្អណាស់",
+          "id": "f569c983-25a6-4dda-80c6-fdd5b9b77e18",
+          "maxScore": 50,
+          "rank": 2,
+          "score": 45,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Chemistry ",
+            "subjectNameKm": "គីមីវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "18026c8f-31e9-42a4-9339-7b14097288d1",
+          "maxScore": 50,
+          "rank": 28,
+          "score": 12,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Biology ",
+            "subjectNameKm": "ជីវវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "C",
+          "gradeLevelNameKm": "ល្អ",
+          "id": "6af6daa2-0b5f-41e5-9a42-5a1a5e596fce",
+          "maxScore": 50,
+          "rank": 12,
+          "score": 38,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Earth Science",
+            "subjectNameKm": "ផែនដីវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "E",
+          "gradeLevelNameKm": "មធ្យម",
+          "id": "d4bbee8f-aec6-4d78-a0ea-07c7d93de65c",
+          "maxScore": 50,
+          "rank": 11,
+          "score": 30,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Geography ",
+            "subjectNameKm": "ភូមិវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "C",
+          "gradeLevelNameKm": "ល្អ",
+          "id": "305c184f-eb79-4442-bfd3-9cd6bb4ce296",
+          "maxScore": 50,
+          "rank": 6,
+          "score": 40,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "History ",
+            "subjectNameKm": "ប្រវត្តិវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "D",
+          "gradeLevelNameKm": "ល្អបង្គួរ",
+          "id": "e355d0fa-aeea-4180-b942-e60a9cef3584",
+          "maxScore": 50,
+          "rank": 22,
+          "score": 35,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Morality ",
+            "subjectNameKm": "សីលធម៌"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "a2ae4dc4-b530-479a-a0f2-3b7bfbb91c0f",
+          "maxScore": 50,
+          "rank": 32,
+          "score": 5,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "English",
+            "subjectNameKm": "ភាសាអង់គ្លេស"
+          }
+        },
+        {
+          "gradeLevelNameEn": "E",
+          "gradeLevelNameKm": "មធ្យម",
+          "id": "e9b66213-2221-4324-8ee7-6f81773a20e3",
+          "maxScore": 50,
+          "rank": 28,
+          "score": 25,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "HOME EDUCATION",
+            "subjectNameKm": "គេហវិទ្យា"
+          }
+        }
+      ],
+      "serviceName": {
+        "enValue": "8 A",
+        "kmValue": "8 ក"
+      },
+      "student": {
+        "dob": "2010-11-18",
+        "i18nGender": {
+          "nameEn": "Male",
+          "nameKm": "ប្រុស"
+        },
+        "id": "a683058a-8894-4f87-9f84-5c01a44bff96",
+        "latin": "REN SOPHEAREAK",
+        "name": "រ៉េន សុភារក្ស",
+        "s3ProfileUri": "s3://pks-bucket-prod/uploads/1696394208-រ៉េត សុភារក្សា.jpg"
+      }
+    },
+    {
+      "gradeLevelNameEn": "E",
+      "gradeLevelNameKm": "មធ្យម",
+      "id": "6669318d-8edb-436f-a793-8ca0bc5d13dc",
+      "newGpa": 26.153846153846157,
+      "newRank": 22,
+      "newTotalScore": 340,
+      "scores": [
+        {
+          "gradeLevelNameEn": "D",
+          "gradeLevelNameKm": "ល្អបង្គួរ",
+          "id": "f2b328da-0388-4bc9-b1a4-0c8dda72eaa5",
+          "maxScore": 100,
+          "rank": 11,
+          "score": 70,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Khmer",
+            "subjectNameKm": "ភាសាខ្មែរ"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "813617e1-0da4-4a7f-aca4-4de82586b7ca",
+          "maxScore": 100,
+          "rank": 12,
+          "score": 40,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Mathematics ",
+            "subjectNameKm": "គណិតវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "07aeaaff-4070-43ba-8c6f-1eff69f48971",
+          "maxScore": 50,
+          "rank": 22,
+          "score": 11,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Physics ",
+            "subjectNameKm": "រូបវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "1254dddf-2ff5-4508-9940-d5f83abef3ed",
+          "maxScore": 50,
+          "rank": 35,
+          "score": 5,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Chemistry ",
+            "subjectNameKm": "គីមីវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "E",
+          "gradeLevelNameKm": "មធ្យម",
+          "id": "1f4cedaf-999b-4880-80fe-3f0bdb58993e",
+          "maxScore": 50,
+          "rank": 9,
+          "score": 28,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Biology ",
+            "subjectNameKm": "ជីវវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "C",
+          "gradeLevelNameKm": "ល្អ",
+          "id": "abf25021-d111-46af-be81-2a0cdf451ccb",
+          "maxScore": 50,
+          "rank": 2,
+          "score": 40,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Earth Science",
+            "subjectNameKm": "ផែនដីវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "C",
+          "gradeLevelNameKm": "ល្អ",
+          "id": "14ba0623-125c-473b-b4b3-42f4b4fba3c1",
+          "maxScore": 50,
+          "rank": 5,
+          "score": 40,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Geography ",
+            "subjectNameKm": "ភូមិវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "70f8e674-4ebf-466d-ae29-6672d4f773aa",
+          "maxScore": 50,
+          "rank": 33,
+          "score": 5,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "History ",
+            "subjectNameKm": "ប្រវត្តិវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "9fece13a-13b2-45d5-adf2-691d6ca3533e",
+          "maxScore": 50,
+          "rank": 35,
+          "score": 5,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Morality ",
+            "subjectNameKm": "សីលធម៌"
+          }
+        },
+        {
+          "gradeLevelNameEn": "A",
+          "gradeLevelNameKm": "ល្អប្រសើរ",
+          "id": "31b3fb8b-2662-4cee-863c-61e340ed970b",
+          "maxScore": 50,
+          "rank": 1,
+          "score": 50,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "English",
+            "subjectNameKm": "ភាសាអង់គ្លេស"
+          }
+        },
+        {
+          "gradeLevelNameEn": "A",
+          "gradeLevelNameKm": "ល្អប្រសើរ",
+          "id": "47076ae8-ad23-47f5-8a8d-f4abae2b2692",
+          "maxScore": 50,
+          "rank": 13,
+          "score": 46,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "HOME EDUCATION",
+            "subjectNameKm": "គេហវិទ្យា"
+          }
+        }
+      ],
+      "serviceName": {
+        "enValue": "8 A",
+        "kmValue": "8 ក"
+      },
+      "student": {
+        "dob": "2009-11-17",
+        "i18nGender": {
+          "nameEn": "Female",
+          "nameKm": "ស្រី"
+        },
+        "id": "efde5ceb-93b9-459a-8ddc-a7071368a40b",
+        "latin": "LORN KIMCHHENG",
+        "name": "លន គីមឆេង",
+        "s3ProfileUri": "s3://pks-bucket-prod/uploads/1696394208-លន គីមឆេង.jpg"
+      }
+    },
+    {
+      "gradeLevelNameEn": "F",
+      "gradeLevelNameKm": "ខ្សោយ",
+      "id": "395cc2d8-79f3-4295-a02c-c13a33b6ebe6",
+      "newGpa": 22.538461538461537,
+      "newRank": 29,
+      "newTotalScore": 293,
+      "scores": [
+        {
+          "gradeLevelNameEn": "E",
+          "gradeLevelNameKm": "មធ្យម",
+          "id": "59c88d7d-61bf-4b5c-9ddf-db1187ddec93",
+          "maxScore": 100,
+          "rank": 26,
+          "score": 52,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Khmer",
+            "subjectNameKm": "ភាសាខ្មែរ"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "5f64f7fc-9980-4b01-9eb9-93ec0f3f30e4",
+          "maxScore": 100,
+          "rank": 27,
+          "score": 15,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Mathematics ",
+            "subjectNameKm": "គណិតវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "d02c084c-8208-4aff-a536-6831760204b0",
+          "maxScore": 50,
+          "rank": 14,
+          "score": 18,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Physics ",
+            "subjectNameKm": "រូបវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "293fe0f3-a590-4b00-85ed-beb17e5b0cc3",
+          "maxScore": 50,
+          "rank": 27,
+          "score": 18,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Chemistry ",
+            "subjectNameKm": "គីមីវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "ab58208a-8ee9-4964-9567-32c495c46f14",
+          "maxScore": 50,
+          "rank": 17,
+          "score": 20,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Biology ",
+            "subjectNameKm": "ជីវវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "C",
+          "gradeLevelNameKm": "ល្អ",
+          "id": "ee3f3bcc-8126-461c-92b3-c33a44ffc02f",
+          "maxScore": 50,
+          "rank": 2,
+          "score": 40,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Earth Science",
+            "subjectNameKm": "ផែនដីវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "b65acfbd-1066-4a75-a868-7b3b3e52c314",
+          "maxScore": 50,
+          "rank": 28,
+          "score": 20,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Geography ",
+            "subjectNameKm": "ភូមិវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "E",
+          "gradeLevelNameKm": "មធ្យម",
+          "id": "a1dddc16-4870-4fcb-93f4-80ba3df91d4d",
+          "maxScore": 50,
+          "rank": 26,
+          "score": 25,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "History ",
+            "subjectNameKm": "ប្រវត្តិវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "27b55267-7c2f-4242-b236-c400e2bbbf62",
+          "maxScore": 50,
+          "rank": 32,
+          "score": 20,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Morality ",
+            "subjectNameKm": "សីលធម៌"
+          }
+        },
+        {
+          "gradeLevelNameEn": "B",
+          "gradeLevelNameKm": "ល្អណាស់",
+          "id": "94182a90-f5a3-495c-abb5-6ef72b5e7a12",
+          "maxScore": 50,
+          "rank": 17,
+          "score": 45,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "English",
+            "subjectNameKm": "ភាសាអង់គ្លេស"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "ef79d73c-e193-43f1-8abb-561c9a0e72d4",
+          "maxScore": 50,
+          "rank": 32,
+          "score": 20,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "HOME EDUCATION",
+            "subjectNameKm": "គេហវិទ្យា"
+          }
+        }
+      ],
+      "serviceName": {
+        "enValue": "8 A",
+        "kmValue": "8 ក"
+      },
+      "student": {
+        "dob": "2011-05-13",
+        "i18nGender": {
+          "nameEn": "Male",
+          "nameKm": "ប្រុស"
+        },
+        "id": "da6298f8-842c-4683-96f6-3ccf0f56f898",
+        "latin": "LIN PONLEU",
+        "name": "លីន ពន្លឺ",
+        "s3ProfileUri": "s3://pks-bucket-prod/uploads/1696394209-លីន ពន្លី.jpg"
+      }
+    },
+    {
+      "gradeLevelNameEn": "D",
+      "gradeLevelNameKm": "ល្អបង្គួរ",
+      "id": "adda709a-1392-4102-8054-f72094b979c7",
+      "newGpa": 31.30769230769231,
+      "newRank": 13,
+      "newTotalScore": 407,
+      "scores": [
+        {
+          "gradeLevelNameEn": "C",
+          "gradeLevelNameKm": "ល្អ",
+          "id": "65783a1e-aa4c-40cb-be3f-fba5adca0724",
+          "maxScore": 100,
+          "rank": 8,
+          "score": 75,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Khmer",
+            "subjectNameKm": "ភាសាខ្មែរ"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "4b5d4897-2b10-42e4-bae2-d0aed70bf655",
+          "maxScore": 100,
+          "rank": 20,
+          "score": 26,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Mathematics ",
+            "subjectNameKm": "គណិតវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "D",
+          "gradeLevelNameKm": "ល្អបង្គួរ",
+          "id": "00dcd258-61bc-43d0-b7fa-79aea1f754ba",
+          "maxScore": 50,
+          "rank": 1,
+          "score": 35,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Physics ",
+            "subjectNameKm": "រូបវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "B",
+          "gradeLevelNameKm": "ល្អណាស់",
+          "id": "e72417aa-8490-45a8-a72a-c39e9865b1c0",
+          "maxScore": 50,
+          "rank": 7,
+          "score": 41,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Chemistry ",
+            "subjectNameKm": "គីមីវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "dff570f9-7589-4c28-b5c0-ca4b26a245ea",
+          "maxScore": 50,
+          "rank": 23,
+          "score": 19,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Biology ",
+            "subjectNameKm": "ជីវវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "C",
+          "gradeLevelNameKm": "ល្អ",
+          "id": "ef417527-b016-4409-8aad-b58a8700138f",
+          "maxScore": 50,
+          "rank": 12,
+          "score": 38,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Earth Science",
+            "subjectNameKm": "ផែនដីវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "D",
+          "gradeLevelNameKm": "ល្អបង្គួរ",
+          "id": "d62c4bc2-6d6a-4438-98a9-67d5523fe2e4",
+          "maxScore": 50,
+          "rank": 8,
+          "score": 35,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Geography ",
+            "subjectNameKm": "ភូមិវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "377191e5-f0c5-4687-9009-25a3f46ca1a1",
+          "maxScore": 50,
+          "rank": 33,
+          "score": 5,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "History ",
+            "subjectNameKm": "ប្រវត្តិវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "A",
+          "gradeLevelNameKm": "ល្អប្រសើរ",
+          "id": "38b7f8ff-fa13-46a4-b23e-2740e50d99df",
+          "maxScore": 50,
+          "rank": 8,
+          "score": 48,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Morality ",
+            "subjectNameKm": "សីលធម៌"
+          }
+        },
+        {
+          "gradeLevelNameEn": "C",
+          "gradeLevelNameKm": "ល្អ",
+          "id": "66613555-b4d9-4657-9526-1646f7cd3dff",
+          "maxScore": 50,
+          "rank": 21,
+          "score": 40,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "English",
+            "subjectNameKm": "ភាសាអង់គ្លេស"
+          }
+        },
+        {
+          "gradeLevelNameEn": "B",
+          "gradeLevelNameKm": "ល្អណាស់",
+          "id": "1f23545a-fdf8-4954-a82e-cc7ab6113500",
+          "maxScore": 50,
+          "rank": 14,
+          "score": 45,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "HOME EDUCATION",
+            "subjectNameKm": "គេហវិទ្យា"
+          }
+        }
+      ],
+      "serviceName": {
+        "enValue": "8 A",
+        "kmValue": "8 ក"
+      },
+      "student": {
+        "dob": "2011-03-07",
+        "i18nGender": {
+          "nameEn": "Female",
+          "nameKm": "ស្រី"
+        },
+        "id": "d0ae5bff-2344-45d7-8962-f54bf42d44ef",
+        "latin": "VANA KIMHORNG",
+        "name": "វណ្ណា គីមហ័ង",
+        "s3ProfileUri": "s3://pks-bucket-prod/uploads/1696394209-វណ្ណា គីមហ័ង.jpg"
+      }
+    },
+    {
+      "gradeLevelNameEn": "C",
+      "gradeLevelNameKm": "ល្អ",
+      "id": "aed61e8a-e55d-4c54-9bb5-019cb6c493e5",
+      "newGpa": 37.46153846153846,
+      "newRank": 5,
+      "newTotalScore": 487,
+      "scores": [
+        {
+          "gradeLevelNameEn": "D",
+          "gradeLevelNameKm": "ល្អបង្គួរ",
+          "id": "8d1568fe-0bef-49c6-aae8-fb723fad3f0a",
+          "maxScore": 100,
+          "rank": 17,
+          "score": 65,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Khmer",
+            "subjectNameKm": "ភាសាខ្មែរ"
+          }
+        },
+        {
+          "gradeLevelNameEn": "C",
+          "gradeLevelNameKm": "ល្អ",
+          "id": "6354f9cc-601c-47e3-9925-f9abcc4fffc5",
+          "maxScore": 100,
+          "rank": 5,
+          "score": 75,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Mathematics ",
+            "subjectNameKm": "គណិតវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "61b92bff-a231-4609-9ba2-b467923fc67c",
+          "maxScore": 50,
+          "rank": 17,
+          "score": 15,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Physics ",
+            "subjectNameKm": "រូបវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "A",
+          "gradeLevelNameKm": "ល្អប្រសើរ",
+          "id": "0729893f-4753-48d0-aff6-6077d9e47687",
+          "maxScore": 50,
+          "rank": 1,
+          "score": 47,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Chemistry ",
+            "subjectNameKm": "គីមីវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "E",
+          "gradeLevelNameKm": "មធ្យម",
+          "id": "56d0e715-6ea4-464c-8e35-c3af635f6d82",
+          "maxScore": 50,
+          "rank": 6,
+          "score": 30,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Biology ",
+            "subjectNameKm": "ជីវវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "C",
+          "gradeLevelNameKm": "ល្អ",
+          "id": "1eade4de-3695-4f5b-afcd-d21028f3f41a",
+          "maxScore": 50,
+          "rank": 12,
+          "score": 38,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Earth Science",
+            "subjectNameKm": "ផែនដីវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "C",
+          "gradeLevelNameKm": "ល្អ",
+          "id": "a7371b08-8447-4930-923b-d635685a3b40",
+          "maxScore": 50,
+          "rank": 5,
+          "score": 40,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Geography ",
+            "subjectNameKm": "ភូមិវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "B",
+          "gradeLevelNameKm": "ល្អណាស់",
+          "id": "33ae6e26-9d5e-4821-80ac-ba8243ad3209",
+          "maxScore": 50,
+          "rank": 5,
+          "score": 45,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "History ",
+            "subjectNameKm": "ប្រវត្តិវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "D",
+          "gradeLevelNameKm": "ល្អបង្គួរ",
+          "id": "d8fbed09-3c89-4b0b-a73d-5e7a25cf143a",
+          "maxScore": 50,
+          "rank": 23,
+          "score": 34,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Morality ",
+            "subjectNameKm": "សីលធម៌"
+          }
+        },
+        {
+          "gradeLevelNameEn": "A",
+          "gradeLevelNameKm": "ល្អប្រសើរ",
+          "id": "5a836790-2ba9-4817-874a-e5316ca91c0a",
+          "maxScore": 50,
+          "rank": 1,
+          "score": 50,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "English",
+            "subjectNameKm": "ភាសាអង់គ្លេស"
+          }
+        },
+        {
+          "gradeLevelNameEn": "A",
+          "gradeLevelNameKm": "ល្អប្រសើរ",
+          "id": "a00b7840-e016-4f7c-af91-7dac26df29ba",
+          "maxScore": 50,
+          "rank": 7,
+          "score": 48,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "HOME EDUCATION",
+            "subjectNameKm": "គេហវិទ្យា"
+          }
+        }
+      ],
+      "serviceName": {
+        "enValue": "8 A",
+        "kmValue": "8 ក"
+      },
+      "student": {
+        "dob": "2009-08-30",
+        "i18nGender": {
+          "nameEn": "Male",
+          "nameKm": "ប្រុស"
+        },
+        "id": "7dbddc1a-d1bb-40dd-8967-6e54dc6f12b3",
+        "latin": "VA VENCHEANG",
+        "name": "វ៉ា វិនជាង",
+        "s3ProfileUri": "s3://pks-bucket-prod/uploads/1696394210-វ៉ា វិនជាង.jpg"
+      }
+    },
+    {
+      "gradeLevelNameEn": "NA",
+      "gradeLevelNameKm": "មិនចាត់ថ្នាក់",
+      "id": "8f2a57f6-471c-447e-92c8-9e6ef53217f8",
+      "newGpa": 0,
+      "newRank": 37,
+      "newTotalScore": 0,
+      "scores": [
+        {
+          "gradeLevelNameEn": "NA",
+          "gradeLevelNameKm": "មិនចាត់ថ្នាក់",
+          "id": "f9e14086-2c3f-431a-8868-19b63eecba92",
+          "maxScore": 100,
+          "rank": 37,
+          "score": 0,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Khmer",
+            "subjectNameKm": "ភាសាខ្មែរ"
+          }
+        },
+        {
+          "gradeLevelNameEn": "NA",
+          "gradeLevelNameKm": "មិនចាត់ថ្នាក់",
+          "id": "e971a2c6-1bb3-4d6b-bfd8-746834fb87aa",
+          "maxScore": 100,
+          "rank": 37,
+          "score": 0,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Mathematics ",
+            "subjectNameKm": "គណិតវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "NA",
+          "gradeLevelNameKm": "មិនចាត់ថ្នាក់",
+          "id": "831dbb74-8a9f-435b-8560-91f108703e45",
+          "maxScore": 50,
+          "rank": 37,
+          "score": 0,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Physics ",
+            "subjectNameKm": "រូបវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "NA",
+          "gradeLevelNameKm": "មិនចាត់ថ្នាក់",
+          "id": "e7bc0c25-6035-4223-af1e-16e11fd07e57",
+          "maxScore": 50,
+          "rank": 37,
+          "score": 0,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Chemistry ",
+            "subjectNameKm": "គីមីវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "NA",
+          "gradeLevelNameKm": "មិនចាត់ថ្នាក់",
+          "id": "9347b61e-84d6-40e2-a778-4c985c634847",
+          "maxScore": 50,
+          "rank": 37,
+          "score": 0,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Biology ",
+            "subjectNameKm": "ជីវវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "NA",
+          "gradeLevelNameKm": "មិនចាត់ថ្នាក់",
+          "id": "06fd2c3f-ec0d-4602-be65-d93135e89855",
+          "maxScore": 50,
+          "rank": 37,
+          "score": 0,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Earth Science",
+            "subjectNameKm": "ផែនដីវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "NA",
+          "gradeLevelNameKm": "មិនចាត់ថ្នាក់",
+          "id": "c3414f83-3657-4bb3-8cb7-bb57614c1e32",
+          "maxScore": 50,
+          "rank": 37,
+          "score": 0,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Geography ",
+            "subjectNameKm": "ភូមិវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "NA",
+          "gradeLevelNameKm": "មិនចាត់ថ្នាក់",
+          "id": "86b66e0a-81cb-4e96-9b7a-630e12d885e6",
+          "maxScore": 50,
+          "rank": 36,
+          "score": 0,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "History ",
+            "subjectNameKm": "ប្រវត្តិវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "NA",
+          "gradeLevelNameKm": "មិនចាត់ថ្នាក់",
+          "id": "1c19f7b2-e1ef-473f-869d-abd645d152df",
+          "maxScore": 50,
+          "rank": 37,
+          "score": 0,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Morality ",
+            "subjectNameKm": "សីលធម៌"
+          }
+        },
+        {
+          "gradeLevelNameEn": "NA",
+          "gradeLevelNameKm": "មិនចាត់ថ្នាក់",
+          "id": "5e594b67-8a90-4e4d-8959-d0bc4d6a8d42",
+          "maxScore": 50,
+          "rank": 37,
+          "score": 0,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "English",
+            "subjectNameKm": "ភាសាអង់គ្លេស"
+          }
+        },
+        {
+          "gradeLevelNameEn": "NA",
+          "gradeLevelNameKm": "មិនចាត់ថ្នាក់",
+          "id": "6366dd91-34d5-409f-aae8-a0e2dc86dbf7",
+          "maxScore": 50,
+          "rank": 37,
+          "score": 0,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "HOME EDUCATION",
+            "subjectNameKm": "គេហវិទ្យា"
+          }
+        }
+      ],
+      "serviceName": {
+        "enValue": "8 A",
+        "kmValue": "8 ក"
+      },
+      "student": {
+        "dob": "2009-05-05",
+        "i18nGender": {
+          "nameEn": "Male",
+          "nameKm": "ប្រុស"
+        },
+        "id": "90356469-f49d-4510-9184-bfb90cac170a",
+        "latin": "SAMIDI SOKHAVI",
+        "name": "សាមឺឌី សុខាវី",
+        "s3ProfileUri": "s3://pks-bucket-prod/placeholder.png"
+      }
+    },
+    {
+      "gradeLevelNameEn": "F",
+      "gradeLevelNameKm": "ខ្សោយ",
+      "id": "6e32fc40-486e-471b-9995-4befa00dc21b",
+      "newGpa": 19.846153846153847,
+      "newRank": 32,
+      "newTotalScore": 258,
+      "scores": [
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "8f15e28b-3090-4635-971f-8c9b36ae691a",
+          "maxScore": 100,
+          "rank": 30,
+          "score": 47,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Khmer",
+            "subjectNameKm": "ភាសាខ្មែរ"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "39deefde-5028-4f7d-969e-2e06d070fe76",
+          "maxScore": 100,
+          "rank": 34,
+          "score": 5,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Mathematics ",
+            "subjectNameKm": "គណិតវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "7b6f2271-b03a-471c-b744-27e12af18162",
+          "maxScore": 50,
+          "rank": 22,
+          "score": 11,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Physics ",
+            "subjectNameKm": "រូបវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "62977b14-3833-4a46-93dd-6773bf0fc923",
+          "maxScore": 50,
+          "rank": 21,
+          "score": 24,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Chemistry ",
+            "subjectNameKm": "គីមីវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "72121c12-5ff5-4e7f-ad39-5563a5d12f23",
+          "maxScore": 50,
+          "rank": 28,
+          "score": 12,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Biology ",
+            "subjectNameKm": "ជីវវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "C",
+          "gradeLevelNameKm": "ល្អ",
+          "id": "14a58850-57ea-4877-b77f-9699ac91286b",
+          "maxScore": 50,
+          "rank": 12,
+          "score": 38,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Earth Science",
+            "subjectNameKm": "ផែនដីវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "E",
+          "gradeLevelNameKm": "មធ្យម",
+          "id": "10a0a672-7b61-4920-a91b-bc435f3f90cb",
+          "maxScore": 50,
+          "rank": 17,
+          "score": 25,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Geography ",
+            "subjectNameKm": "ភូមិវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "D",
+          "gradeLevelNameKm": "ល្អបង្គួរ",
+          "id": "6b648728-81e2-40df-88d1-1b9eb6308652",
+          "maxScore": 50,
+          "rank": 12,
+          "score": 35,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "History ",
+            "subjectNameKm": "ប្រវត្តិវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "905f135c-cc65-4efa-8d19-cc89094053c6",
+          "maxScore": 50,
+          "rank": 30,
+          "score": 21,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Morality ",
+            "subjectNameKm": "សីលធម៌"
+          }
+        },
+        {
+          "gradeLevelNameEn": "E",
+          "gradeLevelNameKm": "មធ្យម",
+          "id": "7322d9b8-2fc6-4231-92a2-a91b3625fa10",
+          "maxScore": 50,
+          "rank": 27,
+          "score": 30,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "English",
+            "subjectNameKm": "ភាសាអង់គ្លេស"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "2daac9f8-5739-4687-91fe-c933696438f3",
+          "maxScore": 50,
+          "rank": 33,
+          "score": 10,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "HOME EDUCATION",
+            "subjectNameKm": "គេហវិទ្យា"
+          }
+        }
+      ],
+      "serviceName": {
+        "enValue": "8 A",
+        "kmValue": "8 ក"
+      },
+      "student": {
+        "dob": "2011-06-19",
+        "i18nGender": {
+          "nameEn": "Male",
+          "nameKm": "ប្រុស"
+        },
+        "id": "9086affc-1623-4741-8502-bf56dad3d7fe",
+        "latin": "SAREY BOTH",
+        "name": "សារី បុត្ត",
+        "s3ProfileUri": "s3://pks-bucket-prod/uploads/1696394210-សារី បុត្ត.jpg"
+      }
+    },
+    {
+      "gradeLevelNameEn": "F",
+      "gradeLevelNameKm": "ខ្សោយ",
+      "id": "0a9360ed-6fdb-4d1b-85c6-8829233ce5a6",
+      "newGpa": 24.153846153846153,
+      "newRank": 26,
+      "newTotalScore": 314,
+      "scores": [
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "aedf7983-abab-4661-8efd-30b3f16682f6",
+          "maxScore": 100,
+          "rank": 29,
+          "score": 48,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Khmer",
+            "subjectNameKm": "ភាសាខ្មែរ"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "633523cc-1565-4f52-a308-db4b11edbd9d",
+          "maxScore": 100,
+          "rank": 17,
+          "score": 30,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Mathematics ",
+            "subjectNameKm": "គណិតវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "07316f61-30a6-4250-a66d-a4c7951236c6",
+          "maxScore": 50,
+          "rank": 14,
+          "score": 18,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Physics ",
+            "subjectNameKm": "រូបវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "6314c0fe-4aff-4cae-a2d8-36a137190b0f",
+          "maxScore": 50,
+          "rank": 24,
+          "score": 23,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Chemistry ",
+            "subjectNameKm": "គីមីវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "E",
+          "gradeLevelNameKm": "មធ្យម",
+          "id": "a439cbf7-b39f-4419-990e-ece82cf89fc2",
+          "maxScore": 50,
+          "rank": 6,
+          "score": 30,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Biology ",
+            "subjectNameKm": "ជីវវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "95a63638-1500-40e3-ba9b-17eee7fdefae",
+          "maxScore": 50,
+          "rank": 35,
+          "score": 21,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Earth Science",
+            "subjectNameKm": "ផែនដីវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "E",
+          "gradeLevelNameKm": "មធ្យម",
+          "id": "4da6d3d9-bd6b-452b-b9fb-f1e20f03d34d",
+          "maxScore": 50,
+          "rank": 16,
+          "score": 27,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Geography ",
+            "subjectNameKm": "ភូមិវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "E",
+          "gradeLevelNameKm": "មធ្យម",
+          "id": "d7bee8dd-9bcd-4a16-b8a6-fb9b8d8aa40d",
+          "maxScore": 50,
+          "rank": 22,
+          "score": 28,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "History ",
+            "subjectNameKm": "ប្រវត្តិវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "D",
+          "gradeLevelNameKm": "ល្អបង្គួរ",
+          "id": "b77933e6-a584-4014-a605-ace093f2af5d",
+          "maxScore": 50,
+          "rank": 24,
+          "score": 33,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Morality ",
+            "subjectNameKm": "សីលធម៌"
+          }
+        },
+        {
+          "gradeLevelNameEn": "E",
+          "gradeLevelNameKm": "មធ្យម",
+          "id": "aece88b9-9dc7-42e9-ae08-f1113b142394",
+          "maxScore": 50,
+          "rank": 31,
+          "score": 25,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "English",
+            "subjectNameKm": "ភាសាអង់គ្លេស"
+          }
+        },
+        {
+          "gradeLevelNameEn": "D",
+          "gradeLevelNameKm": "ល្អបង្គួរ",
+          "id": "28b0299d-a964-49ef-9662-5e37529f03f1",
+          "maxScore": 50,
+          "rank": 25,
+          "score": 31,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "HOME EDUCATION",
+            "subjectNameKm": "គេហវិទ្យា"
+          }
+        }
+      ],
+      "serviceName": {
+        "enValue": "8 A",
+        "kmValue": "8 ក"
+      },
+      "student": {
+        "dob": "2012-01-30",
+        "i18nGender": {
+          "nameEn": "Male",
+          "nameKm": "ប្រុស"
+        },
+        "id": "a79bc87d-6d06-4eef-886b-6fefab3b8fd2",
+        "latin": "SONG TONGTHAI",
+        "name": "សុង តុងថៃ",
+        "s3ProfileUri": "s3://pks-bucket-prod/uploads/1696394211-សុង តុងថៃ.jpg"
+      }
+    },
+    {
+      "gradeLevelNameEn": "F",
+      "gradeLevelNameKm": "ខ្សោយ",
+      "id": "7942892c-98ff-4eae-940c-00d50c127cf3",
+      "newGpa": 23.46153846153846,
+      "newRank": 28,
+      "newTotalScore": 305,
+      "scores": [
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "c8435e77-7e82-4d3f-8bcc-77aa8cde6b84",
+          "maxScore": 100,
+          "rank": 36,
+          "score": 35,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Khmer",
+            "subjectNameKm": "ភាសាខ្មែរ"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "512e4a74-9f85-4c0c-9aaf-a934870e01b1",
+          "maxScore": 100,
+          "rank": 24,
+          "score": 20,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Mathematics ",
+            "subjectNameKm": "គណិតវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "E",
+          "gradeLevelNameKm": "មធ្យម",
+          "id": "805e2e5c-6ff8-4ca6-b582-0de3dc5d9fbd",
+          "maxScore": 50,
+          "rank": 9,
+          "score": 25,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Physics ",
+            "subjectNameKm": "រូបវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "E",
+          "gradeLevelNameKm": "មធ្យម",
+          "id": "ac34280d-a216-454a-9be8-08dfb64db767",
+          "maxScore": 50,
+          "rank": 19,
+          "score": 25,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Chemistry ",
+            "subjectNameKm": "គីមីវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "E",
+          "gradeLevelNameKm": "មធ្យម",
+          "id": "61bc600e-6d68-46b7-9968-4676796df718",
+          "maxScore": 50,
+          "rank": 6,
+          "score": 30,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Biology ",
+            "subjectNameKm": "ជីវវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "E",
+          "gradeLevelNameKm": "មធ្យម",
+          "id": "2ce6348e-d6ee-4d1e-b4f6-167dbf577145",
+          "maxScore": 50,
+          "rank": 34,
+          "score": 28,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Earth Science",
+            "subjectNameKm": "ផែនដីវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "080ddfda-83f1-4d8a-b60e-0005fb2f7dea",
+          "maxScore": 50,
+          "rank": 28,
+          "score": 20,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Geography ",
+            "subjectNameKm": "ភូមិវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "E",
+          "gradeLevelNameKm": "មធ្យម",
+          "id": "e267610c-b994-4f5a-8d74-7b1a24a0e98c",
+          "maxScore": 50,
+          "rank": 26,
+          "score": 25,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "History ",
+            "subjectNameKm": "ប្រវត្តិវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "B",
+          "gradeLevelNameKm": "ល្អណាស់",
+          "id": "80358887-4a55-4804-bf9c-3e3f63b1389f",
+          "maxScore": 50,
+          "rank": 18,
+          "score": 42,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Morality ",
+            "subjectNameKm": "សីលធម៌"
+          }
+        },
+        {
+          "gradeLevelNameEn": "E",
+          "gradeLevelNameKm": "មធ្យម",
+          "id": "dd8d0520-3e66-4c00-b72c-cf656f1b91ee",
+          "maxScore": 50,
+          "rank": 27,
+          "score": 30,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "English",
+            "subjectNameKm": "ភាសាអង់គ្លេស"
+          }
+        },
+        {
+          "gradeLevelNameEn": "E",
+          "gradeLevelNameKm": "មធ្យម",
+          "id": "38c34e7c-44ea-494c-a275-c000420ada5e",
+          "maxScore": 50,
+          "rank": 28,
+          "score": 25,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "HOME EDUCATION",
+            "subjectNameKm": "គេហវិទ្យា"
+          }
+        }
+      ],
+      "serviceName": {
+        "enValue": "8 A",
+        "kmValue": "8 ក"
+      },
+      "student": {
+        "dob": "2010-04-10",
+        "i18nGender": {
+          "nameEn": "Male",
+          "nameKm": "ប្រុស"
+        },
+        "id": "ea661d76-dae8-4218-bd68-b5f75aab22bf",
+        "latin": "SOMNANG LONG",
+        "name": "សំណាង ឡុង",
+        "s3ProfileUri": "s3://pks-bucket-prod/uploads/1700292002-សំណាង ឡុង (ថ្នាក់ទី៨A) 1x1.jpg"
+      }
+    },
+    {
+      "gradeLevelNameEn": "C",
+      "gradeLevelNameKm": "ល្អ",
+      "id": "344ed3b8-bbb0-4b57-84ce-9ea0b9938517",
+      "newGpa": 36.69230769230769,
+      "newRank": 6,
+      "newTotalScore": 477,
+      "scores": [
+        {
+          "gradeLevelNameEn": "D",
+          "gradeLevelNameKm": "ល្អបង្គួរ",
+          "id": "49cf9dbe-83a6-470d-bdc6-db9dc5fd9cd7",
+          "maxScore": 100,
+          "rank": 11,
+          "score": 70,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Khmer",
+            "subjectNameKm": "ភាសាខ្មែរ"
+          }
+        },
+        {
+          "gradeLevelNameEn": "B",
+          "gradeLevelNameKm": "ល្អណាស់",
+          "id": "aaf57c84-f3de-4357-b661-e07b50a321e5",
+          "maxScore": 100,
+          "rank": 2,
+          "score": 85,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Mathematics ",
+            "subjectNameKm": "គណិតវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "376e08ea-9de6-4c7f-a4f8-e72e50dec3b0",
+          "maxScore": 50,
+          "rank": 17,
+          "score": 15,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Physics ",
+            "subjectNameKm": "រូបវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "D",
+          "gradeLevelNameKm": "ល្អបង្គួរ",
+          "id": "c856b4d3-e137-4136-ad11-71a8bc6183a7",
+          "maxScore": 50,
+          "rank": 11,
+          "score": 33,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Chemistry ",
+            "subjectNameKm": "គីមីវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "44de5e9d-ac7a-4f1b-b6b6-873ba41c4663",
+          "maxScore": 50,
+          "rank": 24,
+          "score": 17,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Biology ",
+            "subjectNameKm": "ជីវវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "C",
+          "gradeLevelNameKm": "ល្អ",
+          "id": "36d07856-51f6-4579-b479-ef85bc0e1917",
+          "maxScore": 50,
+          "rank": 8,
+          "score": 39,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Earth Science",
+            "subjectNameKm": "ផែនដីវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "B",
+          "gradeLevelNameKm": "ល្អណាស់",
+          "id": "840a9912-8fdd-451f-a3e2-0d2ba1e78ec0",
+          "maxScore": 50,
+          "rank": 1,
+          "score": 45,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Geography ",
+            "subjectNameKm": "ភូមិវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "D",
+          "gradeLevelNameKm": "ល្អបង្គួរ",
+          "id": "5a90879a-ee30-4934-af00-e783be3bb692",
+          "maxScore": 50,
+          "rank": 15,
+          "score": 32,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "History ",
+            "subjectNameKm": "ប្រវត្តិវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "B",
+          "gradeLevelNameKm": "ល្អណាស់",
+          "id": "11e3fb7d-ccee-4bfe-bf90-ef6715a22b44",
+          "maxScore": 50,
+          "rank": 15,
+          "score": 44,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Morality ",
+            "subjectNameKm": "សីលធម៌"
+          }
+        },
+        {
+          "gradeLevelNameEn": "A",
+          "gradeLevelNameKm": "ល្អប្រសើរ",
+          "id": "5f396bb4-fef8-48c9-87a6-631f34a731f2",
+          "maxScore": 50,
+          "rank": 1,
+          "score": 50,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "English",
+            "subjectNameKm": "ភាសាអង់គ្លេស"
+          }
+        },
+        {
+          "gradeLevelNameEn": "A",
+          "gradeLevelNameKm": "ល្អប្រសើរ",
+          "id": "b04135e2-00ab-42dc-b99d-72fe9055b54a",
+          "maxScore": 50,
+          "rank": 10,
+          "score": 47,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "HOME EDUCATION",
+            "subjectNameKm": "គេហវិទ្យា"
+          }
+        }
+      ],
+      "serviceName": {
+        "enValue": "8 A",
+        "kmValue": "8 ក"
+      },
+      "student": {
+        "dob": "2010-08-09",
+        "i18nGender": {
+          "nameEn": "Male",
+          "nameKm": "ប្រុស"
+        },
+        "id": "7f20105e-eff3-4930-8a7e-ce189f4bf9c4",
+        "latin": "SIM MENGLEAP",
+        "name": "ស៊ីម ម៉េងលាភ ",
+        "s3ProfileUri": "s3://pks-bucket-prod/uploads/1696394211-ស៊ីម ម៉េងលាភ.jpg"
+      }
+    },
+    {
+      "gradeLevelNameEn": "E",
+      "gradeLevelNameKm": "មធ្យម",
+      "id": "1082c23a-4817-4f2d-bbc5-c9861de5af18",
+      "newGpa": 26.384615384615383,
+      "newRank": 21,
+      "newTotalScore": 343,
+      "scores": [
+        {
+          "gradeLevelNameEn": "E",
+          "gradeLevelNameKm": "មធ្យម",
+          "id": "8d6d7f17-23a8-4096-ad48-a348b4655b70",
+          "maxScore": 100,
+          "rank": 23,
+          "score": 53,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Khmer",
+            "subjectNameKm": "ភាសាខ្មែរ"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "f8b3f946-0564-4880-9225-f7a8bdc5c536",
+          "maxScore": 100,
+          "rank": 27,
+          "score": 15,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Mathematics ",
+            "subjectNameKm": "គណិតវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "0eb002c6-dd40-4be1-a689-55af59d11621",
+          "maxScore": 50,
+          "rank": 31,
+          "score": 10,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Physics ",
+            "subjectNameKm": "រូបវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "72066f72-ebdd-40c6-85ea-6eb2299d19c4",
+          "maxScore": 50,
+          "rank": 27,
+          "score": 18,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Chemistry ",
+            "subjectNameKm": "គីមីវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "316ecd76-fd40-4a72-8f62-302d64c97140",
+          "maxScore": 50,
+          "rank": 25,
+          "score": 15,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Biology ",
+            "subjectNameKm": "ជីវវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "C",
+          "gradeLevelNameKm": "ល្អ",
+          "id": "ea6ddc20-1fc5-4aab-8c45-5deae59429a0",
+          "maxScore": 50,
+          "rank": 22,
+          "score": 37,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Earth Science",
+            "subjectNameKm": "ផែនដីវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "E",
+          "gradeLevelNameKm": "មធ្យម",
+          "id": "ccca3439-1a21-4704-90e8-c3ca1b060975",
+          "maxScore": 50,
+          "rank": 17,
+          "score": 25,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Geography ",
+            "subjectNameKm": "ភូមិវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "E",
+          "gradeLevelNameKm": "មធ្យម",
+          "id": "b5927688-dcaa-4e50-bfa4-7bdc91895d2c",
+          "maxScore": 50,
+          "rank": 17,
+          "score": 30,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "History ",
+            "subjectNameKm": "ប្រវត្តិវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "A",
+          "gradeLevelNameKm": "ល្អប្រសើរ",
+          "id": "4882951f-6461-4c8a-8659-7b29697d1f29",
+          "maxScore": 50,
+          "rank": 10,
+          "score": 46,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Morality ",
+            "subjectNameKm": "សីលធម៌"
+          }
+        },
+        {
+          "gradeLevelNameEn": "A",
+          "gradeLevelNameKm": "ល្អប្រសើរ",
+          "id": "21c3ccba-36f8-4374-b603-f5586eac0b3f",
+          "maxScore": 50,
+          "rank": 1,
+          "score": 50,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "English",
+            "subjectNameKm": "ភាសាអង់គ្លេស"
+          }
+        },
+        {
+          "gradeLevelNameEn": "B",
+          "gradeLevelNameKm": "ល្អណាស់",
+          "id": "1cce8d5b-6f6a-4110-8697-f34a3e309003",
+          "maxScore": 50,
+          "rank": 17,
+          "score": 44,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "HOME EDUCATION",
+            "subjectNameKm": "គេហវិទ្យា"
+          }
+        }
+      ],
+      "serviceName": {
+        "enValue": "8 A",
+        "kmValue": "8 ក"
+      },
+      "student": {
+        "dob": "2010-01-31",
+        "i18nGender": {
+          "nameEn": "Female",
+          "nameKm": "ស្រី"
+        },
+        "id": "0df80ee1-4812-4cf7-ac79-6f5cf5ca36b5",
+        "latin": "HAK SIV ER",
+        "name": "ហាក់ សៀវអ័រ",
+        "s3ProfileUri": "s3://pks-bucket-prod/uploads/dc46b7e9-1b40-4933-b5c3-af8bea841f5b-e3dfca85-2205-4046-b0dd-2a4c90972035-យ៉េង គីមហ៊ួ ១០B.jpg"
+      }
+    },
+    {
+      "gradeLevelNameEn": "D",
+      "gradeLevelNameKm": "ល្អបង្គួរ",
+      "id": "f6f1a256-9dc4-4ac2-bac2-b40b1e62a3b6",
+      "newGpa": 33.46153846153846,
+      "newRank": 9,
+      "newTotalScore": 435,
+      "scores": [
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "33848bde-87d0-4ee9-a655-55cf76e8f387",
+          "maxScore": 100,
+          "rank": 31,
+          "score": 45,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Khmer",
+            "subjectNameKm": "ភាសាខ្មែរ"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "5451a2e8-2ee7-4f86-ad46-6b7d8ab58af6",
+          "maxScore": 100,
+          "rank": 21,
+          "score": 25,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Mathematics ",
+            "subjectNameKm": "គណិតវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "D",
+          "gradeLevelNameKm": "ល្អបង្គួរ",
+          "id": "ffc3c492-274d-4c3d-9019-ef2831d077e1",
+          "maxScore": 50,
+          "rank": 1,
+          "score": 35,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Physics ",
+            "subjectNameKm": "រូបវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "B",
+          "gradeLevelNameKm": "ល្អណាស់",
+          "id": "46f8c722-135c-4bf4-b90e-1b9ad4880534",
+          "maxScore": 50,
+          "rank": 3,
+          "score": 44,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Chemistry ",
+            "subjectNameKm": "គីមីវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "E",
+          "gradeLevelNameKm": "មធ្យម",
+          "id": "14340a88-3a1f-4cf9-b60f-9b2781ff7333",
+          "maxScore": 50,
+          "rank": 11,
+          "score": 27,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Biology ",
+            "subjectNameKm": "ជីវវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "C",
+          "gradeLevelNameKm": "ល្អ",
+          "id": "1249416a-79c4-4c4b-b19a-cc8d569d25ab",
+          "maxScore": 50,
+          "rank": 12,
+          "score": 38,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Earth Science",
+            "subjectNameKm": "ផែនដីវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "D",
+          "gradeLevelNameKm": "ល្អបង្គួរ",
+          "id": "80de930c-252e-43c3-ad2e-20b3e24e827f",
+          "maxScore": 50,
+          "rank": 8,
+          "score": 35,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Geography ",
+            "subjectNameKm": "ភូមិវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "C",
+          "gradeLevelNameKm": "ល្អ",
+          "id": "17dc1381-a42b-454b-a641-1a744de15af3",
+          "maxScore": 50,
+          "rank": 6,
+          "score": 40,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "History ",
+            "subjectNameKm": "ប្រវត្តិវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "A",
+          "gradeLevelNameKm": "ល្អប្រសើរ",
+          "id": "d4c093e6-4948-4885-a782-9cfa205c6776",
+          "maxScore": 50,
+          "rank": 10,
+          "score": 46,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Morality ",
+            "subjectNameKm": "សីលធម៌"
+          }
+        },
+        {
+          "gradeLevelNameEn": "A",
+          "gradeLevelNameKm": "ល្អប្រសើរ",
+          "id": "56a3372d-e5b9-4111-b6e6-9c6ae13bfb07",
+          "maxScore": 50,
+          "rank": 1,
+          "score": 50,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "English",
+            "subjectNameKm": "ភាសាអង់គ្លេស"
+          }
+        },
+        {
+          "gradeLevelNameEn": "A",
+          "gradeLevelNameKm": "ល្អប្រសើរ",
+          "id": "edca2e4d-b940-4024-a7af-7c4e9061c858",
+          "maxScore": 50,
+          "rank": 1,
+          "score": 50,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "HOME EDUCATION",
+            "subjectNameKm": "គេហវិទ្យា"
+          }
+        }
+      ],
+      "serviceName": {
+        "enValue": "8 A",
+        "kmValue": "8 ក"
+      },
+      "student": {
+        "dob": "2009-08-23",
+        "i18nGender": {
+          "nameEn": "Male",
+          "nameKm": "ប្រុស"
+        },
+        "id": "1326ff20-f546-4a81-841f-28cfd95df849",
+        "latin": "HAN TYSENGYOU",
+        "name": "ហាន ទីសេងយូ",
+        "s3ProfileUri": "s3://pks-bucket-prod/uploads/1696394213-ហាន ទីសេងយូ.jpg"
+      }
+    },
+    {
+      "gradeLevelNameEn": "F",
+      "gradeLevelNameKm": "ខ្សោយ",
+      "id": "45a7724b-f89e-41ab-9aa9-3fc32ec88b95",
+      "newGpa": 22.46153846153846,
+      "newRank": 30,
+      "newTotalScore": 292,
+      "scores": [
+        {
+          "gradeLevelNameEn": "E",
+          "gradeLevelNameKm": "មធ្យម",
+          "id": "2071c028-19c5-4a15-8d90-bdb653bc8584",
+          "maxScore": 100,
+          "rank": 20,
+          "score": 55,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Khmer",
+            "subjectNameKm": "ភាសាខ្មែរ"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "a479bf8f-1c45-45ed-bf52-7646b42ebd2e",
+          "maxScore": 100,
+          "rank": 21,
+          "score": 25,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Mathematics ",
+            "subjectNameKm": "គណិតវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "de57455e-eba9-4a15-a534-58ebac9bebf9",
+          "maxScore": 50,
+          "rank": 14,
+          "score": 18,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Physics ",
+            "subjectNameKm": "រូបវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "08e10c94-c6cd-4224-89c0-3034b4d85b02",
+          "maxScore": 50,
+          "rank": 21,
+          "score": 24,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Chemistry ",
+            "subjectNameKm": "គីមីវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "3c5f27cc-faa3-4d6c-83d5-e9f9f6f53371",
+          "maxScore": 50,
+          "rank": 28,
+          "score": 12,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Biology ",
+            "subjectNameKm": "ជីវវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "45932556-5d98-4a5f-b05b-e8588cd6f351",
+          "maxScore": 50,
+          "rank": 36,
+          "score": 13,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Earth Science",
+            "subjectNameKm": "ផែនដីវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "e4050bf7-b669-4c86-8a32-de9c4ffb81ee",
+          "maxScore": 50,
+          "rank": 27,
+          "score": 24,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Geography ",
+            "subjectNameKm": "ភូមិវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "D",
+          "gradeLevelNameKm": "ល្អបង្គួរ",
+          "id": "b8f2f893-2601-40ce-8222-4bd108f20595",
+          "maxScore": 50,
+          "rank": 16,
+          "score": 31,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "History ",
+            "subjectNameKm": "ប្រវត្តិវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "9de2e0f1-f8c1-4a1b-8a60-9762529b493c",
+          "maxScore": 50,
+          "rank": 32,
+          "score": 20,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Morality ",
+            "subjectNameKm": "សីលធម៌"
+          }
+        },
+        {
+          "gradeLevelNameEn": "C",
+          "gradeLevelNameKm": "ល្អ",
+          "id": "50a3e44f-5954-4d01-bbbd-37f08ddff694",
+          "maxScore": 50,
+          "rank": 21,
+          "score": 40,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "English",
+            "subjectNameKm": "ភាសាអង់គ្លេស"
+          }
+        },
+        {
+          "gradeLevelNameEn": "E",
+          "gradeLevelNameKm": "មធ្យម",
+          "id": "ff4f4b12-a0e8-474e-822d-5656fc785111",
+          "maxScore": 50,
+          "rank": 26,
+          "score": 30,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "HOME EDUCATION",
+            "subjectNameKm": "គេហវិទ្យា"
+          }
+        }
+      ],
+      "serviceName": {
+        "enValue": "8 A",
+        "kmValue": "8 ក"
+      },
+      "student": {
+        "dob": "2010-08-24",
+        "i18nGender": {
+          "nameEn": "Male",
+          "nameKm": "ប្រុស"
+        },
+        "id": "e74877d1-fd23-49ec-b9d2-b483031ae2d4",
+        "latin": "HEANG VENGHOUT",
+        "name": "ហៀង វែងហួត",
+        "s3ProfileUri": "s3://pks-bucket-prod/uploads/1696394213-ហៀង វែងហួត.jpg"
+      }
+    },
+    {
+      "gradeLevelNameEn": "D",
+      "gradeLevelNameKm": "ល្អបង្គួរ",
+      "id": "83e7e509-b605-4c7d-b467-d62ced897a7d",
+      "newGpa": 31.615384615384617,
+      "newRank": 11,
+      "newTotalScore": 411,
+      "scores": [
+        {
+          "gradeLevelNameEn": "E",
+          "gradeLevelNameKm": "មធ្យម",
+          "id": "ff9b9862-186f-403e-8fcb-c5594ea29b92",
+          "maxScore": 100,
+          "rank": 20,
+          "score": 55,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Khmer",
+            "subjectNameKm": "ភាសាខ្មែរ"
+          }
+        },
+        {
+          "gradeLevelNameEn": "E",
+          "gradeLevelNameKm": "មធ្យម",
+          "id": "d7d3715a-f251-4c86-a66e-0b464ccd9f89",
+          "maxScore": 100,
+          "rank": 10,
+          "score": 54,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Mathematics ",
+            "subjectNameKm": "គណិតវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "03a0ffa8-4976-4e63-956d-a52d87ef435c",
+          "maxScore": 50,
+          "rank": 17,
+          "score": 15,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Physics ",
+            "subjectNameKm": "រូបវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "072d8469-3e53-4a45-9103-9a0426e8ae1d",
+          "maxScore": 50,
+          "rank": 21,
+          "score": 24,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Chemistry ",
+            "subjectNameKm": "គីមីវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "9c345960-eee7-424a-9736-5c2da42d561d",
+          "maxScore": 50,
+          "rank": 28,
+          "score": 12,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Biology ",
+            "subjectNameKm": "ជីវវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "C",
+          "gradeLevelNameKm": "ល្អ",
+          "id": "84e2e28b-633e-41db-a484-6c4bad709f99",
+          "maxScore": 50,
+          "rank": 2,
+          "score": 40,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Earth Science",
+            "subjectNameKm": "ផែនដីវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "E",
+          "gradeLevelNameKm": "មធ្យម",
+          "id": "6b9c6b50-fb50-46f1-be44-b3371a3c10a7",
+          "maxScore": 50,
+          "rank": 17,
+          "score": 25,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Geography ",
+            "subjectNameKm": "ភូមិវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "A",
+          "gradeLevelNameKm": "ល្អប្រសើរ",
+          "id": "6294e7aa-27d5-4e5d-8ad1-c7f2c7a7a1e7",
+          "maxScore": 50,
+          "rank": 1,
+          "score": 50,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "History ",
+            "subjectNameKm": "ប្រវត្តិវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "C",
+          "gradeLevelNameKm": "ល្អ",
+          "id": "3d3f6d2c-595e-4bf8-ba38-131d19bbe2c2",
+          "maxScore": 50,
+          "rank": 20,
+          "score": 38,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Morality ",
+            "subjectNameKm": "សីលធម៌"
+          }
+        },
+        {
+          "gradeLevelNameEn": "A",
+          "gradeLevelNameKm": "ល្អប្រសើរ",
+          "id": "416289f0-feff-45a8-8d88-e6d994f01776",
+          "maxScore": 50,
+          "rank": 1,
+          "score": 50,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "English",
+            "subjectNameKm": "ភាសាអង់គ្លេស"
+          }
+        },
+        {
+          "gradeLevelNameEn": "A",
+          "gradeLevelNameKm": "ល្អប្រសើរ",
+          "id": "d38ee5d7-c7d2-44f8-838b-9b61cbaf6da5",
+          "maxScore": 50,
+          "rank": 7,
+          "score": 48,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "HOME EDUCATION",
+            "subjectNameKm": "គេហវិទ្យា"
+          }
+        }
+      ],
+      "serviceName": {
+        "enValue": "8 A",
+        "kmValue": "8 ក"
+      },
+      "student": {
+        "dob": "2010-09-08",
+        "i18nGender": {
+          "nameEn": "Female",
+          "nameKm": "ស្រី"
+        },
+        "id": "f143978c-26a0-4ae2-939d-1d1fd00a0d75",
+        "latin": "HENG KIMHEANG",
+        "name": "ហេង គីមហ៊ាង",
+        "s3ProfileUri": "s3://pks-bucket-prod/uploads/1696394214-ហេង គិមហ៊ាង.jpg"
+      }
+    },
+    {
+      "gradeLevelNameEn": "F",
+      "gradeLevelNameKm": "ខ្សោយ",
+      "id": "3aac51f3-98b3-4382-ab3f-b4cb3d74e934",
+      "newGpa": 16.846153846153847,
+      "newRank": 34,
+      "newTotalScore": 219,
+      "scores": [
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "2b56e656-c0ea-436f-a2f7-0586cd8e73ef",
+          "maxScore": 100,
+          "rank": 35,
+          "score": 39,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Khmer",
+            "subjectNameKm": "ភាសាខ្មែរ"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "cbbdfaf1-a749-4069-8184-5e4453269d52",
+          "maxScore": 100,
+          "rank": 32,
+          "score": 10,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Mathematics ",
+            "subjectNameKm": "គណិតវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "0f5a6a8d-934f-4576-a0e1-2e499a54b3db",
+          "maxScore": 50,
+          "rank": 22,
+          "score": 11,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Physics ",
+            "subjectNameKm": "រូបវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "6f473fd7-7ea8-4cec-9eb5-485412490fcb",
+          "maxScore": 50,
+          "rank": 32,
+          "score": 13,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Chemistry ",
+            "subjectNameKm": "គីមីវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "9624475e-a407-42f5-81ed-3e7c1ac04617",
+          "maxScore": 50,
+          "rank": 35,
+          "score": 5,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Biology ",
+            "subjectNameKm": "ជីវវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "C",
+          "gradeLevelNameKm": "ល្អ",
+          "id": "e578549c-7bd9-4bf9-a1e4-77c10f6484c4",
+          "maxScore": 50,
+          "rank": 2,
+          "score": 40,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Earth Science",
+            "subjectNameKm": "ផែនដីវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "18d70f9f-9edb-41dc-ac45-6ebc527984c2",
+          "maxScore": 50,
+          "rank": 33,
+          "score": 10,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Geography ",
+            "subjectNameKm": "ភូមិវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "4264ef35-43fb-4c55-bfc7-eddfa119664e",
+          "maxScore": 50,
+          "rank": 32,
+          "score": 10,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "History ",
+            "subjectNameKm": "ប្រវត្តិវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "A",
+          "gradeLevelNameKm": "ល្អប្រសើរ",
+          "id": "aa686b9e-2ec3-4066-8e8b-08ef9df6ff00",
+          "maxScore": 50,
+          "rank": 10,
+          "score": 46,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Morality ",
+            "subjectNameKm": "សីលធម៌"
+          }
+        },
+        {
+          "gradeLevelNameEn": "E",
+          "gradeLevelNameKm": "មធ្យម",
+          "id": "19ba3cbe-d5ad-43dd-86f6-4aac99ba21d9",
+          "maxScore": 50,
+          "rank": 27,
+          "score": 30,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "English",
+            "subjectNameKm": "ភាសាអង់គ្លេស"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "0c1c09cd-654a-486e-be70-0e89825e4d5c",
+          "maxScore": 50,
+          "rank": 34,
+          "score": 5,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "HOME EDUCATION",
+            "subjectNameKm": "គេហវិទ្យា"
+          }
+        }
+      ],
+      "serviceName": {
+        "enValue": "8 A",
+        "kmValue": "8 ក"
+      },
+      "student": {
+        "dob": "2009-06-21",
+        "i18nGender": {
+          "nameEn": "Female",
+          "nameKm": "ស្រី"
+        },
+        "id": "d4268a1b-f564-4b5c-9aeb-6e40411b6f2f",
+        "latin": "HUN SEANGDY",
+        "name": "ហ៊ុន សៀងឌី",
+        "s3ProfileUri": "s3://pks-bucket-prod/uploads/bcd341e3-db9c-4175-899b-7fc057dbbb92-e9be12bd-3664-43fb-8f7d-4900ff275126-ហ៊ុន សៀងឌី 9A 1x1.jpg"
+      }
+    },
+    {
+      "gradeLevelNameEn": "D",
+      "gradeLevelNameKm": "ល្អបង្គួរ",
+      "id": "9ed39088-4d11-4d8e-8597-1b41b2cf72f7",
+      "newGpa": 32.07692307692307,
+      "newRank": 10,
+      "newTotalScore": 417,
+      "scores": [
+        {
+          "gradeLevelNameEn": "B",
+          "gradeLevelNameKm": "ល្អណាស់",
+          "id": "dec8b22f-319f-4be8-b468-c64b438e90bf",
+          "maxScore": 100,
+          "rank": 4,
+          "score": 85,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Khmer",
+            "subjectNameKm": "ភាសាខ្មែរ"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "000e93c0-36a6-454f-964e-89df4ab2ebb9",
+          "maxScore": 100,
+          "rank": 24,
+          "score": 20,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Mathematics ",
+            "subjectNameKm": "គណិតវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "fa1c17cc-7d10-45c4-a9a3-197f95216cda",
+          "maxScore": 50,
+          "rank": 22,
+          "score": 11,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Physics ",
+            "subjectNameKm": "រូបវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "a0eee60b-ee41-40fd-b2c2-b589c31736bb",
+          "maxScore": 50,
+          "rank": 25,
+          "score": 21,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Chemistry ",
+            "subjectNameKm": "គីមីវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "41500969-a421-4736-a758-cabda1fa1a92",
+          "maxScore": 50,
+          "rank": 17,
+          "score": 20,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Biology ",
+            "subjectNameKm": "ជីវវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "C",
+          "gradeLevelNameKm": "ល្អ",
+          "id": "aa8e303e-78d0-44b6-b537-4e4854537a2b",
+          "maxScore": 50,
+          "rank": 2,
+          "score": 40,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Earth Science",
+            "subjectNameKm": "ផែនដីវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "E",
+          "gradeLevelNameKm": "មធ្យម",
+          "id": "1caa9b99-020a-4879-9edf-3e37a89196d7",
+          "maxScore": 50,
+          "rank": 17,
+          "score": 25,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Geography ",
+            "subjectNameKm": "ភូមិវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "A",
+          "gradeLevelNameKm": "ល្អប្រសើរ",
+          "id": "54de2d80-e8ea-4d5e-9836-7b10a850cbc5",
+          "maxScore": 50,
+          "rank": 4,
+          "score": 48,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "History ",
+            "subjectNameKm": "ប្រវត្តិវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "A",
+          "gradeLevelNameKm": "ល្អប្រសើរ",
+          "id": "019d030d-23ba-42ca-acd3-3f95f27ff76b",
+          "maxScore": 50,
+          "rank": 1,
+          "score": 50,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Morality ",
+            "subjectNameKm": "សីលធម៌"
+          }
+        },
+        {
+          "gradeLevelNameEn": "A",
+          "gradeLevelNameKm": "ល្អប្រសើរ",
+          "id": "6985cd8d-ada9-4c6e-8e78-74b655ead67c",
+          "maxScore": 50,
+          "rank": 1,
+          "score": 50,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "English",
+            "subjectNameKm": "ភាសាអង់គ្លេស"
+          }
+        },
+        {
+          "gradeLevelNameEn": "A",
+          "gradeLevelNameKm": "ល្អប្រសើរ",
+          "id": "3b4dfe0d-f793-4c1c-9a18-0d695ec84f82",
+          "maxScore": 50,
+          "rank": 10,
+          "score": 47,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "HOME EDUCATION",
+            "subjectNameKm": "គេហវិទ្យា"
+          }
+        }
+      ],
+      "serviceName": {
+        "enValue": "8 A",
+        "kmValue": "8 ក"
+      },
+      "student": {
+        "dob": "2010-07-16",
+        "i18nGender": {
+          "nameEn": "Female",
+          "nameKm": "ស្រី"
+        },
+        "id": "3a2b17fa-af8e-4a6d-b69a-2250297ef1a4",
+        "latin": "LAHAKLEY VOLEAK",
+        "name": "ឡាហាក់ឡី វល័ក្ខ",
+        "s3ProfileUri": "s3://pks-bucket-prod/uploads/9087fc88-b248-4ca6-a445-4cecaaaecf18-1ddf80e1-7998-4255-bfb9-dbb588354fe9-ឡា ហាក់ឡីវល័ក្ខ ៩A.jpg"
+      }
+    },
+    {
+      "gradeLevelNameEn": "F",
+      "gradeLevelNameKm": "ខ្សោយ",
+      "id": "46c294a6-8e92-4e59-8b70-1bf7ba97c6df",
+      "newGpa": 19.230769230769234,
+      "newRank": 33,
+      "newTotalScore": 250,
+      "scores": [
+        {
+          "gradeLevelNameEn": "D",
+          "gradeLevelNameKm": "ល្អបង្គួរ",
+          "id": "f49807b9-81eb-4feb-80a6-5fbd089c605a",
+          "maxScore": 100,
+          "rank": 18,
+          "score": 62,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Khmer",
+            "subjectNameKm": "ភាសាខ្មែរ"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "b3e2e320-6a56-4cf3-9c07-d63916ccb163",
+          "maxScore": 100,
+          "rank": 27,
+          "score": 15,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Mathematics ",
+            "subjectNameKm": "គណិតវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "2068c9b3-5fdd-436f-a8dd-793e600a5a77",
+          "maxScore": 50,
+          "rank": 17,
+          "score": 15,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Physics ",
+            "subjectNameKm": "រូបវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "b879e3ab-29f2-4102-a6ca-45c1d6399c64",
+          "maxScore": 50,
+          "rank": 34,
+          "score": 9,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Chemistry ",
+            "subjectNameKm": "គីមីវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "534a65d0-5635-4752-9c9a-5d8557c87614",
+          "maxScore": 50,
+          "rank": 32,
+          "score": 11,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Biology ",
+            "subjectNameKm": "ជីវវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "C",
+          "gradeLevelNameKm": "ល្អ",
+          "id": "bbb5e7b8-3aa6-465b-919f-cc331d7f6e27",
+          "maxScore": 50,
+          "rank": 27,
+          "score": 36,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Earth Science",
+            "subjectNameKm": "ផែនដីវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "1a1aca7a-b231-416b-9ca9-72c9801485c9",
+          "maxScore": 50,
+          "rank": 32,
+          "score": 15,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Geography ",
+            "subjectNameKm": "ភូមិវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "E",
+          "gradeLevelNameKm": "មធ្យម",
+          "id": "2b22f0bb-cbf1-4b77-a75d-f24947b87ff2",
+          "maxScore": 50,
+          "rank": 17,
+          "score": 30,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "History ",
+            "subjectNameKm": "ប្រវត្តិវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "A",
+          "gradeLevelNameKm": "ល្អប្រសើរ",
+          "id": "6666bc4a-a9d8-4759-8232-1620f0ac0f5d",
+          "maxScore": 50,
+          "rank": 9,
+          "score": 47,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Morality ",
+            "subjectNameKm": "សីលធម៌"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "85026eb2-b0b4-4555-ba82-aa9c31c505fe",
+          "maxScore": 50,
+          "rank": 32,
+          "score": 5,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "English",
+            "subjectNameKm": "ភាសាអង់គ្លេស"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "762afa80-09ef-44d0-9e74-06918eef2ad4",
+          "maxScore": 50,
+          "rank": 34,
+          "score": 5,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "HOME EDUCATION",
+            "subjectNameKm": "គេហវិទ្យា"
+          }
+        }
+      ],
+      "serviceName": {
+        "enValue": "8 A",
+        "kmValue": "8 ក"
+      },
+      "student": {
+        "dob": "2010-03-06",
+        "i18nGender": {
+          "nameEn": "Male",
+          "nameKm": "ប្រុស"
+        },
+        "id": "a9657222-73ba-4e50-b3a3-4f5618289ad7",
+        "latin": "ART LYSING",
+        "name": "អាត លីស៊ីង",
+        "s3ProfileUri": "s3://pks-bucket-prod/uploads/1700288812-អាត ថៃហ្គ័រ (8A).jpg"
+      }
+    },
+    {
+      "gradeLevelNameEn": "E",
+      "gradeLevelNameKm": "មធ្យម",
+      "id": "17acc771-326f-4e65-bcd8-38c142ec76f9",
+      "newGpa": 25.153846153846153,
+      "newRank": 25,
+      "newTotalScore": 327,
+      "scores": [
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "f118b328-124a-4e27-94e8-80319d26d1d4",
+          "maxScore": 100,
+          "rank": 34,
+          "score": 40,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Khmer",
+            "subjectNameKm": "ភាសាខ្មែរ"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "f3a8e885-0429-4ce9-b09f-9e54564dec01",
+          "maxScore": 100,
+          "rank": 12,
+          "score": 40,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Mathematics ",
+            "subjectNameKm": "គណិតវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "E",
+          "gradeLevelNameKm": "មធ្យម",
+          "id": "7a876fee-f102-401b-8da1-6c99dcf68818",
+          "maxScore": 50,
+          "rank": 9,
+          "score": 25,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Physics ",
+            "subjectNameKm": "រូបវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "E",
+          "gradeLevelNameKm": "មធ្យម",
+          "id": "5209f326-ef4d-490f-be2a-f6df406bc800",
+          "maxScore": 50,
+          "rank": 14,
+          "score": 28,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Chemistry ",
+            "subjectNameKm": "គីមីវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "c5c41a3b-f03b-4454-b14c-71cffef39a42",
+          "maxScore": 50,
+          "rank": 17,
+          "score": 20,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Biology ",
+            "subjectNameKm": "ជីវវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "C",
+          "gradeLevelNameKm": "ល្អ",
+          "id": "62f4a162-c76d-4eec-ac91-2c6bf2d927c5",
+          "maxScore": 50,
+          "rank": 22,
+          "score": 37,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Earth Science",
+            "subjectNameKm": "ផែនដីវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "E",
+          "gradeLevelNameKm": "មធ្យម",
+          "id": "81475a39-ecc7-444d-8501-4c3dd25d3345",
+          "maxScore": 50,
+          "rank": 11,
+          "score": 30,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Geography ",
+            "subjectNameKm": "ភូមិវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "71ef5cfa-be60-4feb-be82-d1f92697644e",
+          "maxScore": 50,
+          "rank": 29,
+          "score": 22,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "History ",
+            "subjectNameKm": "ប្រវត្តិវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "5869944a-b4f9-438f-b794-07234d5c22e1",
+          "maxScore": 50,
+          "rank": 29,
+          "score": 22,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Morality ",
+            "subjectNameKm": "សីលធម៌"
+          }
+        },
+        {
+          "gradeLevelNameEn": "C",
+          "gradeLevelNameKm": "ល្អ",
+          "id": "78e4b946-94b4-4ed5-b16c-62ba7cdc393a",
+          "maxScore": 50,
+          "rank": 24,
+          "score": 38,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "English",
+            "subjectNameKm": "ភាសាអង់គ្លេស"
+          }
+        },
+        {
+          "gradeLevelNameEn": "E",
+          "gradeLevelNameKm": "មធ្យម",
+          "id": "df8a6944-566e-43d8-83bf-4c098e70821b",
+          "maxScore": 50,
+          "rank": 28,
+          "score": 25,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "HOME EDUCATION",
+            "subjectNameKm": "គេហវិទ្យា"
+          }
+        }
+      ],
+      "serviceName": {
+        "enValue": "8 A",
+        "kmValue": "8 ក"
+      },
+      "student": {
+        "dob": "2009-03-13",
+        "i18nGender": {
+          "nameEn": "Male",
+          "nameKm": "ប្រុស"
+        },
+        "id": "3346ce65-d6d5-40ef-99eb-dbae27254b39",
+        "latin": "EI HONGLENG",
+        "name": "អេ ហុងឡេង",
+        "s3ProfileUri": "s3://pks-bucket-prod/uploads/1696394215-អេ ហុងឡេង.jpg"
+      }
+    },
+    {
+      "gradeLevelNameEn": "E",
+      "gradeLevelNameKm": "មធ្យម",
+      "id": "848f18d2-ce25-4362-85f5-dbc06e231b91",
+      "newGpa": 28.846153846153843,
+      "newRank": 16,
+      "newTotalScore": 375,
+      "scores": [
+        {
+          "gradeLevelNameEn": "E",
+          "gradeLevelNameKm": "មធ្យម",
+          "id": "9883e63e-82d5-419c-885f-f55298c91806",
+          "maxScore": 100,
+          "rank": 26,
+          "score": 52,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Khmer",
+            "subjectNameKm": "ភាសាខ្មែរ"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "4fcc0016-b3c4-49db-9eeb-bfd4dc03737c",
+          "maxScore": 100,
+          "rank": 15,
+          "score": 35,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Mathematics ",
+            "subjectNameKm": "គណិតវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "1a4e04aa-8e18-452a-ad7d-2b89bad4a2f4",
+          "maxScore": 50,
+          "rank": 12,
+          "score": 23,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Physics ",
+            "subjectNameKm": "រូបវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "d9b0abbd-8e6d-4866-9a45-efc08c42da50",
+          "maxScore": 50,
+          "rank": 26,
+          "score": 20,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Chemistry ",
+            "subjectNameKm": "គីមីវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "E",
+          "gradeLevelNameKm": "មធ្យម",
+          "id": "4714b276-361b-45c1-93d7-273d3c0b5c2a",
+          "maxScore": 50,
+          "rank": 12,
+          "score": 25,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Biology ",
+            "subjectNameKm": "ជីវវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "C",
+          "gradeLevelNameKm": "ល្អ",
+          "id": "0fa91d67-7045-4163-b952-38becd194153",
+          "maxScore": 50,
+          "rank": 12,
+          "score": 38,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Earth Science",
+            "subjectNameKm": "ផែនដីវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "E",
+          "gradeLevelNameKm": "មធ្យម",
+          "id": "14458e8a-87df-40d6-9ab8-0d6089037fd5",
+          "maxScore": 50,
+          "rank": 15,
+          "score": 28,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Geography ",
+            "subjectNameKm": "ភូមិវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "E",
+          "gradeLevelNameKm": "មធ្យម",
+          "id": "0143e7c6-5cd0-4e9b-b03a-edae0059bc02",
+          "maxScore": 50,
+          "rank": 22,
+          "score": 28,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "History ",
+            "subjectNameKm": "ប្រវត្តិវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "B",
+          "gradeLevelNameKm": "ល្អណាស់",
+          "id": "f049842f-bd62-499c-8738-a7406ca8d3c2",
+          "maxScore": 50,
+          "rank": 15,
+          "score": 44,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Morality ",
+            "subjectNameKm": "សីលធម៌"
+          }
+        },
+        {
+          "gradeLevelNameEn": "A",
+          "gradeLevelNameKm": "ល្អប្រសើរ",
+          "id": "c1b3f1ec-8af4-4a07-b3d4-d6ff0c238f62",
+          "maxScore": 50,
+          "rank": 1,
+          "score": 50,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "English",
+            "subjectNameKm": "ភាសាអង់គ្លេស"
+          }
+        },
+        {
+          "gradeLevelNameEn": "D",
+          "gradeLevelNameKm": "ល្អបង្គួរ",
+          "id": "aa2f9810-9d05-454e-8057-af6387bd2544",
+          "maxScore": 50,
+          "rank": 24,
+          "score": 32,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "HOME EDUCATION",
+            "subjectNameKm": "គេហវិទ្យា"
+          }
+        }
+      ],
+      "serviceName": {
+        "enValue": "8 A",
+        "kmValue": "8 ក"
+      },
+      "student": {
+        "dob": "2011-06-01",
+        "i18nGender": {
+          "nameEn": "Female",
+          "nameKm": "ស្រី"
+        },
+        "id": "bd486747-bbab-43b8-9664-bdd6b8abde52",
+        "latin": "ENG SIVING",
+        "name": "អេង ស៊ីវអ៊ីង",
+        "s3ProfileUri": "s3://pks-bucket-prod/uploads/1696394216-អេង ស៊ីវអ៊ីង.jpg"
+      }
+    },
+    {
+      "gradeLevelNameEn": "E",
+      "gradeLevelNameKm": "មធ្យម",
+      "id": "aeb71a6a-ec56-43d4-b110-b66406ad6b33",
+      "newGpa": 25.538461538461537,
+      "newRank": 24,
+      "newTotalScore": 332,
+      "scores": [
+        {
+          "gradeLevelNameEn": "E",
+          "gradeLevelNameKm": "មធ្យម",
+          "id": "2152f311-52eb-4f7c-b5d2-a25bdd0bdeae",
+          "maxScore": 100,
+          "rank": 23,
+          "score": 53,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Khmer",
+            "subjectNameKm": "ភាសាខ្មែរ"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "fe8314c2-bf03-41cc-9190-4c69833fb455",
+          "maxScore": 100,
+          "rank": 21,
+          "score": 25,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Mathematics ",
+            "subjectNameKm": "គណិតវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "E",
+          "gradeLevelNameKm": "មធ្យម",
+          "id": "b55677d2-b4fd-4b78-99ca-34f20f942791",
+          "maxScore": 50,
+          "rank": 9,
+          "score": 25,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Physics ",
+            "subjectNameKm": "រូបវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "E",
+          "gradeLevelNameKm": "មធ្យម",
+          "id": "f0ba847d-2045-4f05-9eb3-bcd8755f3d0d",
+          "maxScore": 50,
+          "rank": 16,
+          "score": 27,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Chemistry ",
+            "subjectNameKm": "គីមីវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "25651181-5b24-4b7c-a099-14c953ee7495",
+          "maxScore": 50,
+          "rank": 15,
+          "score": 23,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Biology ",
+            "subjectNameKm": "ជីវវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "C",
+          "gradeLevelNameKm": "ល្អ",
+          "id": "ab697413-b003-4666-926b-2b0cdc2affd9",
+          "maxScore": 50,
+          "rank": 12,
+          "score": 38,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Earth Science",
+            "subjectNameKm": "ផែនដីវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "14a94b74-2c51-4bc2-bad4-9e8892d6955a",
+          "maxScore": 50,
+          "rank": 28,
+          "score": 20,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Geography ",
+            "subjectNameKm": "ភូមិវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "E",
+          "gradeLevelNameKm": "មធ្យម",
+          "id": "18f84bbb-4c5e-4b51-9c44-dc631285ff4b",
+          "maxScore": 50,
+          "rank": 26,
+          "score": 25,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "History ",
+            "subjectNameKm": "ប្រវត្តិវិទ្យា"
+          }
+        },
+        {
+          "gradeLevelNameEn": "F",
+          "gradeLevelNameKm": "ខ្សោយ",
+          "id": "780fd73f-ca2b-4beb-9f48-366d75ecbf5c",
+          "maxScore": 50,
+          "rank": 30,
+          "score": 21,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "Morality ",
+            "subjectNameKm": "សីលធម៌"
+          }
+        },
+        {
+          "gradeLevelNameEn": "D",
+          "gradeLevelNameKm": "ល្អបង្គួរ",
+          "id": "ac2b4906-992c-4325-806b-43d61943ab97",
+          "maxScore": 50,
+          "rank": 25,
+          "score": 35,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "English",
+            "subjectNameKm": "ភាសាអង់គ្លេស"
+          }
+        },
+        {
+          "gradeLevelNameEn": "C",
+          "gradeLevelNameKm": "ល្អ",
+          "id": "9df7298d-f04c-4121-95e0-02abc2c67053",
+          "maxScore": 50,
+          "rank": 19,
+          "score": 40,
+          "subjectGroupingDetail": {
+            "subjectNameEn": "HOME EDUCATION",
+            "subjectNameKm": "គេហវិទ្យា"
+          }
+        }
+      ],
+      "serviceName": {
+        "enValue": "8 A",
+        "kmValue": "8 ក"
+      },
+      "student": {
+        "dob": "2010-12-16",
+        "i18nGender": {
+          "nameEn": "Male",
+          "nameKm": "ប្រុស"
+        },
+        "id": "4be1f74a-4501-41b7-8cbd-9bd0db1e5fd3",
+        "latin": "UN LAPY",
+        "name": "អ៊ុន​ ឡាពី",
+        "s3ProfileUri": "s3://pks-bucket-prod/uploads/1696394215-អ៊ុន ឡាពី.jpg"
+      }
+    }
+  ]
+}

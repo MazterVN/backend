@@ -1,0 +1,67 @@
+query ListServiceSettings($datamanager: DatamanagerInput) {
+  listServices(datamanager: $datamanager) {
+    count
+    results {
+      id
+      name
+      description
+      beginsAt
+      endsAt
+      type
+      localizedType
+      studyYearId
+      studyYearLocalized
+      insertedAt
+    }
+  }
+}
+
+mutation CreateRelatedUpsertService($input: CreateRelatedUpsertServiceInput!) {
+  createRelatedUpsertService(input: $input) {
+    errors {
+      fields
+      message
+    }
+    result {
+      id
+      name
+      description
+      beginsAt
+      endsAt
+      type
+      studyYearId
+      serviceDetails {
+        id
+        serviceNameId
+      }
+      serviceFees {
+        id
+        monthRepeat
+        price
+        fixedDiscount
+      }
+    }
+  }
+}
+
+query EditServiceSetting($id: ID!) {
+  editService(id: $id) {
+id
+    name
+    description
+    beginsAt
+    endsAt
+    type
+    studyYearId
+    serviceDetails {
+      id
+      serviceNameId
+    }
+    serviceFees {
+      id
+      monthRepeat
+      price
+      fixedDiscount
+    }
+  }
+}

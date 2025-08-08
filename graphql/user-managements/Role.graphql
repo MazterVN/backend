@@ -1,0 +1,40 @@
+query ListRoles($datamanager: DatamanagerInput) {
+  listRoles(datamanager: $datamanager) {
+    count
+    results {
+      id
+      name
+      description
+    }
+  }
+}
+
+mutation CreateRelatedUpsertRole($input: CreateRelatedUpsertRoleInput!) {
+  createRelatedUpsertRole(input: $input) {
+    errors {
+      message
+      fields
+    }
+    result {
+      id
+      name
+      description
+      rolePermissions {
+        id
+        permissionId
+      }
+    }
+  }
+}
+
+query EditRole($id: ID!) {
+  editRole(id: $id) {
+    id
+    name
+    description
+    rolePermissions {
+      id
+      permissionId
+    }
+  }
+}

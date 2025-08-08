@@ -1,0 +1,32 @@
+query ListInvoiceIntervals($datamanager: DatamanagerInput) {
+  listInvoiceIntervals(datamanager: $datamanager) {
+    count
+    results {
+      id
+      day
+      mode
+    }
+  }
+}
+
+mutation CreateUpsertInvoiceInterval($input: CreateUpsertInvoiceIntervalInput!) {
+  createUpsertInvoiceInterval(input: $input) {
+    errors {
+      fields
+      message
+    }
+    result {
+      id
+      day
+      mode
+    }
+  }
+}
+
+query EditInvoiceInterval($id: ID) {
+  editInvoiceInterval(id: $id) {
+    id
+    day
+    mode
+  }
+}

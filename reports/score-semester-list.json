@@ -1,0 +1,3100 @@
+{
+  "isAnnual": true,
+  "monthlyHeaders": [
+    {
+      "monthsOfYearNameKm": "ខែវិច្ឆិកា"
+    },
+    {
+      "monthsOfYearNameKm": "ខែធ្នូ"
+    },
+    {
+      "monthsOfYearNameKm": "ខែមករា"
+    },
+    {
+      "monthsOfYearNameKm": "ខែមីនា"
+    },
+    {
+      "monthsOfYearNameKm": "ខែឧសភា"
+    },
+    {
+      "monthsOfYearNameKm": "ខែមិថុនា"
+    }
+  ],
+  "name": "ប្រចាំឆ្នាំ",
+  "printAt": "2025-01-16T06:18:19Z",
+  "serviceDetail": {
+    "serviceNameKm": "5 ក1"
+  },
+  "studentServiceCount": 37,
+  "studentServiceDropOutCount": 3,
+  "studentServiceDropOutFemaleCount": 1,
+  "studentServiceFailedGpaCount": 4,
+  "studentServiceFailedGpaFemaleCount": 2,
+  "studentServiceFemaleCount": 13,
+  "studentServicePassedGpaCount": 33,
+  "studentServicePassedGpaFemaleCount": 11,
+  "studentServices": [
+    {
+      "annualAvgGpa": 8.30555555555555,
+      "annualGradeLevelName": "ល្អណាស់",
+      "annualRank": 1,
+      "id": "c3f6dee6-fe14-4eb6-8002-a4e01942feb7",
+      "monthlyAvgGpa": 8.069444444444445,
+      "monthlyRank": 1,
+      "monthlyStudentServiceScoreTemplateDetails": [
+        {
+          "gpa": 7.458333333333334
+        },
+        {
+          "gpa": 8.25
+        },
+        {
+          "gpa": 7.833333333333333
+        },
+        {
+          "gpa": 8.041666666666668
+        },
+        {
+          "gpa": 8.333333333333334
+        },
+        {
+          "gpa": 8.5
+        }
+      ],
+      "semesterGpa": 8.541666666666666,
+      "semesterGradeScores": [
+        {
+          "rank": 11,
+          "score": 7.75
+        },
+        {
+          "rank": 1,
+          "score": 7.75
+        },
+        {
+          "rank": 3,
+          "score": 8.75
+        },
+        {
+          "rank": 9,
+          "score": 7.5
+        },
+        {
+          "rank": 17,
+          "score": 7
+        },
+        {
+          "rank": 5,
+          "score": 9.25
+        },
+        {
+          "rank": 1,
+          "score": 10
+        },
+        {
+          "rank": 1,
+          "score": 9
+        },
+        {
+          "rank": 6,
+          "score": 7.5
+        },
+        {
+          "rank": 3,
+          "score": 8
+        },
+        {
+          "rank": 1,
+          "score": 10
+        },
+        {
+          "rank": 1,
+          "score": 10
+        }
+      ],
+      "semesterRank": 1,
+      "student": {
+        "i18nGender": {
+          "nameKm": "ស្រី"
+        },
+        "name": "ហ៊ឹង គីមជូ"
+      },
+      "totalSemesterScore": 102.5
+    },
+    {
+      "annualAvgGpa": 7.9201388888889,
+      "annualGradeLevelName": "ល្អ",
+      "annualRank": 2,
+      "id": "5f2cdad7-0607-4552-9009-6d37a7ca6fa3",
+      "monthlyAvgGpa": 7.736111111111112,
+      "monthlyRank": 2,
+      "monthlyStudentServiceScoreTemplateDetails": [
+        {
+          "gpa": 7.291666666666666
+        },
+        {
+          "gpa": 7.458333333333334
+        },
+        {
+          "gpa": 7.708333333333334
+        },
+        {
+          "gpa": 8.333333333333334
+        },
+        {
+          "gpa": 7.75
+        },
+        {
+          "gpa": 7.875
+        }
+      ],
+      "semesterGpa": 8.104166666666666,
+      "semesterGradeScores": [
+        {
+          "rank": 2,
+          "score": 8.25
+        },
+        {
+          "rank": 1,
+          "score": 7.75
+        },
+        {
+          "rank": 7,
+          "score": 8
+        },
+        {
+          "rank": 3,
+          "score": 7.75
+        },
+        {
+          "rank": 3,
+          "score": 9.25
+        },
+        {
+          "rank": 6,
+          "score": 9
+        },
+        {
+          "rank": 5,
+          "score": 7.75
+        },
+        {
+          "rank": 22,
+          "score": 5.75
+        },
+        {
+          "rank": 12,
+          "score": 7
+        },
+        {
+          "rank": 1,
+          "score": 8.25
+        },
+        {
+          "rank": 9,
+          "score": 8.5
+        },
+        {
+          "rank": 1,
+          "score": 10
+        }
+      ],
+      "semesterRank": 5,
+      "student": {
+        "i18nGender": {
+          "nameKm": "ប្រុស"
+        },
+        "name": "គុណ សុខសិរីតារា"
+      },
+      "totalSemesterScore": 97.25
+    },
+    {
+      "annualAvgGpa": 7.875,
+      "annualGradeLevelName": "ល្អ",
+      "annualRank": 3,
+      "id": "d95dbc8c-c835-4904-9be6-71488c780913",
+      "monthlyAvgGpa": 7.583333333333333,
+      "monthlyRank": 3,
+      "monthlyStudentServiceScoreTemplateDetails": [
+        {
+          "gpa": 6.833333333333334
+        },
+        {
+          "gpa": 7.5
+        },
+        {
+          "gpa": 7.125
+        },
+        {
+          "gpa": 8.083333333333334
+        },
+        {
+          "gpa": 7.875
+        },
+        {
+          "gpa": 8.083333333333334
+        }
+      ],
+      "semesterGpa": 8.166666666666666,
+      "semesterGradeScores": [
+        {
+          "rank": 2,
+          "score": 8.25
+        },
+        {
+          "rank": 4,
+          "score": 7.25
+        },
+        {
+          "rank": 7,
+          "score": 8
+        },
+        {
+          "rank": 3,
+          "score": 7.75
+        },
+        {
+          "rank": 8,
+          "score": 7.75
+        },
+        {
+          "rank": 7,
+          "score": 8.75
+        },
+        {
+          "rank": 5,
+          "score": 7.75
+        },
+        {
+          "rank": 7,
+          "score": 8.5
+        },
+        {
+          "rank": 6,
+          "score": 7.5
+        },
+        {
+          "rank": 9,
+          "score": 7.25
+        },
+        {
+          "rank": 3,
+          "score": 9.25
+        },
+        {
+          "rank": 1,
+          "score": 10
+        }
+      ],
+      "semesterRank": 4,
+      "student": {
+        "i18nGender": {
+          "nameKm": "ស្រី"
+        },
+        "name": "ស៊ីម ម៉ីយី"
+      },
+      "totalSemesterScore": 98
+    },
+    {
+      "annualAvgGpa": 7.86805555555555,
+      "annualGradeLevelName": "ល្អ",
+      "annualRank": 4,
+      "id": "26326d81-63e7-484d-acfd-e18e666fbc09",
+      "monthlyAvgGpa": 7.527777777777778,
+      "monthlyRank": 5,
+      "monthlyStudentServiceScoreTemplateDetails": [
+        {
+          "gpa": 7.416666666666667
+        },
+        {
+          "gpa": 6.625
+        },
+        {
+          "gpa": 7.416666666666667
+        },
+        {
+          "gpa": 7.875
+        },
+        {
+          "gpa": 7.666666666666667
+        },
+        {
+          "gpa": 8.166666666666666
+        }
+      ],
+      "semesterGpa": 8.208333333333332,
+      "semesterGradeScores": [
+        {
+          "rank": 16,
+          "score": 7.5
+        },
+        {
+          "rank": 3,
+          "score": 7.5
+        },
+        {
+          "rank": 3,
+          "score": 8.75
+        },
+        {
+          "rank": 9,
+          "score": 7.5
+        },
+        {
+          "rank": 10,
+          "score": 7.5
+        },
+        {
+          "rank": 4,
+          "score": 9.5
+        },
+        {
+          "rank": 9,
+          "score": 7.5
+        },
+        {
+          "rank": 1,
+          "score": 9
+        },
+        {
+          "rank": 4,
+          "score": 7.75
+        },
+        {
+          "rank": 3,
+          "score": 8
+        },
+        {
+          "rank": 14,
+          "score": 8
+        },
+        {
+          "rank": 1,
+          "score": 10
+        }
+      ],
+      "semesterRank": 3,
+      "student": {
+        "i18nGender": {
+          "nameKm": "ស្រី"
+        },
+        "name": "ស្រ៊ិន សុវណ្ណបញ្ញា"
+      },
+      "totalSemesterScore": 98.5
+    },
+    {
+      "annualAvgGpa": 7.85520833333335,
+      "annualGradeLevelName": "ល្អ",
+      "annualRank": 5,
+      "id": "a7c63c62-ee76-43e1-a264-5b51f5cd678e",
+      "monthlyAvgGpa": 7.458333333333333,
+      "monthlyRank": 6,
+      "monthlyStudentServiceScoreTemplateDetails": [
+        {
+          "gpa": 7.291666666666666
+        },
+        {
+          "gpa": 7.083333333333334
+        },
+        {
+          "gpa": 7.208333333333333
+        },
+        {
+          "gpa": 7.625
+        },
+        {
+          "gpa": 6.958333333333333
+        },
+        {
+          "gpa": 8.583333333333332
+        }
+      ],
+      "semesterGpa": 8.252083333333333,
+      "semesterGradeScores": [
+        {
+          "rank": 1,
+          "score": 8.5
+        },
+        {
+          "rank": 6,
+          "score": 7
+        },
+        {
+          "rank": 1,
+          "score": 9
+        },
+        {
+          "rank": 1,
+          "score": 8.25
+        },
+        {
+          "rank": 8,
+          "score": 7.75
+        },
+        {
+          "rank": 10,
+          "score": 8.25
+        },
+        {
+          "rank": 9,
+          "score": 7.5
+        },
+        {
+          "rank": 4,
+          "score": 8.75
+        },
+        {
+          "rank": 12,
+          "score": 7
+        },
+        {
+          "rank": 2,
+          "score": 8.025
+        },
+        {
+          "rank": 5,
+          "score": 9
+        },
+        {
+          "rank": 1,
+          "score": 10
+        }
+      ],
+      "semesterRank": 2,
+      "student": {
+        "i18nGender": {
+          "nameKm": "ស្រី"
+        },
+        "name": "ឆាយ សៀវមាន"
+      },
+      "totalSemesterScore": 99.025
+    },
+    {
+      "annualAvgGpa": 7.7951388888889,
+      "annualGradeLevelName": "ល្អ",
+      "annualRank": 6,
+      "id": "6585de3e-0fff-42c5-a701-bfc73d9f02fd",
+      "monthlyAvgGpa": 7.548611111111111,
+      "monthlyRank": 4,
+      "monthlyStudentServiceScoreTemplateDetails": [
+        {
+          "gpa": 6.916666666666666
+        },
+        {
+          "gpa": 7.916666666666666
+        },
+        {
+          "gpa": 7.291666666666666
+        },
+        {
+          "gpa": 7.875
+        },
+        {
+          "gpa": 7.583333333333333
+        },
+        {
+          "gpa": 7.708333333333334
+        }
+      ],
+      "semesterGpa": 8.041666666666668,
+      "semesterGradeScores": [
+        {
+          "rank": 6,
+          "score": 8
+        },
+        {
+          "rank": 12,
+          "score": 6.5
+        },
+        {
+          "rank": 3,
+          "score": 8.75
+        },
+        {
+          "rank": 16,
+          "score": 6.75
+        },
+        {
+          "rank": 6,
+          "score": 8.25
+        },
+        {
+          "rank": 1,
+          "score": 9.75
+        },
+        {
+          "rank": 16,
+          "score": 7
+        },
+        {
+          "rank": 7,
+          "score": 8.5
+        },
+        {
+          "rank": 3,
+          "score": 8
+        },
+        {
+          "rank": 20,
+          "score": 6
+        },
+        {
+          "rank": 5,
+          "score": 9
+        },
+        {
+          "rank": 1,
+          "score": 10
+        }
+      ],
+      "semesterRank": 8,
+      "student": {
+        "i18nGender": {
+          "nameKm": "ប្រុស"
+        },
+        "name": "ឈួន សុវិន័យ"
+      },
+      "totalSemesterScore": 96.5
+    },
+    {
+      "annualAvgGpa": 7.7534722222222,
+      "annualGradeLevelName": "ល្អ",
+      "annualRank": 7,
+      "id": "ea93f581-e7d1-4da5-bcde-620e092e1ef6",
+      "monthlyAvgGpa": 7.402777777777778,
+      "monthlyRank": 7,
+      "monthlyStudentServiceScoreTemplateDetails": [
+        {
+          "gpa": 6.5
+        },
+        {
+          "gpa": 7.333333333333333
+        },
+        {
+          "gpa": 7.791666666666667
+        },
+        {
+          "gpa": 7.166666666666667
+        },
+        {
+          "gpa": 7.5
+        },
+        {
+          "gpa": 8.125
+        }
+      ],
+      "semesterGpa": 8.104166666666666,
+      "semesterGradeScores": [
+        {
+          "rank": 16,
+          "score": 7.5
+        },
+        {
+          "rank": 6,
+          "score": 7
+        },
+        {
+          "rank": 13,
+          "score": 7
+        },
+        {
+          "rank": 3,
+          "score": 7.75
+        },
+        {
+          "rank": 10,
+          "score": 7.5
+        },
+        {
+          "rank": 1,
+          "score": 9.75
+        },
+        {
+          "rank": 13,
+          "score": 7.25
+        },
+        {
+          "rank": 4,
+          "score": 8.75
+        },
+        {
+          "rank": 1,
+          "score": 8.5
+        },
+        {
+          "rank": 12,
+          "score": 7
+        },
+        {
+          "rank": 3,
+          "score": 9.25
+        },
+        {
+          "rank": 1,
+          "score": 10
+        }
+      ],
+      "semesterRank": 5,
+      "student": {
+        "i18nGender": {
+          "nameKm": "ស្រី"
+        },
+        "name": "រិទ្ធ ទិត្យនីតា"
+      },
+      "totalSemesterScore": 97.25
+    },
+    {
+      "annualAvgGpa": 7.6388888888889,
+      "annualGradeLevelName": "ល្អ",
+      "annualRank": 8,
+      "id": "caa5505b-a60a-40fa-b6b4-10cdb124cf7e",
+      "monthlyAvgGpa": 7.194444444444444,
+      "monthlyRank": 11,
+      "monthlyStudentServiceScoreTemplateDetails": [
+        {
+          "gpa": 6.166666666666667
+        },
+        {
+          "gpa": 6.458333333333334
+        },
+        {
+          "gpa": 6.916666666666666
+        },
+        {
+          "gpa": 8.083333333333334
+        },
+        {
+          "gpa": 7.5
+        },
+        {
+          "gpa": 8.041666666666668
+        }
+      ],
+      "semesterGpa": 8.083333333333334,
+      "semesterGradeScores": [
+        {
+          "rank": 25,
+          "score": 7.25
+        },
+        {
+          "rank": 6,
+          "score": 7
+        },
+        {
+          "rank": 22,
+          "score": 5.5
+        },
+        {
+          "rank": 9,
+          "score": 7.5
+        },
+        {
+          "rank": 1,
+          "score": 9.5
+        },
+        {
+          "rank": 1,
+          "score": 9.75
+        },
+        {
+          "rank": 2,
+          "score": 9
+        },
+        {
+          "rank": 9,
+          "score": 8.25
+        },
+        {
+          "rank": 1,
+          "score": 8.5
+        },
+        {
+          "rank": 12,
+          "score": 7
+        },
+        {
+          "rank": 16,
+          "score": 7.75
+        },
+        {
+          "rank": 1,
+          "score": 10
+        }
+      ],
+      "semesterRank": 7,
+      "student": {
+        "i18nGender": {
+          "nameKm": "ប្រុស"
+        },
+        "name": "លី ឆាយតិច"
+      },
+      "totalSemesterScore": 97
+    },
+    {
+      "annualAvgGpa": 7.58680555555555,
+      "annualGradeLevelName": "ល្អ",
+      "annualRank": 9,
+      "id": "235c0b1d-b792-4fbe-88ed-897bebb13078",
+      "monthlyAvgGpa": 7.340277777777778,
+      "monthlyRank": 8,
+      "monthlyStudentServiceScoreTemplateDetails": [
+        {
+          "gpa": 6.708333333333333
+        },
+        {
+          "gpa": 7.375
+        },
+        {
+          "gpa": 7.75
+        },
+        {
+          "gpa": 7.5
+        },
+        {
+          "gpa": 7.166666666666667
+        },
+        {
+          "gpa": 7.541666666666666
+        }
+      ],
+      "semesterGpa": 7.833333333333333,
+      "semesterGradeScores": [
+        {
+          "rank": 6,
+          "score": 8
+        },
+        {
+          "rank": 10,
+          "score": 6.75
+        },
+        {
+          "rank": 13,
+          "score": 7
+        },
+        {
+          "rank": 3,
+          "score": 7.75
+        },
+        {
+          "rank": 26,
+          "score": 5.5
+        },
+        {
+          "rank": 9,
+          "score": 8.5
+        },
+        {
+          "rank": 4,
+          "score": 8
+        },
+        {
+          "rank": 1,
+          "score": 9
+        },
+        {
+          "rank": 4,
+          "score": 7.75
+        },
+        {
+          "rank": 3,
+          "score": 8
+        },
+        {
+          "rank": 16,
+          "score": 7.75
+        },
+        {
+          "rank": 1,
+          "score": 10
+        }
+      ],
+      "semesterRank": 9,
+      "student": {
+        "i18nGender": {
+          "nameKm": "ស្រី"
+        },
+        "name": "សាន សៀវម៉ី"
+      },
+      "totalSemesterScore": 94
+    },
+    {
+      "annualAvgGpa": 7.4201388888889,
+      "annualGradeLevelName": "ល្អ",
+      "annualRank": 10,
+      "id": "6a16bf0e-ed4a-47ad-89c4-36dca68db7a5",
+      "monthlyAvgGpa": 7.340277777777778,
+      "monthlyRank": 8,
+      "monthlyStudentServiceScoreTemplateDetails": [
+        {
+          "gpa": 7.166666666666667
+        },
+        {
+          "gpa": 7.5
+        },
+        {
+          "gpa": 7.75
+        },
+        {
+          "gpa": 6.75
+        },
+        {
+          "gpa": 6.958333333333333
+        },
+        {
+          "gpa": 7.916666666666666
+        }
+      ],
+      "semesterGpa": 7.5,
+      "semesterGradeScores": [
+        {
+          "rank": 16,
+          "score": 7.5
+        },
+        {
+          "rank": 12,
+          "score": 6.5
+        },
+        {
+          "rank": 17,
+          "score": 6.25
+        },
+        {
+          "rank": 3,
+          "score": 7.75
+        },
+        {
+          "rank": 15,
+          "score": 7.25
+        },
+        {
+          "rank": 7,
+          "score": 8.75
+        },
+        {
+          "rank": 18,
+          "score": 6.75
+        },
+        {
+          "rank": 15,
+          "score": 6.5
+        },
+        {
+          "rank": 25,
+          "score": 5.75
+        },
+        {
+          "rank": 9,
+          "score": 7.25
+        },
+        {
+          "rank": 2,
+          "score": 9.75
+        },
+        {
+          "rank": 1,
+          "score": 10
+        }
+      ],
+      "semesterRank": 12,
+      "student": {
+        "i18nGender": {
+          "nameKm": "ប្រុស"
+        },
+        "name": "ថេង នីហេង"
+      },
+      "totalSemesterScore": 90
+    },
+    {
+      "annualAvgGpa": 7.3090277777778,
+      "annualGradeLevelName": "ល្អ",
+      "annualRank": 11,
+      "id": "a3d6bb75-8274-4989-8f4a-2f31c0613610",
+      "monthlyAvgGpa": 6.909722222222221,
+      "monthlyRank": 12,
+      "monthlyStudentServiceScoreTemplateDetails": [
+        {
+          "gpa": 6.916666666666666
+        },
+        {
+          "gpa": 6.708333333333333
+        },
+        {
+          "gpa": 7.041666666666667
+        },
+        {
+          "gpa": 7.083333333333334
+        },
+        {
+          "gpa": 6.041666666666666
+        },
+        {
+          "gpa": 7.666666666666667
+        }
+      ],
+      "semesterGpa": 7.708333333333334,
+      "semesterGradeScores": [
+        {
+          "rank": 11,
+          "score": 7.75
+        },
+        {
+          "rank": 6,
+          "score": 7
+        },
+        {
+          "rank": 11,
+          "score": 7.5
+        },
+        {
+          "rank": 3,
+          "score": 7.75
+        },
+        {
+          "rank": 19,
+          "score": 6.75
+        },
+        {
+          "rank": 14,
+          "score": 7.5
+        },
+        {
+          "rank": 9,
+          "score": 7.5
+        },
+        {
+          "rank": 11,
+          "score": 8
+        },
+        {
+          "rank": 19,
+          "score": 6.5
+        },
+        {
+          "rank": 9,
+          "score": 7.25
+        },
+        {
+          "rank": 5,
+          "score": 9
+        },
+        {
+          "rank": 1,
+          "score": 10
+        }
+      ],
+      "semesterRank": 10,
+      "student": {
+        "i18nGender": {
+          "nameKm": "ស្រី"
+        },
+        "name": "មុំ បុល្លិកា"
+      },
+      "totalSemesterScore": 92.5
+    },
+    {
+      "annualAvgGpa": 7.1875,
+      "annualGradeLevelName": "ល្អ",
+      "annualRank": 12,
+      "id": "30bcb662-5f7d-47db-ac00-ac3f091a6b6b",
+      "monthlyAvgGpa": 7.229166666666665,
+      "monthlyRank": 10,
+      "monthlyStudentServiceScoreTemplateDetails": [
+        {
+          "gpa": 7.583333333333333
+        },
+        {
+          "gpa": 7.208333333333333
+        },
+        {
+          "gpa": 7.666666666666667
+        },
+        {
+          "gpa": 7.375
+        },
+        {
+          "gpa": 6.75
+        },
+        {
+          "gpa": 6.791666666666667
+        }
+      ],
+      "semesterGpa": 7.145833333333334,
+      "semesterGradeScores": [
+        {
+          "rank": 11,
+          "score": 7.75
+        },
+        {
+          "rank": 22,
+          "score": 5.75
+        },
+        {
+          "rank": 1,
+          "score": 9
+        },
+        {
+          "rank": 1,
+          "score": 8.25
+        },
+        {
+          "rank": 21,
+          "score": 5.75
+        },
+        {
+          "rank": 18,
+          "score": 7
+        },
+        {
+          "rank": 23,
+          "score": 6
+        },
+        {
+          "rank": 17,
+          "score": 6.25
+        },
+        {
+          "rank": 17,
+          "score": 6.75
+        },
+        {
+          "rank": 20,
+          "score": 6
+        },
+        {
+          "rank": 21,
+          "score": 7.25
+        },
+        {
+          "rank": 1,
+          "score": 10
+        }
+      ],
+      "semesterRank": 16,
+      "student": {
+        "i18nGender": {
+          "nameKm": "ស្រី"
+        },
+        "name": "អេង ស៊ូអ៊ី"
+      },
+      "totalSemesterScore": 85.75
+    },
+    {
+      "annualAvgGpa": 7.18055555555555,
+      "annualGradeLevelName": "ល្អ",
+      "annualRank": 13,
+      "id": "4457b03c-b806-4e9b-8f61-8d769b80286f",
+      "monthlyAvgGpa": 6.736111111111111,
+      "monthlyRank": 13,
+      "monthlyStudentServiceScoreTemplateDetails": [
+        {
+          "gpa": 6.458333333333334
+        },
+        {
+          "gpa": 6.666666666666666
+        },
+        {
+          "gpa": 6.416666666666667
+        },
+        {
+          "gpa": 6.625
+        },
+        {
+          "gpa": 6.833333333333334
+        },
+        {
+          "gpa": 7.416666666666667
+        }
+      ],
+      "semesterGpa": 7.625,
+      "semesterGradeScores": [
+        {
+          "rank": 2,
+          "score": 8.25
+        },
+        {
+          "rank": 10,
+          "score": 6.75
+        },
+        {
+          "rank": 9,
+          "score": 7.75
+        },
+        {
+          "rank": 16,
+          "score": 6.75
+        },
+        {
+          "rank": 10,
+          "score": 7.5
+        },
+        {
+          "rank": 23,
+          "score": 6.5
+        },
+        {
+          "rank": 3,
+          "score": 8.25
+        },
+        {
+          "rank": 12,
+          "score": 7.75
+        },
+        {
+          "rank": 12,
+          "score": 7
+        },
+        {
+          "rank": 7,
+          "score": 7.5
+        },
+        {
+          "rank": 9,
+          "score": 8.5
+        },
+        {
+          "rank": 30,
+          "score": 9
+        }
+      ],
+      "semesterRank": 11,
+      "student": {
+        "i18nGender": {
+          "nameKm": "ប្រុស"
+        },
+        "name": "អាង សុធា"
+      },
+      "totalSemesterScore": 91.5
+    },
+    {
+      "annualAvgGpa": 6.9548611111111,
+      "annualGradeLevelName": "ល្អបង្គួរ",
+      "annualRank": 14,
+      "id": "5d4d3a64-a37b-4587-9131-c0eb9ccca9c1",
+      "monthlyAvgGpa": 6.534722222222221,
+      "monthlyRank": 20,
+      "monthlyStudentServiceScoreTemplateDetails": [
+        {
+          "gpa": 6.041666666666666
+        },
+        {
+          "gpa": 6.541666666666667
+        },
+        {
+          "gpa": 6.041666666666666
+        },
+        {
+          "gpa": 6.583333333333333
+        },
+        {
+          "gpa": 6.333333333333333
+        },
+        {
+          "gpa": 7.666666666666667
+        }
+      ],
+      "semesterGpa": 7.375,
+      "semesterGradeScores": [
+        {
+          "rank": 11,
+          "score": 7.75
+        },
+        {
+          "rank": 22,
+          "score": 5.75
+        },
+        {
+          "rank": 12,
+          "score": 7.25
+        },
+        {
+          "rank": 14,
+          "score": 7.25
+        },
+        {
+          "rank": 17,
+          "score": 7
+        },
+        {
+          "rank": 18,
+          "score": 7
+        },
+        {
+          "rank": 20,
+          "score": 6.25
+        },
+        {
+          "rank": 9,
+          "score": 8.25
+        },
+        {
+          "rank": 6,
+          "score": 7.5
+        },
+        {
+          "rank": 16,
+          "score": 6.5
+        },
+        {
+          "rank": 14,
+          "score": 8
+        },
+        {
+          "rank": 1,
+          "score": 10
+        }
+      ],
+      "semesterRank": 13,
+      "student": {
+        "i18nGender": {
+          "nameKm": "ប្រុស"
+        },
+        "name": "ហាក់ លាងហុង"
+      },
+      "totalSemesterScore": 88.5
+    },
+    {
+      "annualAvgGpa": 6.89930555555555,
+      "annualGradeLevelName": "ល្អបង្គួរ",
+      "annualRank": 15,
+      "id": "94e5eb24-1fdc-4b27-bd3f-0e147fe775a4",
+      "monthlyAvgGpa": 6.569444444444444,
+      "monthlyRank": 18,
+      "monthlyStudentServiceScoreTemplateDetails": [
+        {
+          "gpa": 6.458333333333334
+        },
+        {
+          "gpa": 7.125
+        },
+        {
+          "gpa": 5.291666666666667
+        },
+        {
+          "gpa": 6.875
+        },
+        {
+          "gpa": 6.791666666666667
+        },
+        {
+          "gpa": 6.875
+        }
+      ],
+      "semesterGpa": 7.229166666666666,
+      "semesterGradeScores": [
+        {
+          "rank": 11,
+          "score": 7.75
+        },
+        {
+          "rank": 12,
+          "score": 6.5
+        },
+        {
+          "rank": 13,
+          "score": 7
+        },
+        {
+          "rank": 30,
+          "score": 4.75
+        },
+        {
+          "rank": 6,
+          "score": 8.25
+        },
+        {
+          "rank": 10,
+          "score": 8.25
+        },
+        {
+          "rank": 16,
+          "score": 7
+        },
+        {
+          "rank": 17,
+          "score": 6.25
+        },
+        {
+          "rank": 23,
+          "score": 6
+        },
+        {
+          "rank": 7,
+          "score": 7.5
+        },
+        {
+          "rank": 20,
+          "score": 7.5
+        },
+        {
+          "rank": 1,
+          "score": 10
+        }
+      ],
+      "semesterRank": 14,
+      "student": {
+        "i18nGender": {
+          "nameKm": "ប្រុស"
+        },
+        "name": "រិទ្ធ ម៉េងលាភ"
+      },
+      "totalSemesterScore": 86.75
+    },
+    {
+      "annualAvgGpa": 6.85416666666665,
+      "annualGradeLevelName": "ល្អបង្គួរ",
+      "annualRank": 16,
+      "id": "618b8c01-6806-43f2-ab15-067737cda725",
+      "monthlyAvgGpa": 6.583333333333333,
+      "monthlyRank": 16,
+      "monthlyStudentServiceScoreTemplateDetails": [
+        {
+          "gpa": 6.666666666666666
+        },
+        {
+          "gpa": 6.541666666666667
+        },
+        {
+          "gpa": 6.625
+        },
+        {
+          "gpa": 6.166666666666667
+        },
+        {
+          "gpa": 6.208333333333334
+        },
+        {
+          "gpa": 7.291666666666666
+        }
+      ],
+      "semesterGpa": 7.125,
+      "semesterGradeScores": [
+        {
+          "rank": 6,
+          "score": 8
+        },
+        {
+          "rank": 4,
+          "score": 7.25
+        },
+        {
+          "rank": 9,
+          "score": 7.75
+        },
+        {
+          "rank": 20,
+          "score": 6.5
+        },
+        {
+          "rank": 10,
+          "score": 7.5
+        },
+        {
+          "rank": 31,
+          "score": 5
+        },
+        {
+          "rank": 20,
+          "score": 6.25
+        },
+        {
+          "rank": 22,
+          "score": 5.75
+        },
+        {
+          "rank": 12,
+          "score": 7
+        },
+        {
+          "rank": 15,
+          "score": 6.75
+        },
+        {
+          "rank": 16,
+          "score": 7.75
+        },
+        {
+          "rank": 1,
+          "score": 10
+        }
+      ],
+      "semesterRank": 17,
+      "student": {
+        "i18nGender": {
+          "nameKm": "ស្រី"
+        },
+        "name": "ហេង វុឌ្ឍវឌ្ឍនា"
+      },
+      "totalSemesterScore": 85.5
+    },
+    {
+      "annualAvgGpa": 6.8298611111111,
+      "annualGradeLevelName": "ល្អបង្គួរ",
+      "annualRank": 17,
+      "id": "5f61120d-efd8-497b-95f6-fb8fa29a67d7",
+      "monthlyAvgGpa": 6.451388888888889,
+      "monthlyRank": 21,
+      "monthlyStudentServiceScoreTemplateDetails": [
+        {
+          "gpa": 5.291666666666667
+        },
+        {
+          "gpa": 6.375
+        },
+        {
+          "gpa": 6.833333333333334
+        },
+        {
+          "gpa": 6.375
+        },
+        {
+          "gpa": 6.5
+        },
+        {
+          "gpa": 7.333333333333333
+        }
+      ],
+      "semesterGpa": 7.208333333333333,
+      "semesterGradeScores": [
+        {
+          "rank": 6,
+          "score": 8
+        },
+        {
+          "rank": 18,
+          "score": 6
+        },
+        {
+          "rank": 13,
+          "score": 7
+        },
+        {
+          "rank": 9,
+          "score": 7.5
+        },
+        {
+          "rank": 21,
+          "score": 5.75
+        },
+        {
+          "rank": 24,
+          "score": 6.25
+        },
+        {
+          "rank": 5,
+          "score": 7.75
+        },
+        {
+          "rank": 14,
+          "score": 6.75
+        },
+        {
+          "rank": 19,
+          "score": 6.5
+        },
+        {
+          "rank": 17,
+          "score": 6.25
+        },
+        {
+          "rank": 8,
+          "score": 8.75
+        },
+        {
+          "rank": 1,
+          "score": 10
+        }
+      ],
+      "semesterRank": 15,
+      "student": {
+        "i18nGender": {
+          "nameKm": "ស្រី"
+        },
+        "name": "អ៊ឹង ហ្គិចហ៊ួយ"
+      },
+      "totalSemesterScore": 86.5
+    },
+    {
+      "annualAvgGpa": 6.7951388888889,
+      "annualGradeLevelName": "ល្អបង្គួរ",
+      "annualRank": 18,
+      "id": "567048c1-b732-4400-9c42-44cf90019348",
+      "monthlyAvgGpa": 6.548611111111112,
+      "monthlyRank": 19,
+      "monthlyStudentServiceScoreTemplateDetails": [
+        {
+          "gpa": 6.458333333333334
+        },
+        {
+          "gpa": 6.041666666666666
+        },
+        {
+          "gpa": 6.25
+        },
+        {
+          "gpa": 6.5
+        },
+        {
+          "gpa": 6.833333333333334
+        },
+        {
+          "gpa": 7.208333333333333
+        }
+      ],
+      "semesterGpa": 7.041666666666667,
+      "semesterGradeScores": [
+        {
+          "rank": 6,
+          "score": 8
+        },
+        {
+          "rank": 26,
+          "score": 5.5
+        },
+        {
+          "rank": 6,
+          "score": 8.25
+        },
+        {
+          "rank": 32,
+          "score": 4.5
+        },
+        {
+          "rank": 4,
+          "score": 8.75
+        },
+        {
+          "rank": 17,
+          "score": 7.25
+        },
+        {
+          "rank": 9,
+          "score": 7.5
+        },
+        {
+          "rank": 17,
+          "score": 6.25
+        },
+        {
+          "rank": 33,
+          "score": 4
+        },
+        {
+          "rank": 20,
+          "score": 6
+        },
+        {
+          "rank": 9,
+          "score": 8.5
+        },
+        {
+          "rank": 1,
+          "score": 10
+        }
+      ],
+      "semesterRank": 18,
+      "student": {
+        "i18nGender": {
+          "nameKm": "ប្រុស"
+        },
+        "name": "ធា សុកាន"
+      },
+      "totalSemesterScore": 84.5
+    },
+    {
+      "annualAvgGpa": 6.79166666666665,
+      "annualGradeLevelName": "ល្អបង្គួរ",
+      "annualRank": 19,
+      "id": "3763e710-7b05-4b17-b580-41b448688eda",
+      "monthlyAvgGpa": 6.687499999999999,
+      "monthlyRank": 14,
+      "monthlyStudentServiceScoreTemplateDetails": [
+        {
+          "gpa": 5.875
+        },
+        {
+          "gpa": 6.541666666666667
+        },
+        {
+          "gpa": 6.666666666666666
+        },
+        {
+          "gpa": 6.958333333333333
+        },
+        {
+          "gpa": 6.583333333333333
+        },
+        {
+          "gpa": 7.5
+        }
+      ],
+      "semesterGpa": 6.895833333333333,
+      "semesterGradeScores": [
+        {
+          "rank": 28,
+          "score": 7
+        },
+        {
+          "rank": 26,
+          "score": 5.5
+        },
+        {
+          "rank": 28,
+          "score": 4.5
+        },
+        {
+          "rank": 23,
+          "score": 5.5
+        },
+        {
+          "rank": 15,
+          "score": 7.25
+        },
+        {
+          "rank": 12,
+          "score": 7.75
+        },
+        {
+          "rank": 33,
+          "score": 4.25
+        },
+        {
+          "rank": 4,
+          "score": 8.75
+        },
+        {
+          "rank": 9,
+          "score": 7.25
+        },
+        {
+          "rank": 6,
+          "score": 7.75
+        },
+        {
+          "rank": 21,
+          "score": 7.25
+        },
+        {
+          "rank": 1,
+          "score": 10
+        }
+      ],
+      "semesterRank": 20,
+      "student": {
+        "i18nGender": {
+          "nameKm": "ប្រុស"
+        },
+        "name": "ហេង វុឌ្ឍីស័ក្ត"
+      },
+      "totalSemesterScore": 82.75
+    },
+    {
+      "annualAvgGpa": 6.69444444444445,
+      "annualGradeLevelName": "ល្អបង្គួរ",
+      "annualRank": 20,
+      "id": "2263c425-0c9b-45fd-a416-84b079821f7f",
+      "monthlyAvgGpa": 6.576388888888889,
+      "monthlyRank": 17,
+      "monthlyStudentServiceScoreTemplateDetails": [
+        {
+          "gpa": 5.666666666666666
+        },
+        {
+          "gpa": 5.875
+        },
+        {
+          "gpa": 6.625
+        },
+        {
+          "gpa": 6.833333333333334
+        },
+        {
+          "gpa": 7.041666666666667
+        },
+        {
+          "gpa": 7.416666666666667
+        }
+      ],
+      "semesterGpa": 6.8125,
+      "semesterGradeScores": [
+        {
+          "rank": 2,
+          "score": 8.25
+        },
+        {
+          "rank": 16,
+          "score": 6.25
+        },
+        {
+          "rank": 17,
+          "score": 6.25
+        },
+        {
+          "rank": 9,
+          "score": 7.5
+        },
+        {
+          "rank": 30,
+          "score": 4.5
+        },
+        {
+          "rank": 29,
+          "score": 5.25
+        },
+        {
+          "rank": 13,
+          "score": 7.25
+        },
+        {
+          "rank": 15,
+          "score": 6.5
+        },
+        {
+          "rank": 23,
+          "score": 6
+        },
+        {
+          "rank": 17,
+          "score": 6.25
+        },
+        {
+          "rank": 16,
+          "score": 7.75
+        },
+        {
+          "rank": 1,
+          "score": 10
+        }
+      ],
+      "semesterRank": 21,
+      "student": {
+        "i18nGender": {
+          "nameKm": "ប្រុស"
+        },
+        "name": "ឧត្តម បញ្ញាស័ក្ត"
+      },
+      "totalSemesterScore": 81.75
+    },
+    {
+      "annualAvgGpa": 6.6215277777778,
+      "annualGradeLevelName": "ល្អបង្គួរ",
+      "annualRank": 21,
+      "id": "5a7855b9-9548-4f91-8ecd-95339c6d97c9",
+      "monthlyAvgGpa": 6.326388888888888,
+      "monthlyRank": 23,
+      "monthlyStudentServiceScoreTemplateDetails": [
+        {
+          "gpa": 6.083333333333333
+        },
+        {
+          "gpa": 5.75
+        },
+        {
+          "gpa": 6.625
+        },
+        {
+          "gpa": 6.458333333333334
+        },
+        {
+          "gpa": 6.666666666666666
+        },
+        {
+          "gpa": 6.375
+        }
+      ],
+      "semesterGpa": 6.916666666666666,
+      "semesterGradeScores": [
+        {
+          "rank": 25,
+          "score": 7.25
+        },
+        {
+          "rank": 18,
+          "score": 6
+        },
+        {
+          "rank": 17,
+          "score": 6.25
+        },
+        {
+          "rank": 21,
+          "score": 6
+        },
+        {
+          "rank": 4,
+          "score": 8.75
+        },
+        {
+          "rank": 18,
+          "score": 7
+        },
+        {
+          "rank": 5,
+          "score": 7.75
+        },
+        {
+          "rank": 24,
+          "score": 5.5
+        },
+        {
+          "rank": 31,
+          "score": 4.75
+        },
+        {
+          "rank": 26,
+          "score": 5.5
+        },
+        {
+          "rank": 12,
+          "score": 8.25
+        },
+        {
+          "rank": 1,
+          "score": 10
+        }
+      ],
+      "semesterRank": 19,
+      "student": {
+        "i18nGender": {
+          "nameKm": "ប្រុស"
+        },
+        "name": "ហ៊ិន ម៉ានី"
+      },
+      "totalSemesterScore": 83
+    },
+    {
+      "annualAvgGpa": 6.4409722222222,
+      "annualGradeLevelName": "ល្អបង្គួរ",
+      "annualRank": 22,
+      "id": "f7eb582a-e56d-49ea-a2df-87113e0aeea2",
+      "monthlyAvgGpa": 6.611111111111112,
+      "monthlyRank": 15,
+      "monthlyStudentServiceScoreTemplateDetails": [
+        {
+          "gpa": 5.166666666666667
+        },
+        {
+          "gpa": 6.625
+        },
+        {
+          "gpa": 5.958333333333333
+        },
+        {
+          "gpa": 7.583333333333333
+        },
+        {
+          "gpa": 7.5
+        },
+        {
+          "gpa": 6.833333333333334
+        }
+      ],
+      "semesterGpa": 6.270833333333333,
+      "semesterGradeScores": [
+        {
+          "rank": 16,
+          "score": 7.5
+        },
+        {
+          "rank": 12,
+          "score": 6.5
+        },
+        {
+          "rank": 20,
+          "score": 5.75
+        },
+        {
+          "rank": 23,
+          "score": 5.5
+        },
+        {
+          "rank": 21,
+          "score": 5.75
+        },
+        {
+          "rank": 14,
+          "score": 7.5
+        },
+        {
+          "rank": 27,
+          "score": 5.25
+        },
+        {
+          "rank": 31,
+          "score": 4.5
+        },
+        {
+          "rank": 21,
+          "score": 6.25
+        },
+        {
+          "rank": 28,
+          "score": 5
+        },
+        {
+          "rank": 25,
+          "score": 5.75
+        },
+        {
+          "rank": 1,
+          "score": 10
+        }
+      ],
+      "semesterRank": 25,
+      "student": {
+        "i18nGender": {
+          "nameKm": "ប្រុស"
+        },
+        "name": "ផាណា ដូជីន"
+      },
+      "totalSemesterScore": 75.25
+    },
+    {
+      "annualAvgGpa": 6.39930555555555,
+      "annualGradeLevelName": "ល្អបង្គួរ",
+      "annualRank": 23,
+      "id": "e4467184-4a3d-4fe6-ace1-ffec8f449f67",
+      "monthlyAvgGpa": 6.361111111111112,
+      "monthlyRank": 22,
+      "monthlyStudentServiceScoreTemplateDetails": [
+        {
+          "gpa": 5.791666666666667
+        },
+        {
+          "gpa": 6.333333333333333
+        },
+        {
+          "gpa": 7
+        },
+        {
+          "gpa": 6.5
+        },
+        {
+          "gpa": 6.375
+        },
+        {
+          "gpa": 6.166666666666667
+        }
+      ],
+      "semesterGpa": 6.4375,
+      "semesterGradeScores": [
+        {
+          "rank": 25,
+          "score": 7.25
+        },
+        {
+          "rank": 16,
+          "score": 6.25
+        },
+        {
+          "rank": 30,
+          "score": 4
+        },
+        {
+          "rank": 28,
+          "score": 5
+        },
+        {
+          "rank": 1,
+          "score": 9.5
+        },
+        {
+          "rank": 18,
+          "score": 7
+        },
+        {
+          "rank": 24,
+          "score": 5.75
+        },
+        {
+          "rank": 30,
+          "score": 4.75
+        },
+        {
+          "rank": 21,
+          "score": 6.25
+        },
+        {
+          "rank": 30,
+          "score": 4.5
+        },
+        {
+          "rank": 24,
+          "score": 7
+        },
+        {
+          "rank": 1,
+          "score": 10
+        }
+      ],
+      "semesterRank": 23,
+      "student": {
+        "i18nGender": {
+          "nameKm": "ប្រុស"
+        },
+        "name": "កើយ គីមឈុន"
+      },
+      "totalSemesterScore": 77.25
+    },
+    {
+      "annualAvgGpa": 6.2222222222222,
+      "annualGradeLevelName": "ល្អបង្គួរ",
+      "annualRank": 24,
+      "id": "fc5c435f-6ed6-47e7-9afc-7feec91f4b06",
+      "monthlyAvgGpa": 6.215277777777778,
+      "monthlyRank": 24,
+      "monthlyStudentServiceScoreTemplateDetails": [
+        {
+          "gpa": 5.458333333333333
+        },
+        {
+          "gpa": 6.791666666666667
+        },
+        {
+          "gpa": 6.166666666666667
+        },
+        {
+          "gpa": 5.791666666666667
+        },
+        {
+          "gpa": 6.791666666666667
+        },
+        {
+          "gpa": 6.291666666666666
+        }
+      ],
+      "semesterGpa": 6.229166666666667,
+      "semesterGradeScores": [
+        {
+          "rank": 16,
+          "score": 7.5
+        },
+        {
+          "rank": 18,
+          "score": 6
+        },
+        {
+          "rank": 25,
+          "score": 5.25
+        },
+        {
+          "rank": 16,
+          "score": 6.75
+        },
+        {
+          "rank": 30,
+          "score": 4.5
+        },
+        {
+          "rank": 32,
+          "score": 4.75
+        },
+        {
+          "rank": 26,
+          "score": 5.5
+        },
+        {
+          "rank": 17,
+          "score": 6.25
+        },
+        {
+          "rank": 12,
+          "score": 7
+        },
+        {
+          "rank": 25,
+          "score": 5.75
+        },
+        {
+          "rank": 29,
+          "score": 5.5
+        },
+        {
+          "rank": 1,
+          "score": 10
+        }
+      ],
+      "semesterRank": 26,
+      "student": {
+        "i18nGender": {
+          "nameKm": "ស្រី"
+        },
+        "name": "ភ័ក្រ កាកា"
+      },
+      "totalSemesterScore": 74.75
+    },
+    {
+      "annualAvgGpa": 6.19444444444445,
+      "annualGradeLevelName": "ល្អបង្គួរ",
+      "annualRank": 25,
+      "id": "e5c9b7ef-b2ef-41bb-9f5c-31e0d4ea8d9a",
+      "monthlyAvgGpa": 6.097222222222221,
+      "monthlyRank": 25,
+      "monthlyStudentServiceScoreTemplateDetails": [
+        {
+          "gpa": 6.041666666666666
+        },
+        {
+          "gpa": 6.333333333333333
+        },
+        {
+          "gpa": 5.875
+        },
+        {
+          "gpa": 5.708333333333333
+        },
+        {
+          "gpa": 6.5
+        },
+        {
+          "gpa": 6.125
+        }
+      ],
+      "semesterGpa": 6.291666666666666,
+      "semesterGradeScores": [
+        {
+          "rank": 16,
+          "score": 7.5
+        },
+        {
+          "rank": 26,
+          "score": 5.5
+        },
+        {
+          "rank": 25,
+          "score": 5.25
+        },
+        {
+          "rank": 21,
+          "score": 6
+        },
+        {
+          "rank": 30,
+          "score": 4.5
+        },
+        {
+          "rank": 14,
+          "score": 7.5
+        },
+        {
+          "rank": 28,
+          "score": 5
+        },
+        {
+          "rank": 27,
+          "score": 5
+        },
+        {
+          "rank": 29,
+          "score": 5
+        },
+        {
+          "rank": 12,
+          "score": 7
+        },
+        {
+          "rank": 21,
+          "score": 7.25
+        },
+        {
+          "rank": 1,
+          "score": 10
+        }
+      ],
+      "semesterRank": 24,
+      "student": {
+        "i18nGender": {
+          "nameKm": "ប្រុស"
+        },
+        "name": "ខន សុខេម"
+      },
+      "totalSemesterScore": 75.5
+    },
+    {
+      "annualAvgGpa": 6.1284722222222,
+      "annualGradeLevelName": "ល្អបង្គួរ",
+      "annualRank": 26,
+      "id": "71694c1a-4aad-4e09-aeeb-53ded7b6e52e",
+      "monthlyAvgGpa": 5.61111111111111,
+      "monthlyRank": 27,
+      "monthlyStudentServiceScoreTemplateDetails": [
+        {
+          "gpa": 5.083333333333333
+        },
+        {
+          "gpa": 5.375
+        },
+        {
+          "gpa": 5.291666666666667
+        },
+        {
+          "gpa": 5.958333333333333
+        },
+        {
+          "gpa": 5.666666666666666
+        },
+        {
+          "gpa": 6.291666666666666
+        }
+      ],
+      "semesterGpa": 6.645833333333333,
+      "semesterGradeScores": [
+        {
+          "rank": 30,
+          "score": 6.75
+        },
+        {
+          "rank": 22,
+          "score": 5.75
+        },
+        {
+          "rank": 30,
+          "score": 4
+        },
+        {
+          "rank": 33,
+          "score": 4
+        },
+        {
+          "rank": 10,
+          "score": 7.5
+        },
+        {
+          "rank": 22,
+          "score": 6.75
+        },
+        {
+          "rank": 20,
+          "score": 6.25
+        },
+        {
+          "rank": 13,
+          "score": 7.25
+        },
+        {
+          "rank": 9,
+          "score": 7.25
+        },
+        {
+          "rank": 20,
+          "score": 6
+        },
+        {
+          "rank": 12,
+          "score": 8.25
+        },
+        {
+          "rank": 1,
+          "score": 10
+        }
+      ],
+      "semesterRank": 22,
+      "student": {
+        "i18nGender": {
+          "nameKm": "ប្រុស"
+        },
+        "name": "ថុល ឈៀវម៉េង"
+      },
+      "totalSemesterScore": 79.75
+    },
+    {
+      "annualAvgGpa": 6.0590277777778,
+      "annualGradeLevelName": "ល្អបង្គួរ",
+      "annualRank": 27,
+      "id": "3e5c7f66-b66e-493b-8bcb-2d9b11349db6",
+      "monthlyAvgGpa": 6.034722222222222,
+      "monthlyRank": 26,
+      "monthlyStudentServiceScoreTemplateDetails": [
+        {
+          "gpa": 5.791666666666667
+        },
+        {
+          "gpa": 5.875
+        },
+        {
+          "gpa": 5.666666666666666
+        },
+        {
+          "gpa": 5.916666666666667
+        },
+        {
+          "gpa": 5.916666666666667
+        },
+        {
+          "gpa": 7.041666666666667
+        }
+      ],
+      "semesterGpa": 6.083333333333333,
+      "semesterGradeScores": [
+        {
+          "rank": 16,
+          "score": 7.5
+        },
+        {
+          "rank": 18,
+          "score": 6
+        },
+        {
+          "rank": 30,
+          "score": 4
+        },
+        {
+          "rank": 16,
+          "score": 6.75
+        },
+        {
+          "rank": 20,
+          "score": 6
+        },
+        {
+          "rank": 25,
+          "score": 5.75
+        },
+        {
+          "rank": 19,
+          "score": 6.5
+        },
+        {
+          "rank": 27,
+          "score": 5
+        },
+        {
+          "rank": 28,
+          "score": 5.25
+        },
+        {
+          "rank": 29,
+          "score": 4.75
+        },
+        {
+          "rank": 29,
+          "score": 5.5
+        },
+        {
+          "rank": 1,
+          "score": 10
+        }
+      ],
+      "semesterRank": 28,
+      "student": {
+        "i18nGender": {
+          "nameKm": "ប្រុស"
+        },
+        "name": "ផាត់ គីមតេង"
+      },
+      "totalSemesterScore": 73
+    },
+    {
+      "annualAvgGpa": 5.8090277777778,
+      "annualGradeLevelName": "មធ្យម",
+      "annualRank": 28,
+      "id": "ab1d790e-f8be-4cb6-a33d-41f61a4f1a43",
+      "monthlyAvgGpa": 5.493055555555556,
+      "monthlyRank": 29,
+      "monthlyStudentServiceScoreTemplateDetails": [
+        {
+          "gpa": 5.291666666666667
+        },
+        {
+          "gpa": 5.791666666666667
+        },
+        {
+          "gpa": 5.625
+        },
+        {
+          "gpa": 5.583333333333334
+        },
+        {
+          "gpa": 4.666666666666667
+        },
+        {
+          "gpa": 6
+        }
+      ],
+      "semesterGpa": 6.125,
+      "semesterGradeScores": [
+        {
+          "rank": 16,
+          "score": 7.5
+        },
+        {
+          "rank": 26,
+          "score": 5.5
+        },
+        {
+          "rank": 22,
+          "score": 5.5
+        },
+        {
+          "rank": 30,
+          "score": 4.75
+        },
+        {
+          "rank": 21,
+          "score": 5.75
+        },
+        {
+          "rank": 12,
+          "score": 7.75
+        },
+        {
+          "rank": 28,
+          "score": 5
+        },
+        {
+          "rank": 31,
+          "score": 4.5
+        },
+        {
+          "rank": 9,
+          "score": 7.25
+        },
+        {
+          "rank": 32,
+          "score": 4.25
+        },
+        {
+          "rank": 25,
+          "score": 5.75
+        },
+        {
+          "rank": 1,
+          "score": 10
+        }
+      ],
+      "semesterRank": 27,
+      "student": {
+        "i18nGender": {
+          "nameKm": "ប្រុស"
+        },
+        "name": "លី យៀកឆែ"
+      },
+      "totalSemesterScore": 73.5
+    },
+    {
+      "annualAvgGpa": 5.70833333333335,
+      "annualGradeLevelName": "មធ្យម",
+      "annualRank": 29,
+      "id": "90102487-2845-4aed-80bf-0ab0680dd283",
+      "monthlyAvgGpa": 5.416666666666667,
+      "monthlyRank": 30,
+      "monthlyStudentServiceScoreTemplateDetails": [
+        {
+          "gpa": 4.791666666666667
+        },
+        {
+          "gpa": 4.625
+        },
+        {
+          "gpa": 5.583333333333334
+        },
+        {
+          "gpa": 5.083333333333333
+        },
+        {
+          "gpa": 5.666666666666666
+        },
+        {
+          "gpa": 6.75
+        }
+      ],
+      "semesterGpa": 6,
+      "semesterGradeScores": [
+        {
+          "rank": 28,
+          "score": 7
+        },
+        {
+          "rank": 31,
+          "score": 5.25
+        },
+        {
+          "rank": 28,
+          "score": 4.5
+        },
+        {
+          "rank": 23,
+          "score": 5.5
+        },
+        {
+          "rank": 21,
+          "score": 5.75
+        },
+        {
+          "rank": 29,
+          "score": 5.25
+        },
+        {
+          "rank": 24,
+          "score": 5.75
+        },
+        {
+          "rank": 24,
+          "score": 5.5
+        },
+        {
+          "rank": 27,
+          "score": 5.5
+        },
+        {
+          "rank": 17,
+          "score": 6.25
+        },
+        {
+          "rank": 25,
+          "score": 5.75
+        },
+        {
+          "rank": 1,
+          "score": 10
+        }
+      ],
+      "semesterRank": 29,
+      "student": {
+        "i18nGender": {
+          "nameKm": "ប្រុស"
+        },
+        "name": "កាន់ តុលា"
+      },
+      "totalSemesterScore": 72
+    },
+    {
+      "annualAvgGpa": 5.6597222222222,
+      "annualGradeLevelName": "មធ្យម",
+      "annualRank": 30,
+      "id": "9a471191-b2d7-463e-b832-7457b61f4882",
+      "monthlyAvgGpa": 5.548611111111111,
+      "monthlyRank": 28,
+      "monthlyStudentServiceScoreTemplateDetails": [
+        {
+          "gpa": 4.791666666666667
+        },
+        {
+          "gpa": 5.458333333333333
+        },
+        {
+          "gpa": 5.958333333333333
+        },
+        {
+          "gpa": 5.5
+        },
+        {
+          "gpa": 5.875
+        },
+        {
+          "gpa": 5.708333333333333
+        }
+      ],
+      "semesterGpa": 5.770833333333333,
+      "semesterGradeScores": [
+        {
+          "rank": 16,
+          "score": 7.5
+        },
+        {
+          "rank": 22,
+          "score": 5.75
+        },
+        {
+          "rank": 30,
+          "score": 4
+        },
+        {
+          "rank": 15,
+          "score": 7
+        },
+        {
+          "rank": 29,
+          "score": 5
+        },
+        {
+          "rank": 28,
+          "score": 5.5
+        },
+        {
+          "rank": 28,
+          "score": 5
+        },
+        {
+          "rank": 26,
+          "score": 5.25
+        },
+        {
+          "rank": 31,
+          "score": 4.75
+        },
+        {
+          "rank": 33,
+          "score": 4
+        },
+        {
+          "rank": 29,
+          "score": 5.5
+        },
+        {
+          "rank": 1,
+          "score": 10
+        }
+      ],
+      "semesterRank": 31,
+      "student": {
+        "i18nGender": {
+          "nameKm": "ប្រុស"
+        },
+        "name": "ទូច ជីម៉េង"
+      },
+      "totalSemesterScore": 69.25
+    },
+    {
+      "annualAvgGpa": 5.4201388888889,
+      "annualGradeLevelName": "មធ្យម",
+      "annualRank": 31,
+      "id": "c0012422-c2b8-41f3-a1e2-66436636e37a",
+      "monthlyAvgGpa": 5.194444444444445,
+      "monthlyRank": 32,
+      "monthlyStudentServiceScoreTemplateDetails": [
+        {
+          "gpa": 5
+        },
+        {
+          "gpa": 5
+        },
+        {
+          "gpa": 5
+        },
+        {
+          "gpa": 5
+        },
+        {
+          "gpa": 5
+        },
+        {
+          "gpa": 6.166666666666667
+        }
+      ],
+      "semesterGpa": 5.645833333333333,
+      "semesterGradeScores": [
+        {
+          "rank": 33,
+          "score": 6
+        },
+        {
+          "rank": 26,
+          "score": 5.5
+        },
+        {
+          "rank": 25,
+          "score": 5.25
+        },
+        {
+          "rank": 28,
+          "score": 5
+        },
+        {
+          "rank": 26,
+          "score": 5.5
+        },
+        {
+          "rank": 25,
+          "score": 5.75
+        },
+        {
+          "rank": 31,
+          "score": 4.5
+        },
+        {
+          "rank": 17,
+          "score": 6.25
+        },
+        {
+          "rank": 17,
+          "score": 6.75
+        },
+        {
+          "rank": 27,
+          "score": 5.25
+        },
+        {
+          "rank": 32,
+          "score": 4.5
+        },
+        {
+          "rank": 31,
+          "score": 7.5
+        }
+      ],
+      "semesterRank": 32,
+      "student": {
+        "i18nGender": {
+          "nameKm": "ប្រុស"
+        },
+        "name": "ហៀក ឈៀកឡេង"
+      },
+      "totalSemesterScore": 67.75
+    },
+    {
+      "annualAvgGpa": 5.41666666666665,
+      "annualGradeLevelName": "មធ្យម",
+      "annualRank": 32,
+      "id": "20e4f2bb-ee77-4785-b5f8-46c0f440e0f2",
+      "monthlyAvgGpa": 5,
+      "monthlyRank": 33,
+      "monthlyStudentServiceScoreTemplateDetails": [
+        {
+          "gpa": 5
+        },
+        {
+          "gpa": 5
+        },
+        {
+          "gpa": 5
+        },
+        {
+          "gpa": 5
+        },
+        {
+          "gpa": 5
+        },
+        {
+          "gpa": 5
+        }
+      ],
+      "semesterGpa": 5.833333333333334,
+      "semesterGradeScores": [
+        {
+          "rank": 31,
+          "score": 6.5
+        },
+        {
+          "rank": 31,
+          "score": 5.25
+        },
+        {
+          "rank": 22,
+          "score": 5.5
+        },
+        {
+          "rank": 23,
+          "score": 5.5
+        },
+        {
+          "rank": 26,
+          "score": 5.5
+        },
+        {
+          "rank": 25,
+          "score": 5.75
+        },
+        {
+          "rank": 13,
+          "score": 7.25
+        },
+        {
+          "rank": 31,
+          "score": 4.5
+        },
+        {
+          "rank": 29,
+          "score": 5
+        },
+        {
+          "rank": 20,
+          "score": 6
+        },
+        {
+          "rank": 25,
+          "score": 5.75
+        },
+        {
+          "rank": 31,
+          "score": 7.5
+        }
+      ],
+      "semesterRank": 30,
+      "student": {
+        "i18nGender": {
+          "nameKm": "ប្រុស"
+        },
+        "name": "ឃួន ធីរាជ"
+      },
+      "totalSemesterScore": 70
+    },
+    {
+      "annualAvgGpa": 5.30555555555555,
+      "annualGradeLevelName": "មធ្យម",
+      "annualRank": 33,
+      "id": "6bec92c1-d222-4f28-b44e-11c5e6757d3e",
+      "monthlyAvgGpa": 5.381944444444444,
+      "monthlyRank": 31,
+      "monthlyStudentServiceScoreTemplateDetails": [
+        {
+          "gpa": 5
+        },
+        {
+          "gpa": 5
+        },
+        {
+          "gpa": 5
+        },
+        {
+          "gpa": 5
+        },
+        {
+          "gpa": 5.416666666666666
+        },
+        {
+          "gpa": 6.875
+        }
+      ],
+      "semesterGpa": 5.229166666666667,
+      "semesterGradeScores": [
+        {
+          "rank": 32,
+          "score": 6.25
+        },
+        {
+          "rank": 33,
+          "score": 4.5
+        },
+        {
+          "rank": 20,
+          "score": 5.75
+        },
+        {
+          "rank": 23,
+          "score": 5.5
+        },
+        {
+          "rank": 30,
+          "score": 4.5
+        },
+        {
+          "rank": 33,
+          "score": 4.5
+        },
+        {
+          "rank": 31,
+          "score": 4.5
+        },
+        {
+          "rank": 27,
+          "score": 5
+        },
+        {
+          "rank": 25,
+          "score": 5.75
+        },
+        {
+          "rank": 30,
+          "score": 4.5
+        },
+        {
+          "rank": 32,
+          "score": 4.5
+        },
+        {
+          "rank": 31,
+          "score": 7.5
+        }
+      ],
+      "semesterRank": 33,
+      "student": {
+        "i18nGender": {
+          "nameKm": "ប្រុស"
+        },
+        "name": "ភីណៈ ប៊ុនរ៉ុង"
+      },
+      "totalSemesterScore": 62.75
+    },
+    {
+      "annualAvgGpa": 0.78125,
+      "annualGradeLevelName": "ខ្សោយ",
+      "annualRank": 34,
+      "id": "24ff4fc7-2a4e-4ce1-880d-5650b42b125c",
+      "monthlyAvgGpa": 1.5625,
+      "monthlyRank": 34,
+      "monthlyStudentServiceScoreTemplateDetails": [
+        {
+          "gpa": 7.375
+        },
+        {
+          "gpa": 0
+        },
+        {
+          "gpa": 2
+        },
+        {
+          "gpa": 0
+        },
+        {
+          "gpa": 0
+        },
+        {
+          "gpa": 0
+        }
+      ],
+      "semesterGpa": 0,
+      "semesterGradeScores": [],
+      "semesterRank": 34,
+      "student": {
+        "i18nGender": {
+          "nameKm": "ស្រី"
+        },
+        "name": "រឿន យ៉ាយី"
+      },
+      "totalSemesterScore": 0
+    },
+    {
+      "annualAvgGpa": 0,
+      "annualGradeLevelName": "មិនចាត់ថ្នាក់",
+      "annualRank": 35,
+      "id": "daac6556-9ae8-4d62-ba9f-9768a0995716",
+      "monthlyAvgGpa": 0,
+      "monthlyRank": 35,
+      "monthlyStudentServiceScoreTemplateDetails": [
+        {
+          "gpa": 0
+        },
+        {
+          "gpa": 0
+        },
+        {
+          "gpa": 0
+        },
+        {
+          "gpa": 0
+        },
+        {
+          "gpa": 0
+        },
+        {
+          "gpa": 0
+        }
+      ],
+      "semesterGpa": 0,
+      "semesterGradeScores": [],
+      "semesterRank": 34,
+      "student": {
+        "i18nGender": {
+          "nameKm": "ស្រី"
+        },
+        "name": "Apple Student"
+      },
+      "totalSemesterScore": 0
+    },
+    {
+      "annualAvgGpa": 0,
+      "annualGradeLevelName": "មិនចាត់ថ្នាក់",
+      "annualRank": 35,
+      "id": "b35b7afa-2506-4d6b-804d-9c843fa20798",
+      "monthlyAvgGpa": 0,
+      "monthlyRank": 35,
+      "monthlyStudentServiceScoreTemplateDetails": [
+        {
+          "gpa": 0
+        },
+        {
+          "gpa": 0
+        },
+        {
+          "gpa": 0
+        },
+        {
+          "gpa": 0
+        },
+        {
+          "gpa": 0
+        },
+        {
+          "gpa": 0
+        }
+      ],
+      "semesterGpa": 0,
+      "semesterGradeScores": [],
+      "semesterRank": 34,
+      "student": {
+        "i18nGender": {
+          "nameKm": "ប្រុស"
+        },
+        "name": "Google Student"
+      },
+      "totalSemesterScore": 0
+    },
+    {
+      "annualAvgGpa": 0,
+      "annualGradeLevelName": "មិនចាត់ថ្នាក់",
+      "annualRank": 35,
+      "id": "31889619-f545-41fd-b119-4b18b53a2da7",
+      "monthlyAvgGpa": 0,
+      "monthlyRank": 35,
+      "monthlyStudentServiceScoreTemplateDetails": [
+        {
+          "gpa": 0
+        },
+        {
+          "gpa": 0
+        },
+        {
+          "gpa": 0
+        },
+        {
+          "gpa": 0
+        },
+        {
+          "gpa": 0
+        },
+        {
+          "gpa": 0
+        }
+      ],
+      "semesterGpa": 0,
+      "semesterGradeScores": [],
+      "semesterRank": 34,
+      "student": {
+        "i18nGender": {
+          "nameKm": "ប្រុស"
+        },
+        "name": "ទុន ចំរ៉ើន"
+      },
+      "totalSemesterScore": 0
+    }
+  ],
+  "studyYearNameKm": "២០២៣-២០២៤",
+  "subjectHeaders": [
+    {
+      "subjectNameKm": "អំណាន"
+    },
+    {
+      "subjectNameKm": "តែងសេចក្តី"
+    },
+    {
+      "subjectNameKm": "សរសេរតាមអាន"
+    },
+    {
+      "subjectNameKm": "មេសូត្រ"
+    },
+    {
+      "subjectNameKm": "នព្វន្ត"
+    },
+    {
+      "subjectNameKm": "ធរណីមាត្រ"
+    },
+    {
+      "subjectNameKm": "វិទ្យាសាស្ត្រ"
+    },
+    {
+      "subjectNameKm": "ប្រវត្តិវិទ្យា"
+    },
+    {
+      "subjectNameKm": "ភូមិវិទ្យា"
+    },
+    {
+      "subjectNameKm": "សីលធម៌"
+    },
+    {
+      "subjectNameKm": "ភាសាអង់គ្លេស"
+    },
+    {
+      "subjectNameKm": "កីឡា"
+    }
+  ]
+}

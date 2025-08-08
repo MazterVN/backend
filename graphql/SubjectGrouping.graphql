@@ -1,0 +1,10 @@
+query ListSubjectGroupingDetailIdBySubjectGroupingId($subjectGroupingId: ID!) {
+  listSubjectGroupingDetails(
+    filter: { subjectGroupingId: { eq: $subjectGroupingId } }
+    limit: 25
+  ) {
+    results {
+      id
+    }
+  }
+}

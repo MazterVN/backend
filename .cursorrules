@@ -1,0 +1,175 @@
+# Cursor Rules for SMS Project
+
+## Language & Framework Guidelines
+
+### Elixir
+
+- Follow Elixir's functional programming paradigms
+- Use pattern matching over conditional logic
+- Prefer immutable data structures
+- Follow the pipe operator (|>) for data transformations
+- Use guards for function clauses
+- Leverage Elixir's built-in documentation with @moduledoc and @doc
+- Follow Elixir naming conventions (snake_case for functions and variables)
+
+### Phoenix Framework
+
+- Follow Phoenix's context-based architecture
+- Keep controllers thin, push business logic to contexts
+- Use Phoenix.PubSub for real-time features
+- Follow Phoenix routing conventions
+- Leverage Phoenix's built-in security features
+
+### Ash Framework
+
+- Follow Ash Resource design patterns
+- Use appropriate Ash extensions
+- Define clear resource relationships
+- Implement proper authorization policies
+- Use Ash calculations over custom functions when possible
+- Follow Ash naming conventions for resources and attributes
+
+### Ash GraphQL
+
+- Use proper GraphQL type definitions
+- Implement efficient data loading with proper relationships
+- Follow GraphQL naming conventions
+- Use proper pagination patterns
+- Implement proper error handling
+
+## Code Structure
+
+### Resource Organization
+
+```elixir
+defmodule YourApp.Resources.Resource do
+  use Ash.Resource,
+    domain: YourApp.Api,
+    data_layer: AshPostgres.DataLayer,
+    authorizers: [Ash.Policy.Authorizer],
+    extensions: [
+      # List extensions in order of dependency
+      AshGraphql.Resource
+    ]
+
+  # PostgreSQL configuration
+  postgres do
+    table "table_name"
+    repo YourApp.Repo
+  end
+
+  # Resource configuration sections in order
+  attributes do
+    # Define attributes
+  end
+
+  relationships do
+    # Define relationships
+  end
+
+  aggregates do
+    # Define aggregates
+  end
+
+  calculations do
+    # Define calculations
+  end
+
+  actions do
+    # Define actions
+  end
+
+  policies do
+    # Define policies
+  end
+end
+```
+
+### File Structure
+
+- Keep contexts organized in their respective directories
+- Follow the established pattern:
+  ```
+  lib/
+  ├── your_app/
+  │   ├── context/
+  │   │   ├── resources/
+  │   │   │   └── resource.ex
+  │   │   ├── dsl/
+  │   │   │   ├── actions/
+  │   │   │   ├── attributes/
+  │   │   │   └── calculations/
+  │   │   └── api.ex
+  ```
+
+## Code Style
+
+### Clean Code Principles
+
+- Single Responsibility Principle
+- Keep functions small and focused
+- Meaningful variable and function names
+- Document complex logic
+- Use proper spacing and indentation
+- Maximum line length: 98 characters
+- Consistent module attribute ordering
+
+### Documentation
+
+- Always include @moduledoc
+- Document public functions with @doc
+- Include examples in documentation
+- Document complex business logic
+
+### Testing
+
+- Write comprehensive tests
+- Follow test naming convention: `describe "context" do; test "specific case"`
+- Use proper test setup and teardown
+- Test happy and error paths
+
+## Database (PostgreSQL)
+
+### Table Design
+
+- Use proper column types
+- Follow naming conventions: plural snake_case table names
+- Include timestamps
+- Proper indexing
+- Use foreign key constraints
+
+### Migrations
+
+- One change per migration
+- Include both up and down migrations
+- Use proper constraint names
+- Follow timestamp naming convention
+
+## Error Handling
+
+- Use proper error tuples
+- Implement proper validation
+- Handle edge cases
+- Proper error messages
+
+## Performance
+
+- Use proper database indexes
+- Implement efficient queries
+- Use proper data loading strategies
+- Implement caching where appropriate
+
+## Security
+
+- Implement proper authorization
+- Sanitize user input
+- Use proper password hashing
+- Implement rate limiting
+- Follow security best practices
+
+## Versioning and Deployment
+
+- Follow semantic versioning
+- Include proper deployment configuration
+- Document deployment steps
+- Include proper environment variables

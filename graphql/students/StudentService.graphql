@@ -1,0 +1,92 @@
+query ListStudentServices($datamanager: DatamanagerInput) {
+  listStudentServices(datamanager: $datamanager) {
+    count
+    results {
+      id
+      subjectGrouping {
+        id
+      }
+      isActive
+      serviceDetailId
+      studyYearLocalized {
+        name
+      }
+      serviceTypeLocalized {
+        name
+      }
+      serviceName {
+        nameLocalized
+      }
+      student {
+        id
+        name
+        latin
+        gender
+        localizedGender
+        studentImage {
+          uri
+        }
+        dob
+        tel
+      }
+    }
+  }
+}
+
+mutation CreateRelatedUpsertStudentServiceLog($input: CreateRelatedUpsertStudentServiceLogInput!) {
+  createRelatedUpsertStudentServiceLog(input: $input) {
+    errors {
+      message
+      fields
+    }
+    result {
+      id
+      type
+      reasons{
+        id
+      }
+    }
+  }
+}
+
+query ListStudentServiceLogs($datamanager: DatamanagerInput, $studentServiceId: ID!) {
+  listStudentServiceLogs(
+    datamanager: $datamanager
+    filter: {studentServiceId: {eq: $studentServiceId}}
+  ) {
+    count
+    results {
+      id
+      date
+      typeValue
+      calcName
+    }
+  }
+}
+
+mutation CreateUpsertStudentService($input: CreateUpsertStudentServiceInput!) {
+  createUpsertStudentService(input: $input) {
+    errors {
+      message
+      fields
+    }
+    result {
+      id
+      isActive
+      studentId
+      studyYearId
+      serviceDetailId
+      serviceTypeId
+      shiftType
+      note
+    }
+  }
+}
+mutation CreateStudentServiceTransfer($input: CreateStudentServiceTransferInput!) {
+  createStudentServiceTransfer(input: $input) {
+    id
+  }
+}
+mutation BatchUpgradeStudentService($input: BatchUpgradeStudentServiceInput!) {
+  batchUpgradeStudentService(input: $input)
+}

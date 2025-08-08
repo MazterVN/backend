@@ -1,0 +1,56 @@
+query ScoreMonthlyRankingTableData(
+    $studyYearId: ID!
+    $serviceDetailIds: [ID!]!
+    $monthsOfYearId: ID!
+    $subjectGroupingId: ID!
+) {
+    scoreMonthlyRankingTableData(
+        studyYearId: $studyYearId
+        serviceDetailIds: $serviceDetailIds
+        monthsOfYearId: $monthsOfYearId
+        subjectGroupingId: $subjectGroupingId
+    ) {
+        printAt
+        nameLocalized
+        monthsOfYear {
+            nameLocalized
+        }
+        serviceDetails {
+            studentServiceCount
+            studentServiceFemaleCount
+            studentServicePassedGpaCount
+            studentServicePassedGpaFemaleCount
+            studentServiceFailedGpaCount
+            studentServiceFailedGpaFemaleCount
+            studentServiceDropOutCount
+            studentServiceDropOutFemaleCount
+            serviceName {
+                nameLocalized
+            }
+            studentServices(sort: [{ field: NEW_GPA, order: DESC }]) {
+                id
+                serviceName {
+                    nameLocalized
+                }
+                newTotalScore
+                newGpa
+                newRank
+                gradeLevelName
+                student {
+                    id
+                    name
+                    latin
+                    i18nGender {
+                        nameLocalized
+                    }
+                }
+            }
+        }
+    }
+}
+
+# {
+#   "serviceDetailIds": ["ac5c12eb-fe48-46c2-87fe-c3505b525427"],
+#   "monthsOfYearId": "682aa70d-5c64-4d71-90ec-8fd27f24bbb6",
+#   "studyYearId": "ab32b758-e0e0-4cdd-b9ee-3245e9498874"
+# }

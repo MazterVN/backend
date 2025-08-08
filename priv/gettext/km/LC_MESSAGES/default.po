@@ -1,0 +1,364 @@
+## "msgid"s in this file come from POT (.pot) files.
+###
+### Do not add, change, or remove "msgid"s manually here as
+### they're tied to the ones in the corresponding POT file
+### (with the same domain).
+###
+### Use "mix gettext.extract --merge" or "mix gettext.merge"
+### to merge POT files into PO files.
+msgid ""
+msgstr ""
+"Language: km\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: lib/sms_web/components/core_components.ex:485
+#, elixir-autogen, elixir-format
+msgid "Actions"
+msgstr ""
+
+#: lib/sms_web/components/core_components.ex:76
+#: lib/sms_web/components/core_components.ex:129
+#, elixir-autogen, elixir-format
+msgid "close"
+msgstr ""
+
+#: lib/sms_web/gettext/registered.ex:85
+#, elixir-autogen, elixir-format
+msgid "menu-exam-and-result"
+msgstr "វិញ្ញាសា និងលទ្ធផល"
+
+#: lib/sms_web/gettext/registered.ex:39
+#, elixir-autogen, elixir-format
+msgid "menu-invoice"
+msgstr "វិក័យបត្រ"
+
+#: lib/sms_web/gettext/registered.ex:40
+#, elixir-autogen, elixir-format
+msgid "menu-parents"
+msgstr "អាណាព្យាបាល"
+
+#: lib/sms_web/gettext/registered.ex:41
+#, elixir-autogen, elixir-format
+msgid "menu-report"
+msgstr "របាយការណ៏"
+
+#: lib/sms_web/gettext/registered.ex:42
+#, elixir-autogen, elixir-format
+msgid "menu-student-score"
+msgstr "ពិន្ទុ"
+
+#: lib/sms_web/gettext/registered.ex:43
+#, elixir-autogen, elixir-format
+msgid "/settings"
+msgstr "ការកំណត់"
+
+#: lib/sms_web/gettext/registered.ex:44
+#, elixir-autogen, elixir-format
+msgid "/settings/grades"
+msgstr "ថ្នាក់រៀន"
+
+#: lib/sms_web/gettext/registered.ex:45
+#, elixir-autogen, elixir-format, fuzzy
+msgid "/settings/services"
+msgstr "សេវាកម្ម"
+
+#: lib/sms_web/gettext/registered.ex:46
+#, elixir-autogen, elixir-format
+msgid "/home"
+msgstr "ផ្ទាំងដើម"
+
+#: lib/sms_web/gettext/registered.ex:47
+#, elixir-autogen, elixir-format, fuzzy
+msgid "/settings/addresses"
+msgstr "អាស័យដ្ឋាន"
+
+#: lib/sms_web/gettext/registered.ex:48
+#, elixir-autogen, elixir-format
+msgid "/user-managements"
+msgstr "ការគ្រប់គ្រងអ្នកប្រើ"
+
+#: lib/sms_web/gettext/registered.ex:49
+#, elixir-autogen, elixir-format
+msgid "/user-managements/permissions"
+msgstr "សិទ្ធិ"
+
+#: lib/sms_web/gettext/registered.ex:50
+#, elixir-autogen, elixir-format
+msgid "/user-managements/roles"
+msgstr "តួនាទី"
+
+#: lib/sms_web/gettext/registered.ex:51
+#, elixir-autogen, elixir-format
+msgid "/user-managements/users"
+msgstr "អ្នកប្រើប្រាស់"
+
+#: lib/sms_web/gettext/registered.ex:52
+#, elixir-autogen, elixir-format
+msgid "/student-scores"
+msgstr "ពិន្ទុ"
+
+#: lib/sms_web/gettext/registered.ex:53
+#, elixir-autogen, elixir-format, fuzzy
+msgid "/student-scores/grade-level"
+msgstr "និទ្ទេស"
+
+#: lib/sms_web/gettext/registered.ex:54
+#, elixir-autogen, elixir-format
+msgid "/student-scores/score-grouping"
+msgstr "ក្រុមពិន្ទុ"
+
+#: lib/sms_web/gettext/registered.ex:55
+#, elixir-autogen, elixir-format
+msgid "/student-scores/subject-grouping"
+msgstr "ក្រុមមុខវិជ្ជា"
+
+#: lib/sms_web/gettext/registered.ex:56
+#, elixir-autogen, elixir-format
+msgid "/employees"
+msgstr "បុគ្គលិក"
+
+#: lib/sms_web/gettext/registered.ex:57
+#, elixir-autogen, elixir-format
+msgid "/timetables"
+msgstr "កាលវិភាគ"
+
+#: lib/sms_web/gettext/registered.ex:58
+#, elixir-autogen, elixir-format
+msgid "/attendances"
+msgstr "វត្តមាន"
+
+#: lib/sms_web/gettext/registered.ex:59
+#, elixir-autogen, elixir-format, fuzzy
+msgid "/user-managements/menus"
+msgstr "មិនុយ"
+
+#: lib/sms_web/gettext/registered.ex:60
+#, elixir-autogen, elixir-format, fuzzy
+msgid "/students"
+msgstr "សិស្ស"
+
+#: lib/sms_web/gettext/registered.ex:62
+#, elixir-autogen, elixir-format, fuzzy
+msgid "/settings/grades/study-years"
+msgstr "ឆ្នាំសិក្សា"
+
+#: lib/sms_web/gettext/registered.ex:63
+#, elixir-autogen, elixir-format, fuzzy
+msgid "/settings/grades/days"
+msgstr "ថ្ងៃ"
+
+#: lib/sms_web/gettext/registered.ex:64
+#, elixir-autogen, elixir-format, fuzzy
+msgid "/settings/grades/grade-levels"
+msgstr "និទ្ទេស"
+
+#: lib/sms_web/gettext/registered.ex:65
+#, elixir-autogen, elixir-format, fuzzy
+msgid "/settings/grades/months"
+msgstr "ខែ"
+
+#: lib/sms_web/gettext/registered.ex:66
+#, elixir-autogen, elixir-format, fuzzy
+msgid "/settings/grades/score-types"
+msgstr "ប្រភេទពិន្ទុ"
+
+#: lib/sms_web/gettext/registered.ex:67
+#, elixir-autogen, elixir-format, fuzzy
+msgid "/settings/grades/subjects"
+msgstr "មុខវិជ្ជា"
+
+#: lib/sms_web/gettext/registered.ex:68
+#, elixir-autogen, elixir-format, fuzzy
+msgid "/settings/services/service-names"
+msgstr "ឈ្មោះសេវាកម្ម"
+
+#: lib/sms_web/gettext/registered.ex:69
+#, elixir-autogen, elixir-format, fuzzy
+msgid "/settings/services/service-types"
+msgstr "សេវាកម្ម"
+
+#: lib/sms_web/gettext/registered.ex:70
+#, elixir-autogen, elixir-format, fuzzy
+msgid "/settings/services/services"
+msgstr "សេវាកម្ម"
+
+#: lib/sms_web/gettext/registered.ex:71
+#, elixir-autogen, elixir-format, fuzzy
+msgid "/settings/addresses/communes"
+msgstr "ឃុំ"
+
+#: lib/sms_web/gettext/registered.ex:72
+#, elixir-autogen, elixir-format, fuzzy
+msgid "/settings/addresses/districts"
+msgstr "ស្រុក"
+
+#: lib/sms_web/gettext/registered.ex:73
+#, elixir-autogen, elixir-format, fuzzy
+msgid "/settings/addresses/provinces"
+msgstr "ខេត្ត"
+
+#: lib/sms_web/gettext/registered.ex:74
+#, elixir-autogen, elixir-format, fuzzy
+msgid "/settings/addresses/villages"
+msgstr "ភូមិ"
+
+#: lib/sms_web/gettext/registered.ex:75
+#, elixir-autogen, elixir-format, fuzzy
+msgid "/settings/discounts"
+msgstr "បញ្ចុះតម្លៃ"
+
+#: lib/sms_web/gettext/registered.ex:76
+#, elixir-autogen, elixir-format, fuzzy
+msgid "/settings/discounts/discounts"
+msgstr "បញ្ចុះតម្លៃ"
+
+#: lib/sms_web/gettext/registered.ex:77
+#, elixir-autogen, elixir-format, fuzzy
+msgid "/settings/exchanges"
+msgstr "អត្រាប្តូរប្រាក់"
+
+#: lib/sms_web/gettext/registered.ex:78
+#, elixir-autogen, elixir-format, fuzzy
+msgid "/settings/exchanges/currencies"
+msgstr "រូបិយបណ្ឌ"
+
+#: lib/sms_web/gettext/registered.ex:79
+#, elixir-autogen, elixir-format, fuzzy
+msgid "/settings/exchanges/currency-bases"
+msgstr "រូបិយបណ្ឌគោល"
+
+#: lib/sms_web/gettext/registered.ex:80
+#, elixir-autogen, elixir-format, fuzzy
+msgid "/settings/intervals"
+msgstr "កម្លាតស្វ័យប្រវត្តិ"
+
+#: lib/sms_web/gettext/registered.ex:81
+#, elixir-autogen, elixir-format, fuzzy
+msgid "/settings/intervals/invoice-intervals"
+msgstr "បង្តើតវិក័យបត្រស្វ័យប្រវត្តិ"
+
+#: lib/sms_web/gettext/registered.ex:82
+#, elixir-autogen, elixir-format, fuzzy
+msgid "/settings/intervals/subscription-intervals"
+msgstr "បង្កើតកញ្ចប់សេវាកម្មស្វ័យប្រវត្តិ"
+
+#: lib/sms_web/gettext/registered.ex:83
+#, elixir-autogen, elixir-format, fuzzy
+msgid "/settings/medias"
+msgstr "មេឌៀរ"
+
+#: lib/sms_web/gettext/registered.ex:84
+#, elixir-autogen, elixir-format, fuzzy
+msgid "/settings/medias/image-property-settings"
+msgstr "លក្ខណៈរួបភាព"
+
+#: lib/sms_web/gettext/registered.ex:38
+#, elixir-autogen, elixir-format, fuzzy
+msgid "/attendances/check-in"
+msgstr "ស្រង់វត្តមាន"
+
+#: lib/sms_web/gettext/registered.ex:37
+#, elixir-autogen, elixir-format
+msgid "/settings/current-study-years"
+msgstr "ឆ្នាំសិក្សាបច្ចុប្បន្ន"
+
+#: lib/sms_web/gettext/registered.ex:36
+#, elixir-autogen, elixir-format, fuzzy
+msgid "/attendances/reports"
+msgstr "របាយការណ៍"
+
+#: lib/sms_web/gettext/registered.ex:61
+#, elixir-autogen, elixir-format, fuzzy
+msgid "/students/services"
+msgstr "សេវាកម្មសិស្ស"
+
+#: lib/sms_web/gettext/registered.ex:35
+#, elixir-autogen, elixir-format, fuzzy
+msgid "/students/note"
+msgstr "កំណត់ហេតុ"
+
+#: lib/sms_web/gettext/registered.ex:34
+#, elixir-autogen, elixir-format, fuzzy
+msgid "/students/note/reports"
+msgstr "របាយការណ៍"
+
+#: lib/sms_web/gettext/registered.ex:33
+#, elixir-autogen, elixir-format, fuzzy
+msgid "/attendances/multiple"
+msgstr "វត្តមាន(ច្រើន)"
+
+#: lib/sms_web/gettext/registered.ex:31
+#, elixir-autogen, elixir-format, fuzzy
+msgid "/buildings"
+msgstr "អាគារ"
+
+#: lib/sms_web/gettext/registered.ex:32
+#, elixir-autogen, elixir-format, fuzzy
+msgid "/buildings/room"
+msgstr "បន្ទប់សិក្សា"
+
+#: lib/sms_web/gettext/registered.ex:28
+#, elixir-autogen, elixir-format, fuzzy
+msgid "/students/enrollments"
+msgstr "ការចុះឈ្មោះ"
+
+#: lib/sms_web/gettext/registered.ex:30
+#, elixir-autogen, elixir-format, fuzzy
+msgid "/students/enrollments/current-study-year"
+msgstr "ឆ្នាំសិក្សា"
+
+#: lib/sms_web/gettext/registered.ex:29
+#, elixir-autogen, elixir-format, fuzzy
+msgid "/students/enrollments/setting"
+msgstr "កំណត់"
+
+#: lib/sms_web/gettext/registered.ex:86
+#, elixir-autogen, elixir-format, fuzzy
+msgid "/settings/policy-and-terms"
+msgstr "គោលការណ៍ និងលក្ខខណ្ឌ"
+
+#: lib/sms_web/gettext/registered.ex:87
+#, elixir-autogen, elixir-format
+msgid "/cms"
+msgstr "CMS"
+
+#: lib/sms_web/gettext/registered.ex:89
+#, elixir-autogen, elixir-format
+msgid "/cms/blog"
+msgstr "ប្លុក"
+
+#: lib/sms_web/gettext/registered.ex:88
+#, elixir-autogen, elixir-format
+msgid "/cms/page"
+msgstr "ទំព័រ"
+
+#: lib/sms/accounts/resources/actions/user_impl.ex:8
+#, elixir-autogen, elixir-format
+msgid "student-id-taken"
+msgstr "អត្តលេខនេះ ត្រូវបានផ្ទៀងផ្ទាត់ ដោយគណនីផ្សេងរួចហើយ។"
+
+#: lib/sms/accounts/resources/user/dsl/actions/request_deletion.ex:22
+#: lib/sms_web/gettext/registered.ex:90
+#, elixir-autogen, elixir-format, fuzzy
+msgid "deletion-request-limit"
+msgstr "អ្នកមិនអាចស្នើសុំលុបច្រើនជាង 3 ដងទេ"
+
+#: lib/sms_web/gettext/registered.ex:91
+#, elixir-autogen, elixir-format, fuzzy
+msgid "/settings/grades/relatives"
+msgstr "សាច់ញាតិ"
+
+#: lib/sms_web/gettext/registered.ex:92
+#, elixir-autogen, elixir-format, fuzzy
+msgid "/settings/grades/drop-reasons"
+msgstr "មូលហេតុឈប់"
+
+#: lib/sms_web/gettext/registered.ex:93
+#, elixir-autogen, elixir-format, fuzzy
+msgid "/settings/grades/register-reasons"
+msgstr "មូលហេតុចុះឈ្មោះ"
+
+#: lib/sms_web/gettext/registered.ex:94
+#, elixir-autogen, elixir-format, fuzzy
+msgid "/settings/versions"
+msgstr "កំណែ"

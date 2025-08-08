@@ -1,0 +1,141 @@
+query ListStudentServiceWithAttendance($timetableId: ID!, $filterDate: Date!) {
+    listStudentServiceWithAttendance(
+        timetableId: $timetableId
+        filterDate: $filterDate
+    ) {
+        results {
+            id
+            student {
+                id
+                s3ProfileUri
+                name
+                latin
+                localizedGender
+            }
+            attendance {
+                id
+                timetableId
+                studentServiceId
+                datetime
+                isAbsent
+                type
+                lateTime
+                note
+                draftAt
+                checked
+            }
+        }
+    }
+}
+mutation UpdateRelatedStudentAttendance(
+    $id: ID!
+    $input: UpdateRelatedStudentAttendanceInput!
+) {
+    updateRelatedStudentAttendance(id: $id, input: $input) {
+        errors {
+            message
+            fields
+        }
+        result {
+            id
+        }
+    }
+}
+
+query ReadStudentAttendanceWithGenerate(
+    $startDate: Date!
+    $endDate: Date!
+    $timetableIds: [ID!]!
+    $studentServiceIds: [ID!]!
+) {
+    readStudentAttendanceWithGenerate(
+        startDate: $startDate
+        endDate: $endDate
+        timetableIds: $timetableIds
+        studentServiceIds: $studentServiceIds
+    ) {
+        id
+        timetableId
+        studentServiceId
+        datetime
+        isAbsent
+        type
+        lateTime
+        note
+        attachments {
+            id
+            bucket
+            key
+            note
+        }
+        draftAt
+        checked
+        student {
+            id
+            s3ProfileUri
+            name
+            latin
+            localizedGender
+        }
+        timetable {
+            id
+            subjectCalc
+            timeRange
+        }
+    }
+}
+
+mutation BatchUpdateRelatedStudentAttendance(
+    $input: BatchUpdateRelatedStudentAttendanceInput!
+) {
+    batchUpdateRelatedStudentAttendance(input: $input)
+}
+
+query ListStudentServiceWithAttendanceToVerify(
+    $timetableId: ID!
+    $filterDate: Date!
+) {
+    listStudentServiceWithAttendance(
+        timetableId: $timetableId
+        filterDate: $filterDate
+    ) {
+        results {
+            attendance {
+                id
+                isAbsent
+                lateTime
+                note
+                studentServiceId
+                timetableId
+                type
+                attachments {
+                    id
+                    bucket
+                    key
+                    note
+                }
+                checked
+                datetime
+                draftAt
+            }
+        }
+    }
+}
+query ListStudentServiceWithAttendanceReportTest(
+    $datamanager: DatamanagerInput
+    $startDate: Date
+    $endDate: Date
+) {
+    listStudentServices(
+        datamanager: $datamanager
+        startDate: $startDate
+        endDate: $endDate
+    ) {
+        count
+        results {
+            attendanceAbsent
+            attendanceAbsentExcused
+            attendanceLate
+        }
+    }
+}

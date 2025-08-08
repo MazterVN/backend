@@ -1,0 +1,49 @@
+query ListBuildingRooms($datamanager: DatamanagerInput) {
+  listBuildingRooms(datamanager: $datamanager) {
+    count
+    results {
+      id
+      building
+      floor
+      roomNo
+      seatCount
+      insertedAt
+    }
+  }
+}
+
+mutation CreateRelatedUpsertBuildingRoom($input: CreateRelatedUpsertBuildingRoomInput!) {
+  createRelatedUpsertBuildingRoom(input: $input) {
+    errors {
+      message
+      fields
+    }
+    result {
+      id
+      building
+      floor
+      roomNo
+      buildingRoomSeats {
+        id
+        row
+        column
+        seatNo
+      }
+    }
+  }
+}
+
+query EditBuildingRoom($id: ID!) {
+  editBuildingRoom(id: $id) {
+    id
+    building
+    floor
+    roomNo
+    buildingRoomSeats {
+      id
+      row
+      column
+      seatNo
+    }
+  }
+}

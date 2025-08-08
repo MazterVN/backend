@@ -1,0 +1,36 @@
+query ListCmsPages($datamanager: DatamanagerInput) {
+  listCmsPages(datamanager: $datamanager) {
+    count
+    results {
+      id
+      title
+      slug
+      markdown
+      insertedAt
+    }
+  }
+}
+
+mutation CreateUpsertCmsPage($input: CreateUpsertCmsPageInput!) {
+  createUpsertCmsPage(input: $input) {
+    errors {
+      message
+      fields
+    }
+    result {
+      id
+      title
+      slug
+      markdown
+    }
+  }
+}
+
+query EditCmsPage($id: ID!) {
+  editCmsPage(id: $id) {
+    id
+    title
+    slug
+    markdown
+  }
+}

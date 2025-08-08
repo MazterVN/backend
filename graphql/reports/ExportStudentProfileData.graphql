@@ -1,0 +1,28 @@
+query ExportStudentProfileData(
+  $serviceDetailIds: [ID!]!
+  $studentServiceIds: [ID!]!
+) {
+  exportStudentProfileData(
+    serviceDetailIds: $serviceDetailIds
+    studentServiceIds: $studentServiceIds
+  ) {
+    id
+    student {
+      name
+      s3ProfileUri
+    }
+  }
+}
+
+query ListServiceNameByServiceDetailIds($serviceDetailIds: [ID!]!) {
+  listServiceDetails(filter: { id: { in: $serviceDetailIds } }) {
+    results {
+      serviceNameCalc
+    }
+  }
+}
+
+# {
+#   "serviceDetailIds": ["32037d3f-ad49-4729-8fa7-b0d6853a01b9", "8ac15d4e-4225-4337-af47-0f00bc4bafa0"]
+#   "studentServiceIds": []
+# }

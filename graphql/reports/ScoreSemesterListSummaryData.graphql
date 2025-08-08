@@ -1,0 +1,47 @@
+query ScoreSemesterListSummaryData(
+  $serviceDetailId: ID!
+  $gradeScoreTemplateId: ID!
+  $subjectGroupingId: ID!
+) {
+  scoreSemesterListSummaryData(
+    serviceDetailId: $serviceDetailId
+    gradeScoreTemplateId: $gradeScoreTemplateId
+    subjectGroupingId: $subjectGroupingId
+    withPreparation: true
+  ) {
+    name
+    isAnnual
+    studyYearNameKm
+    serviceDetail {
+      serviceNameKm
+    }
+    studentServiceCount
+    studentServiceFemaleCount
+    studentServicePassedGpaCount
+    studentServicePassedGpaFemaleCount
+    studentServiceFailedGpaCount
+    studentServiceFailedGpaFemaleCount
+    studentServiceDropOutCount
+    studentServiceDropOutFemaleCount
+    printAt
+    studentServices(sort: { field: ANNUAL_AVG_GPA, order: DESC }) {
+      id
+      student {
+        name
+        i18nGender {
+          nameKm
+        }
+      }
+      annualAvgGpa
+      annualRank
+      monthlyAvgGpa
+      semesterGpa
+      annualGradeLevelName(language: KM)
+    }
+  }
+}
+
+# {
+#   "serviceDetailId": "63161598-39c4-4e2f-9141-be82f1aca934",
+#   "gradeScoreTemplateId": "e3dec043-bdb4-42a7-9b9b-96f0e570b04f"
+# }

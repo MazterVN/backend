@@ -1,0 +1,55 @@
+query ListStudentServiceWithAttendanceReport(
+  $datamanager: DatamanagerInput
+  $startDate: Date
+  $endDate: Date
+) {
+  listStudentServices(
+    datamanager: $datamanager
+    startDate: $startDate
+    endDate: $endDate
+  ) {
+    count
+    results {
+      id
+      serviceName {
+        nameLocalized
+      }
+      student {
+        id
+        name
+        latin
+      }
+    }
+  }
+}
+
+query ListStudentServiceWithScore(
+  $subjectGroupingId: ID!
+  $serviceDetailIds: [ID!]!
+  $subjectGroupingDetailIds: [ID!]!
+  $monthsOfYearId: ID!
+) {
+  listStudentServiceWithScore(
+    subjectGroupingId: $subjectGroupingId
+    serviceDetailIds: $serviceDetailIds
+    subjectGroupingDetailIds: $subjectGroupingDetailIds
+    monthsOfYearId: $monthsOfYearId
+  ) {
+    count
+    hasNextPage
+    results {
+      id
+      student {
+        name
+        latin
+        s3ProfileUri
+      }
+      scores {
+        id
+        score
+        monthsOfYearId
+        subjectGroupingDetailId
+      }
+    }
+  }
+}

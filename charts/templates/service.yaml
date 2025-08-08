@@ -1,0 +1,33 @@
+{{- $serviceName := print .Chart.Name "-svc" -}}
+{{- $serviceNameTelegram := print .Chart.Name "-telegram-svc" -}}
+apiVersion: v1
+kind: Service
+metadata:
+  name: {{ $serviceName }}
+  labels:
+    app: {{ .Chart.Name }}
+spec:
+  type: {{ .Values.service.type }}
+  ports:
+    - port: {{ .Values.service.port }}
+      targetPort: {{ .Values.image.containerPortName }}
+      protocol: TCP
+      name: http
+  selector:
+    app: {{ .Chart.Name }}
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: {{ $serviceNameTelegram }}
+  labels:
+    app: {{ .Chart.Name }}
+spec:
+  type: {{ .Values.service.type }}
+  ports:
+    - port: {{ .Values.service.port }}
+      targetPort: {{ .Values.image.containerPortNameTelegram }}
+      protocol: TCP
+      name: http-telegram
+  selector:
+    app: {{ .Chart.Name }}

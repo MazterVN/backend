@@ -1,0 +1,268 @@
+{
+  "nameKm": "២០២៣-២០២៤",
+  "students": [
+    {
+      "additionalServices": [
+        {
+          "serviceNameKm": "04 ជើង - ដីថ្មី"
+        }
+      ],
+      "dob": "2010-01-01",
+      "fulltimeServices": [
+        {
+          "serviceNameKm": "8 ក"
+        },
+        {
+          "serviceNameKm": "L6-B1"
+        }
+      ],
+      "i18nGender": {
+        "nameKm": "ប្រុស"
+      },
+      "id": "5253e4b1-a655-4a50-b091-329ddc1c21db",
+      "latin": "NGUON TOLA",
+      "name": "ងួន តុលា",
+      "parents": [
+        {
+          "tel": "0620629005"
+        },
+        {
+          "tel": "0620729005"
+        }
+      ],
+      "s3ProfileUri": "s3://pks-bucket-prod/uploads/1696394174-ងួន តុលា.jpg"
+    },
+    {
+      "additionalServices": [],
+      "dob": "2009-12-19",
+      "fulltimeServices": [
+        {
+          "serviceNameKm": "8 ក"
+        }
+      ],
+      "i18nGender": {
+        "nameKm": "ស្រី"
+      },
+      "id": "f6056d3c-37e3-4122-8780-e7cb14b1b619",
+      "latin": "CHUN HENGLY",
+      "name": "ជុន ហេងលី",
+      "parents": [
+        {
+          "tel": "0831108731"
+        },
+        {
+          "tel": "-"
+        }
+      ],
+      "s3ProfileUri": "s3://pks-bucket-prod/uploads/1705827082-ជុន ហេងលី 8A 1x1.jpg"
+    },
+    {
+      "additionalServices": [],
+      "dob": "2011-03-28",
+      "fulltimeServices": [
+        {
+          "serviceNameKm": "8 ក"
+        }
+      ],
+      "i18nGender": {
+        "nameKm": "ប្រុស"
+      },
+      "id": "75d7cf50-bed8-4879-95b6-0b1a872a0147",
+      "latin": "TAING UONGMENG",
+      "name": "តាំង អ៊ួងម៉េង",
+      "parents": [
+        {
+          "tel": "089656727"
+        },
+        {
+          "tel": "012727879"
+        }
+      ],
+      "s3ProfileUri": "s3://pks-bucket-prod/uploads/1696394177-តាំង អ៊ួងម៉េង.jpg"
+    },
+    {
+      "additionalServices": [],
+      "dob": "2010-08-07",
+      "fulltimeServices": [
+        {
+          "serviceNameKm": "8 ក"
+        },
+        {
+          "serviceNameKm": "L3-B2"
+        }
+      ],
+      "i18nGender": {
+        "nameKm": "ប្រុស"
+      },
+      "id": "74e9aff3-807a-4dcf-852f-655723af6e29",
+      "latin": "BRAK VATHANA",
+      "name": "ប្រាក់ វឌ្ឍនា",
+      "parents": [
+        {
+          "tel": "0894430595"
+        },
+        {
+          "tel": "0894430595"
+        }
+      ],
+      "s3ProfileUri": "s3://pks-bucket-prod/uploads/1696394178-ប្រាក់ វឌ្ឍនា.jpg"
+    },
+    {
+      "additionalServices": [],
+      "dob": "2009-04-26",
+      "fulltimeServices": [
+        {
+          "serviceNameKm": "8 ក"
+        }
+      ],
+      "i18nGender": {
+        "nameKm": "ប្រុស"
+      },
+      "id": "58d2ec2a-2790-4561-80e5-56c552947411",
+      "latin": "POV DANATT",
+      "name": "ពៅ ដាណាត់ ",
+      "parents": [
+        {
+          "tel": "017815656"
+        },
+        {
+          "tel": "077656539"
+        }
+      ],
+      "s3ProfileUri": "s3://pks-bucket-prod/uploads/9d3ddd7f-f5b1-4ec2-95fc-7ace58c0d3a0-bea90c63-90e3-43de-a571-7bd1c6872a16-ពៅ ចាណាត់ 1x1.jpg"
+    },
+    {
+      "additionalServices": [],
+      "dob": "2011-08-02",
+      "fulltimeServices": [
+        {
+          "serviceNameKm": "8 ក"
+        }
+      ],
+      "i18nGender": {
+        "nameKm": "ស្រី"
+      },
+      "id": "b6bc6ba8-53b6-4400-9d9d-b1af2b50c4f0",
+      "latin": "YEM SOKHANINA",
+      "name": "យ៉ែម សុខានីណា",
+      "parents": [
+        {
+          "tel": "060614444"
+        },
+        {
+          "tel": "-"
+        }
+      ],
+      "s3ProfileUri": "s3://pks-bucket-prod/uploads/1696394178-យ៉ែម សុខានីណា.jpg"
+    },
+    {
+      "additionalServices": [],
+      "dob": "2009-05-05",
+      "fulltimeServices": [
+        {
+          "serviceNameKm": "8 ក"
+        }
+      ],
+      "i18nGender": {
+        "nameKm": "ប្រុស"
+      },
+      "id": "90356469-f49d-4510-9184-bfb90cac170a",
+      "latin": "SAMIDI SOKHAVI",
+      "name": "សាមឺឌី សុខាវី",
+      "parents": [],
+      "s3ProfileUri": "s3://pks-bucket-prod/placeholder.png"
+    },
+    {
+      "additionalServices": [],
+      "dob": "2011-06-19",
+      "fulltimeServices": [
+        {
+          "serviceNameKm": "8 ក"
+        }
+      ],
+      "i18nGender": {
+        "nameKm": "ប្រុស"
+      },
+      "id": "9086affc-1623-4741-8502-bf56dad3d7fe",
+      "latin": "SAREY BOTH",
+      "name": "សារី បុត្ត",
+      "parents": [
+        {
+          "tel": "015907879"
+        },
+        {
+          "tel": "0712066673"
+        }
+      ],
+      "s3ProfileUri": "s3://pks-bucket-prod/uploads/1696394210-សារី បុត្ត.jpg"
+    },
+    {
+      "additionalServices": [],
+      "dob": "2012-01-30",
+      "fulltimeServices": [
+        {
+          "serviceNameKm": "8 ក"
+        }
+      ],
+      "i18nGender": {
+        "nameKm": "ប្រុស"
+      },
+      "id": "a79bc87d-6d06-4eef-886b-6fefab3b8fd2",
+      "latin": "SONG TONGTHAI",
+      "name": "សុង តុងថៃ",
+      "parents": [
+        {
+          "tel": "089387494"
+        },
+        {
+          "tel": "089667787"
+        }
+      ],
+      "s3ProfileUri": "s3://pks-bucket-prod/uploads/1696394211-សុង តុងថៃ.jpg"
+    },
+    {
+      "additionalServices": [],
+      "dob": "2010-03-06",
+      "fulltimeServices": [
+        {
+          "serviceNameKm": "8 ក"
+        },
+        {
+          "serviceNameKm": "8 ខ"
+        }
+      ],
+      "i18nGender": {
+        "nameKm": "ប្រុស"
+      },
+      "id": "a9657222-73ba-4e50-b3a3-4f5618289ad7",
+      "latin": "ART LYSING",
+      "name": "អាត លីស៊ីង",
+      "parents": [],
+      "s3ProfileUri": "s3://pks-bucket-prod/uploads/1700288812-អាត ថៃហ្គ័រ (8A).jpg"
+    },
+    {
+      "additionalServices": [],
+      "dob": "2011-06-01",
+      "fulltimeServices": [
+        {
+          "serviceNameKm": "8 ក"
+        }
+      ],
+      "i18nGender": {
+        "nameKm": "ស្រី"
+      },
+      "id": "bd486747-bbab-43b8-9664-bdd6b8abde52",
+      "latin": "ENG SIVING",
+      "name": "អេង ស៊ីវអ៊ីង",
+      "parents": [
+        {
+          "tel": "012760461"
+        },
+        {
+          "tel": "011605422"
+        }
+      ],
+      "s3ProfileUri": "s3://pks-bucket-prod/uploads/1696394216-អេង ស៊ីវអ៊ីង.jpg"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+query ScoreSemesterTranscriptData(
+  $serviceDetailId: ID!
+  $gradeScoreTemplateId: ID!
+  $subjectGroupingId: ID!
+) {
+  scoreSemesterTranscriptData(
+    serviceDetailId: $serviceDetailId
+    gradeScoreTemplateId: $gradeScoreTemplateId
+    subjectGroupingId: $subjectGroupingId
+    withPreparation: true
+  ) {
+    isAnnual
+    name
+    nameEn
+    studyYearNameKm
+    studyYearNameEn
+    serviceDetail {
+      serviceNameKm
+      serviceNameEn
+    }
+    studentServiceCount
+    studentServiceFemaleCount
+    printAt
+    studentServices(sort: { field: ANNUAL_AVG_GPA, order: DESC }) {
+      id
+      student {
+        name
+        latin
+        dob
+        i18nGender {
+          nameKm
+          nameEn
+        }
+        s3ProfileUri
+      }
+      annualAvgGpa
+      annualRank
+      annualGradeLevelNameKm
+      annualGradeLevelNameEn
+
+      semesterGpa
+      monthlyAvgGpa
+    }
+  }
+}
+
+# {
+#   "serviceDetailId": "63161598-39c4-4e2f-9141-be82f1aca934",
+#   "gradeScoreTemplateId": "e3dec043-bdb4-42a7-9b9b-96f0e570b04f"
+# }

@@ -1,0 +1,266 @@
+mutation CreateRelatedGradeScoreTemplate(
+    $input: CreateRelatedGradeScoreTemplateInput!
+) {
+    createRelatedGradeScoreTemplate(input: $input) {
+        errors {
+            message
+            fields
+        }
+        result {
+            id
+        }
+    }
+}
+query ListGradeScoreTemplate($datamanager: DatamanagerInput) {
+    listGradeScoreTemplates(datamanager: $datamanager) {
+        count
+        results {
+            id
+            subjectGroupingId
+            subjectGrouping {
+                studyYear {
+                    value
+                }
+            }
+            name
+            nameEn
+            note
+            insertedAt
+        }
+    }
+}
+query EditGradeScoreTemplate($id: ID!) {
+    editGradeScoreTemplate(id: $id) {
+        id
+        name
+        nameEn
+        note
+        subjectGroupingId
+        subjectGrouping {
+            studyYearId
+        }
+        gradeScoreTemplateDetails {
+            id
+            monthsOfYearId
+            type
+            sortOrder
+        }
+    }
+}
+mutation UpdateRelatedGradeScoreTemplate(
+    $id: ID!
+    $input: UpdateRelatedGradeScoreTemplateInput!
+) {
+    updateRelatedGradeScoreTemplate(id: $id, input: $input) {
+        errors {
+            message
+            fields
+        }
+        result {
+            id
+        }
+    }
+}
+query ListStudentServiceWithScoreTest(
+    $subjectGroupingId: ID!
+    $serviceDetailIds: [ID!]!
+    $subjectGroupingDetailIds: [ID!]!
+    $monthsOfYearId: ID!
+) {
+    listStudentServiceWithScore(
+        subjectGroupingId: $subjectGroupingId
+        serviceDetailIds: $serviceDetailIds
+        subjectGroupingDetailIds: $subjectGroupingDetailIds
+        monthsOfYearId: $monthsOfYearId
+        withPreparation: true
+    ) {
+        count
+        results {
+            id
+            newTotalScore
+            newGpa
+            newRank
+            student {
+                name
+                latin
+                s3ProfileUri
+            }
+            scores {
+                id
+                score
+                maxScore
+                fullSubjectCalc
+            }
+        }
+    }
+}
+
+mutation BatchUpdateGradeScore($id: ID!, $input: BatchUpdateGradeScoreInput!) {
+    batchUpdateGradeScore(id: $id, input: $input) {
+        errors {
+            message
+            fields
+        }
+        result {
+            id
+        }
+    }
+}
+query ExportScoreMonthlyCertificate(
+    $studyYearId: ID!
+    $serviceDetailIds: [ID!]!
+    $monthsOfYearId: ID!
+    $subjectGroupingId: ID!
+) {
+    exportScoreMonthlyCertificate(
+        studyYearId: $studyYearId
+        serviceDetailIds: $serviceDetailIds
+        monthsOfYearId: $monthsOfYearId
+        subjectGroupingId: $subjectGroupingId
+    )
+}
+
+query ExportScoreMonthlyTranscript(
+    $studyYearId: ID!
+    $serviceDetailIds: [ID!]!
+    $monthsOfYearId: ID!
+    $subjectGroupingId: ID!
+) {
+    exportScoreMonthlyTranscript(
+        studyYearId: $studyYearId
+        serviceDetailIds: $serviceDetailIds
+        monthsOfYearId: $monthsOfYearId
+        subjectGroupingId: $subjectGroupingId
+    )
+}
+
+query ExportScoreMonthlyRankingTable(
+    $subjectGroupingId: ID!
+    $studyYearId: ID!
+    $serviceDetailIds: [ID!]!
+    $monthsOfYearId: ID!
+    $format: ReportFormat
+) {
+    exportScoreMonthlyRankingTable(
+        subjectGroupingId: $subjectGroupingId
+        studyYearId: $studyYearId
+        serviceDetailIds: $serviceDetailIds
+        monthsOfYearId: $monthsOfYearId
+        format: $format
+        isActive: true
+    )
+}
+
+query ExportScoreMonthlyCheckList(
+    $subjectGroupingId: ID!
+    $studyYearId: ID!
+    $serviceDetailIds: [ID!]!
+    $monthsOfYearId: ID!
+) {
+    exportScoreMonthlyCheckList(
+        subjectGroupingId: $subjectGroupingId
+        studyYearId: $studyYearId
+        serviceDetailIds: $serviceDetailIds
+        monthsOfYearId: $monthsOfYearId
+    )
+}
+
+query ExportScoreMonthlyCheckListTemplate(
+    $subjectGroupingId: ID!
+    $studyYearId: ID!
+    $serviceDetailIds: [ID!]!
+    $monthsOfYearId: ID!
+) {
+    exportScoreMonthlyCheckListTemplate(
+        subjectGroupingId: $subjectGroupingId
+        studyYearId: $studyYearId
+        serviceDetailIds: $serviceDetailIds
+        monthsOfYearId: $monthsOfYearId
+    )
+}
+
+query ExportScoreMonthlyHonorList(
+    $subjectGroupingId: ID!
+    $studyYearId: ID!
+    $serviceDetailIds: [ID!]!
+    $monthsOfYearId: ID!
+) {
+    exportScoreMonthlyHonorList(
+        subjectGroupingId: $subjectGroupingId
+        studyYearId: $studyYearId
+        serviceDetailIds: $serviceDetailIds
+        monthsOfYearId: $monthsOfYearId
+    )
+}
+
+query ExportScoreSemesterList(
+    $gradeScoreTemplateId: ID!
+    $serviceDetailId: ID!
+    $subjectGroupingId: ID!
+) {
+    exportScoreSemesterList(
+        gradeScoreTemplateId: $gradeScoreTemplateId
+        serviceDetailId: $serviceDetailId
+        subjectGroupingId: $subjectGroupingId
+    )
+}
+
+query ExportScoreSemesterListSummary(
+    $gradeScoreTemplateId: ID!
+    $serviceDetailId: ID!
+    $subjectGroupingId: ID!
+    $format: ReportFormat
+) {
+    exportScoreSemesterListSummary(
+        gradeScoreTemplateId: $gradeScoreTemplateId
+        serviceDetailId: $serviceDetailId
+        subjectGroupingId: $subjectGroupingId
+        format: $format
+    )
+}
+
+query ExportScoreSemesterCertificate(
+    $gradeScoreTemplateId: ID!
+    $serviceDetailId: ID!
+    $subjectGroupingId: ID!
+) {
+    exportScoreSemesterCertificate(
+        gradeScoreTemplateId: $gradeScoreTemplateId
+        serviceDetailId: $serviceDetailId
+        subjectGroupingId: $subjectGroupingId
+    )
+}
+query ExportScoreSemesterCertificateFormal(
+    $gradeScoreTemplateId: ID!
+    $serviceDetailId: ID!
+    $subjectGroupingId: ID!
+) {
+    exportScoreSemesterCertificateFormal(
+        gradeScoreTemplateId: $gradeScoreTemplateId
+        serviceDetailId: $serviceDetailId
+        subjectGroupingId: $subjectGroupingId
+    )
+}
+
+query ExportScoreSemesterTranscript(
+    $gradeScoreTemplateId: ID!
+    $serviceDetailId: ID!
+    $subjectGroupingId: ID!
+) {
+    exportScoreSemesterTranscript(
+        gradeScoreTemplateId: $gradeScoreTemplateId
+        serviceDetailId: $serviceDetailId
+        subjectGroupingId: $subjectGroupingId
+    )
+}
+query ExportScoreSemesterHonorList(
+    $gradeScoreTemplateId: ID!
+    $serviceDetailId: ID!
+    $subjectGroupingId: ID!
+) {
+    exportScoreSemesterHonorList(
+        gradeScoreTemplateId: $gradeScoreTemplateId
+        serviceDetailId: $serviceDetailId
+        subjectGroupingId: $subjectGroupingId
+    )
+}

@@ -1,0 +1,63 @@
+query ListSubjects($datamanager: DatamanagerInput) {
+  listSubjects(datamanager: $datamanager) {
+    count
+    results {
+      id
+      value
+      insertedAt
+      sortOrder
+    }
+  }
+}
+
+mutation CreateRelatedSubject($input: CreateRelatedSubjectInput!) {
+  createRelatedSubject(input: $input) {
+    errors {
+      message
+      fields
+    }
+    result {
+      id
+      name
+      language
+      subjects{
+        id
+        name
+        language
+      }
+    }
+  }
+}
+
+query EditSubject($id: ID!) {
+  editSubject(id: $id) {
+    id
+    name
+    language
+    subjects {
+      id
+      name
+      language
+      languageValue
+    }
+  }
+}
+
+mutation UpdateRelatedSubject($id: ID!, $input: UpdateRelatedSubjectInput!) {
+  updateRelatedSubject(id: $id, input: $input) {
+    errors {
+      message
+      fields
+    }
+    result {
+      id
+      name
+      language
+      subjects {
+        id
+        name
+        language
+      }
+    }
+  }
+}

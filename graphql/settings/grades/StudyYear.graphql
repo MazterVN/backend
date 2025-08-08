@@ -1,0 +1,87 @@
+query ListStudyYears($datamanager: DatamanagerInput) {
+  listStudyYears(datamanager: $datamanager) {
+    count
+    results {
+      id
+      beginsAt
+      endsAt
+      value
+      insertedAt
+      sortOrder
+    }
+  }
+}
+
+query ListStudyYearsDropdown($datamanager: DatamanagerInput) {
+  listStudyYears(datamanager: $datamanager) {
+    count
+    results {
+      id
+      value
+    }
+  }
+}
+
+mutation CreateRelatedStudyYear($input: CreateRelatedStudyYearInput!) {
+  createRelatedStudyYear(input: $input) {
+    errors {
+      message
+      fields
+    }
+    result {
+      id
+      name
+      language
+      beginsAt
+      endsAt
+      studyYears{
+        id
+        name
+        language
+        beginsAt
+        endsAt
+      }
+    }
+  }
+}
+
+query EditStudyYear($id: ID!) {
+  editStudyYear(id: $id) {
+    id
+    name
+    language
+    beginsAt
+    endsAt
+    studyYears {
+      id
+      name
+      language
+      languageValue
+      beginsAt
+      endsAt
+    }
+  }
+}
+
+mutation UpdateRelatedStudyYear($id: ID!, $input: UpdateRelatedStudyYearInput!) {
+  updateRelatedStudyYear(id: $id, input: $input) {
+    errors {
+      message
+      fields
+    }
+    result {
+      id
+      name
+      language
+      beginsAt
+      endsAt
+      studyYears{
+        id
+        name
+        language
+        beginsAt
+        endsAt
+      }
+    }
+  }
+}

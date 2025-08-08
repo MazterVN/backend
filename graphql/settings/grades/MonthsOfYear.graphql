@@ -1,0 +1,63 @@
+query ListMonthsOfYears($datamanager: DatamanagerInput) {
+  listMonthsOfYears(datamanager: $datamanager) {
+    count
+    results {
+      id
+      value
+      insertedAt
+      sortOrder
+    }
+  }
+}
+
+mutation CreateRelatedMonthsOfYear($input: CreateRelatedMonthsOfYearInput!) {
+  createRelatedMonthsOfYear(input: $input) {
+    errors {
+      message
+      fields
+    }
+    result {
+      id
+      name
+      language
+      monthsOfYears {
+        id
+        name
+        language
+      }
+    }
+  }
+}
+
+query EditMonthsOfYear($id: ID!) {
+  editMonthsOfYear(id: $id) {
+    id
+    name
+    language
+    monthsOfYears {
+      id
+      name
+      language
+      languageValue
+    }
+  }
+}
+
+mutation UpdateRelatedMonthsOfYear($id: ID!, $input: UpdateRelatedMonthsOfYearInput!) {
+  updateRelatedMonthsOfYear(id: $id, input: $input) {
+    errors {
+      message
+      fields
+    }
+    result {
+      id
+      name
+      language
+      monthsOfYears {
+        id
+        name
+        language
+      }
+    }
+  }
+}

@@ -1,0 +1,71 @@
+query ListVillages($datamanager: DatamanagerInput) {
+  listVillages(datamanager: $datamanager) {
+    count
+    results {
+      id
+      value
+      commune {
+        value
+      }
+      insertedAt
+    }
+  }
+}
+
+mutation CreateRelatedVillage($input: CreateRelatedVillageInput!) {
+  createRelatedVillage(input: $input) {
+    errors {
+      message
+      fields
+    }
+    result {
+      id
+      name
+      language
+      communeId
+      villages {
+        id
+        name
+        language
+        communeId
+      }
+    }
+  }
+}
+
+query EditVillage($id: ID!) {
+  editVillage(id: $id) {
+    id
+    name
+    language
+    communeId
+    villages {
+      id
+      communeId
+      name
+      language
+      languageValue
+    }
+  }
+}
+
+mutation UpdateRelatedVillage($id: ID!, $input: UpdateRelatedVillageInput!) {
+  updateRelatedVillage(id: $id, input: $input) {
+    errors {
+      message
+      fields
+    }
+    result {
+      id
+      name
+      language
+      communeId
+      villages {
+        id
+        name
+        language
+        communeId
+      }
+    }
+  }
+}

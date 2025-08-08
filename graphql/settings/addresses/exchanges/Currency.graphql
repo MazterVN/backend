@@ -1,0 +1,32 @@
+query ListCurrencies($datamanager: DatamanagerInput) {
+  listCurrencies(datamanager: $datamanager) {
+    count
+    results {
+      id
+      symbol
+      flag
+    }
+  }
+}
+
+mutation CreateUpsertCurrency($input: CreateUpsertCurrencyInput!) {
+  createUpsertCurrency(input: $input) {
+    errors {
+      message
+      fields
+    }
+    result {
+      id
+      symbol
+      flag
+    }
+  }
+}
+
+query EditCurrency($id: ID!) {
+  editCurrency(id: $id) {
+    id
+    symbol
+    flag
+  }
+}

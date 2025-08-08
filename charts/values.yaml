@@ -1,0 +1,140 @@
+# Default values for sms-app.
+# This is a YAML-formatted file.
+# Declare variables to be passed into your templates.
+
+replicaCount: 0
+vault:
+  secretStore: oracle-vault-secret-store
+  secretPath: sms-app
+  envFrom:
+    - secretRef:
+        name: sms-app-vault-secret
+image:
+  repository: "sin.ocir.io/aximdqwvf7io/sms-app"
+  pullPolicy: IfNotPresent
+  # Overrides the image tag whose default is the chart appVersion.
+  tag: "v0.1.2"
+  containerPort: 4000
+  containerPortName: http
+  containerPortTelegram: 4001
+  containerPortNameTelegram: http-telegram
+
+imagePullSecrets:
+  - name: docker-pullsecret
+nameOverride: ""
+fullnameOverride: ""
+serviceAccount:
+  # Specifies whether a service account should be created
+  create: false
+  # Annotations to add to the service account
+  annotations: {}
+  # The name of the service account to use.
+  # If not set and create is true, a name is generated using the fullname template
+  name: ""
+
+podAnnotations: {}
+
+podSecurityContext:
+  {}
+  # fsGroup: 2000
+
+securityContext:
+  {}
+  # capabilities:
+  #   drop:
+  #   - ALL
+  # readOnlyRootFilesystem: true
+  # runAsNonRoot: true
+  # runAsUser: 1000
+
+service:
+  createHeadless: true
+  type: ClusterIP
+  port: 80
+
+ingress:
+  enabled: true
+  className: "haproxy"
+  annotations:
+    haproxy.org/rate-limit-requests: "100"
+    haproxy.org/rate-limit-period: "1s"
+    haproxy.org/rate-limit-status-code: "429"
+  hosts:
+    - host: sms.cloudware.com.kh
+      paths:
+        - path: /
+          pathType: Prefix
+          serviceName: sms-app-svc
+          servicePortName: http
+    - host: telegram.pks.edu.kh
+      paths:
+        - path: /
+          pathType: Prefix
+          serviceName: sms-app-telegram-svc
+          servicePortName: http-telegram
+  tls:
+    - secretName: cloudware-com-kh-tls
+      hosts:
+        - sms.cloudware.com.kh
+    - secretName: pks-edu-kh-tls
+      hosts:
+        - telegram.pks.edu.kh
+
+resources:
+  # We usually recommend not to specify default resources and to leave this as a conscious
+  # choice for the user. This also increases chances charts run on environments with little
+  # resources, such as Minikube. If you do want to specify resources, uncomment the following
+  # lines, adjust them as necessary, and remove the curly braces after 'resources:'.
+  limits:
+    cpu: 350m
+    memory: 1.5Gi
+  requests:
+    cpu: 350m
+    memory: 1.5Gi
+
+autoscaling:
+  enabled: true
+  minReplicas: 1
+  maxReplicas: 5
+  targetCPUUtilizationPercentage: 80
+  targetMemoryUtilizationPercentage: 90
+
+nodeSelector:
+  app: workload
+
+env:
+  - name: POD_IP
+    valueFrom:
+      fieldRef:
+        fieldPath: status.podIP
+  - name: RELEASE_TAG
+    value: "sin.ocir.io/aximdqwvf7io/sms-app:v0.1.2"
+
+livenessProbe:
+  httpGet:
+    path: /
+    port: http
+
+readinessProbe:
+  httpGet:
+    path: /
+    port: http
+
+tolerations:
+  - key: "workload"
+    operator: "Exists"
+    effect: "NoSchedule"
+
+affinity:
+  podAntiAffinity:
+    preferredDuringSchedulingIgnoredDuringExecution:
+      # `weight match priority`
+      - weight: 100
+        podAffinityTerm:
+          labelSelector:
+            matchExpressions:
+              - key: app
+                operator: In
+                values:
+                  - sms-app
+          topologyKey: kubernetes.io/hostname

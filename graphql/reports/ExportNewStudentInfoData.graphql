@@ -1,0 +1,62 @@
+query ExportNewStudentInfoData(
+  $studyYearId: ID!
+  $studentIds: [ID!]!
+  $serviceDetailIds: [ID!]!
+) {
+  exportNewStudentInfoData(
+    studyYearId: $studyYearId
+    studentIds: $studentIds
+    serviceDetailIds: $serviceDetailIds
+  ) {
+    nameKm
+    students {
+      id
+      name
+      latin
+      dob
+      i18nGender {
+        nameKm
+      }
+      tel
+      s3ProfileUri
+      pobAddress {
+        villageNameKm
+        communeNameKm
+        districtNameKm
+        provinceNameKm
+      }
+      currentAddress {
+        villageNameKm
+        communeNameKm
+        districtNameKm
+        provinceNameKm
+      }
+      fulltimeServices {
+        serviceNameKm
+      }
+      additionalServices {
+        serviceNameKm
+      }
+      father {
+        name
+        i18nJob {
+          nameKm
+        }
+        tel
+      }
+      mother {
+        name
+        i18nJob {
+          nameKm
+        }
+        tel
+      }
+    }
+  }
+}
+
+# {
+#   "studyYearId": "ab32b758-e0e0-4cdd-b9ee-3245e9498874",
+#   "studentIds": [],
+#   "serviceDetailIds": ["ac5c12eb-fe48-46c2-87fe-c3505b525427"]
+# }

@@ -1,0 +1,80 @@
+query ListCmsBlogs($datamanager: DatamanagerInput) {
+  listCmsBlogs(datamanager: $datamanager) {
+    count
+    results {
+      id
+      title
+      slug
+      thumbnail {
+        uri
+      }
+      compartmentLocalized
+      categoryLocalized
+      durationLocalized
+      authorName
+      authorPicture
+      authorEmailOrPhone
+      insertedAt
+    }
+  }
+}
+
+mutation CreateRelatedUpsertCmsBlog($input: CreateRelatedUpsertCmsBlogInput!) {
+  createRelatedUpsertCmsBlog(input: $input) {
+    errors {
+      message
+      fields
+    }
+    result {
+      id
+      title
+      slug
+      compartment
+      category
+      markdown
+      thumbnails {
+        id
+        bucket
+        key
+        name
+        namespace
+        uri
+      }
+      attachments {
+        id
+        bucket
+        key
+        name
+        namespace
+        uri
+      }
+    }
+  }
+}
+
+query EditCmsBlog($id: ID!) {
+  editCmsBlog(id: $id) {
+    id
+    title
+    slug
+    compartment
+    category
+    markdown
+    thumbnails {
+      id
+      bucket
+      key
+      name
+      namespace
+      uri
+    }
+    attachments {
+      id
+      bucket
+      key
+      name
+      namespace
+      uri
+    }
+  }
+}

@@ -1,0 +1,85 @@
+query GetTimetableAsTable($subjectGroupingId: ID!, $serviceDetailId: ID!) {
+    getTimetableAsTable(
+        subjectGroupingId: $subjectGroupingId
+        serviceDetailId: $serviceDetailId
+    ) {
+        id
+        subjectGroupingId
+        serviceDetailId
+        headers {
+            id
+            value
+        }
+        times {
+            id
+            startTime
+            endTime
+            days {
+                id
+                subjectGroupingId
+                subjectGroupingDetailId
+                serviceDetailId
+                daysOfWeekId
+                daysOfWeekSortOrder
+                startTime
+                endTime
+                subjectCalc
+            }
+        }
+    }
+}
+query ListTimetableEmployees($datamanager: DatamanagerInput) {
+    listTimetableEmployees(datamanager: $datamanager) {
+        count
+        results {
+            id
+            subjectGroupingDetailId
+            localizedType
+            startDate
+            endDate
+            employee {
+                id
+                name
+                latin
+                localizedGender
+                tel
+                localizedType
+            }
+            insertedAt
+        }
+    }
+}
+mutation BulkCreateUpsertTimetable($input: BulkCreateUpsertTimetableInput!) {
+    bulkCreateUpsertTimetable(input: $input) {
+        errors {
+            fields
+            message
+        }
+        result {
+            id
+            subjectGroupingId
+            serviceDetailId
+        }
+    }
+}
+mutation CreateRelatedUpsertTimetableEmployee(
+    $input: CreateRelatedUpsertTimetableEmployeeInput!
+) {
+    createRelatedUpsertTimetableEmployee(input: $input) {
+        errors {
+            message
+            fields
+        }
+        result {
+            id
+            employeeId
+            type
+            startDate
+            endDate
+            timetableEmployeeTimetables {
+                id
+                timetableId
+            }
+        }
+    }
+}

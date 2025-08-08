@@ -1,0 +1,2076 @@
+{
+  "monthsOfYear": {
+    "nameEn": "January",
+    "nameKm": "ខែមករា"
+  },
+  "nameEn": "2023-2024",
+  "nameKm": "២០២៣-២០២៤",
+  "printAt": "2025-01-13T11:55:41Z",
+  "serviceDetails": [
+    {
+      "serviceName": {
+        "nameEn": "8 A",
+        "nameKm": "8 ក"
+      },
+      "studentServices": [
+        {
+          "gradeLevelNameKm": "ល្អណាស់",
+          "newGpa": 44.76923076923077,
+          "newRank": 1,
+          "newTotalScore": 582,
+          "scores": [
+            {
+              "score": 100
+            },
+            {
+              "score": 85
+            },
+            {
+              "score": 35
+            },
+            {
+              "score": 41
+            },
+            {
+              "score": 35
+            },
+            {
+              "score": 41
+            },
+            {
+              "score": 45
+            },
+            {
+              "score": 50
+            },
+            {
+              "score": 50
+            },
+            {
+              "score": 50
+            },
+            {
+              "score": 50
+            }
+          ],
+          "student": {
+            "dob": "2010-10-02",
+            "i18nGender": {
+              "nameKm": "ប្រុស"
+            },
+            "id": "bcad51b6-8ad0-4c88-9e83-b8fbf7baed27",
+            "latin": "TAL VICHEA",
+            "name": "តាល់ វិជ្ជា",
+            "s3ProfileUri": "s3://pks-bucket-prod/uploads/1696394176-តាល់ វិជ្ជា.jpg"
+          }
+        },
+        {
+          "gradeLevelNameKm": "ល្អណាស់",
+          "newGpa": 42.92307692307693,
+          "newRank": 2,
+          "newTotalScore": 558,
+          "scores": [
+            {
+              "score": 83
+            },
+            {
+              "score": 75
+            },
+            {
+              "score": 35
+            },
+            {
+              "score": 44
+            },
+            {
+              "score": 36
+            },
+            {
+              "score": 40
+            },
+            {
+              "score": 45
+            },
+            {
+              "score": 50
+            },
+            {
+              "score": 50
+            },
+            {
+              "score": 50
+            },
+            {
+              "score": 50
+            }
+          ],
+          "student": {
+            "dob": "2010-10-29",
+            "i18nGender": {
+              "nameKm": "ស្រី"
+            },
+            "id": "c4df3e32-4135-4d28-b762-7fd31228fb3d",
+            "latin": "CHHEANG CHANNIZA",
+            "name": "ឈៀង ចន្ទនិហ្សា",
+            "s3ProfileUri": "s3://pks-bucket-prod/uploads/dd1f4e2b-2a5d-4ed3-95c2-cda3fda8f030-4b865913-cc8f-47be-83db-37f21ad974ad-ឈៀង ចន្ទនិហ្សា ៩A.jpg"
+          }
+        },
+        {
+          "gradeLevelNameKm": "ល្អ",
+          "newGpa": 39.92307692307692,
+          "newRank": 3,
+          "newTotalScore": 519,
+          "scores": [
+            {
+              "score": 95
+            },
+            {
+              "score": 84
+            },
+            {
+              "score": 11
+            },
+            {
+              "score": 31
+            },
+            {
+              "score": 32
+            },
+            {
+              "score": 36
+            },
+            {
+              "score": 40
+            },
+            {
+              "score": 40
+            },
+            {
+              "score": 50
+            },
+            {
+              "score": 50
+            },
+            {
+              "score": 50
+            }
+          ],
+          "student": {
+            "dob": "2010-12-17",
+            "i18nGender": {
+              "nameKm": "ប្រុស"
+            },
+            "id": "af1e08e4-0245-460f-852a-05854189a11f",
+            "latin": "RAWDH LYHENG",
+            "name": "រតន៍​ លីហេង",
+            "s3ProfileUri": "s3://pks-bucket-prod/uploads/1696394179-រតន៏ លីហេង.jpg"
+          }
+        },
+        {
+          "gradeLevelNameKm": "ល្អ",
+          "newGpa": 38.15384615384615,
+          "newRank": 4,
+          "newTotalScore": 496,
+          "scores": [
+            {
+              "score": 75
+            },
+            {
+              "score": 87
+            },
+            {
+              "score": 35
+            },
+            {
+              "score": 44
+            },
+            {
+              "score": 21
+            },
+            {
+              "score": 39
+            },
+            {
+              "score": 45
+            },
+            {
+              "score": 0
+            },
+            {
+              "score": 50
+            },
+            {
+              "score": 50
+            },
+            {
+              "score": 50
+            }
+          ],
+          "student": {
+            "dob": "2010-08-08",
+            "i18nGender": {
+              "nameKm": "ស្រី"
+            },
+            "id": "db674ee4-aa4e-425b-a09f-4961c0384b62",
+            "latin": "CHHEA KIMCHOU",
+            "name": "ឈា គឹមជូ",
+            "s3ProfileUri": "s3://pks-bucket-prod/uploads/1696394175-ឈា គីមជូ.jpg"
+          }
+        },
+        {
+          "gradeLevelNameKm": "ល្អ",
+          "newGpa": 37.46153846153846,
+          "newRank": 5,
+          "newTotalScore": 487,
+          "scores": [
+            {
+              "score": 65
+            },
+            {
+              "score": 75
+            },
+            {
+              "score": 15
+            },
+            {
+              "score": 47
+            },
+            {
+              "score": 30
+            },
+            {
+              "score": 38
+            },
+            {
+              "score": 40
+            },
+            {
+              "score": 45
+            },
+            {
+              "score": 34
+            },
+            {
+              "score": 50
+            },
+            {
+              "score": 48
+            }
+          ],
+          "student": {
+            "dob": "2009-08-30",
+            "i18nGender": {
+              "nameKm": "ប្រុស"
+            },
+            "id": "7dbddc1a-d1bb-40dd-8967-6e54dc6f12b3",
+            "latin": "VA VENCHEANG",
+            "name": "វ៉ា វិនជាង",
+            "s3ProfileUri": "s3://pks-bucket-prod/uploads/1696394210-វ៉ា វិនជាង.jpg"
+          }
+        },
+        {
+          "gradeLevelNameKm": "ល្អ",
+          "newGpa": 36.69230769230769,
+          "newRank": 6,
+          "newTotalScore": 477,
+          "scores": [
+            {
+              "score": 70
+            },
+            {
+              "score": 85
+            },
+            {
+              "score": 15
+            },
+            {
+              "score": 33
+            },
+            {
+              "score": 17
+            },
+            {
+              "score": 39
+            },
+            {
+              "score": 45
+            },
+            {
+              "score": 32
+            },
+            {
+              "score": 44
+            },
+            {
+              "score": 50
+            },
+            {
+              "score": 47
+            }
+          ],
+          "student": {
+            "dob": "2010-08-09",
+            "i18nGender": {
+              "nameKm": "ប្រុស"
+            },
+            "id": "7f20105e-eff3-4930-8a7e-ce189f4bf9c4",
+            "latin": "SIM MENGLEAP",
+            "name": "ស៊ីម ម៉េងលាភ ",
+            "s3ProfileUri": "s3://pks-bucket-prod/uploads/1696394211-ស៊ីម ម៉េងលាភ.jpg"
+          }
+        },
+        {
+          "gradeLevelNameKm": "ល្អ",
+          "newGpa": 36.46153846153846,
+          "newRank": 7,
+          "newTotalScore": 474,
+          "scores": [
+            {
+              "score": 87
+            },
+            {
+              "score": 75
+            },
+            {
+              "score": 5
+            },
+            {
+              "score": 38
+            },
+            {
+              "score": 25
+            },
+            {
+              "score": 38
+            },
+            {
+              "score": 25
+            },
+            {
+              "score": 40
+            },
+            {
+              "score": 45
+            },
+            {
+              "score": 46
+            },
+            {
+              "score": 50
+            }
+          ],
+          "student": {
+            "dob": "2009-05-09",
+            "i18nGender": {
+              "nameKm": "ប្រុស"
+            },
+            "id": "4fdb724a-9a45-45db-a78c-8df711e89fb3",
+            "latin": "THY CHANNY",
+            "name": "ធី ចាន់នី",
+            "s3ProfileUri": "s3://pks-bucket-prod/uploads/1712298420-ធី ចាន់នី.jpg"
+          }
+        },
+        {
+          "gradeLevelNameKm": "ល្អបង្គួរ",
+          "newGpa": 35,
+          "newRank": 8,
+          "newTotalScore": 455,
+          "scores": [
+            {
+              "score": 75
+            },
+            {
+              "score": 57
+            },
+            {
+              "score": 35
+            },
+            {
+              "score": 44
+            },
+            {
+              "score": 15
+            },
+            {
+              "score": 38
+            },
+            {
+              "score": 25
+            },
+            {
+              "score": 28
+            },
+            {
+              "score": 50
+            },
+            {
+              "score": 40
+            },
+            {
+              "score": 48
+            }
+          ],
+          "student": {
+            "dob": "2009-09-13",
+            "i18nGender": {
+              "nameKm": "ស្រី"
+            },
+            "id": "8ecdf177-5041-4eda-9c6e-1294ba6aea5e",
+            "latin": "CHHO GECHHO",
+            "name": "ឈ ហ្គេចហ៊",
+            "s3ProfileUri": "s3://pks-bucket-prod/uploads/1696394175-ឈ ហ្គេចហ៊.jpg"
+          }
+        },
+        {
+          "gradeLevelNameKm": "ល្អបង្គួរ",
+          "newGpa": 33.46153846153846,
+          "newRank": 9,
+          "newTotalScore": 435,
+          "scores": [
+            {
+              "score": 45
+            },
+            {
+              "score": 25
+            },
+            {
+              "score": 35
+            },
+            {
+              "score": 44
+            },
+            {
+              "score": 27
+            },
+            {
+              "score": 38
+            },
+            {
+              "score": 35
+            },
+            {
+              "score": 40
+            },
+            {
+              "score": 46
+            },
+            {
+              "score": 50
+            },
+            {
+              "score": 50
+            }
+          ],
+          "student": {
+            "dob": "2009-08-23",
+            "i18nGender": {
+              "nameKm": "ប្រុស"
+            },
+            "id": "1326ff20-f546-4a81-841f-28cfd95df849",
+            "latin": "HAN TYSENGYOU",
+            "name": "ហាន ទីសេងយូ",
+            "s3ProfileUri": "s3://pks-bucket-prod/uploads/1696394213-ហាន ទីសេងយូ.jpg"
+          }
+        },
+        {
+          "gradeLevelNameKm": "ល្អបង្គួរ",
+          "newGpa": 32.07692307692307,
+          "newRank": 10,
+          "newTotalScore": 417,
+          "scores": [
+            {
+              "score": 85
+            },
+            {
+              "score": 20
+            },
+            {
+              "score": 11
+            },
+            {
+              "score": 21
+            },
+            {
+              "score": 20
+            },
+            {
+              "score": 40
+            },
+            {
+              "score": 25
+            },
+            {
+              "score": 48
+            },
+            {
+              "score": 50
+            },
+            {
+              "score": 50
+            },
+            {
+              "score": 47
+            }
+          ],
+          "student": {
+            "dob": "2010-07-16",
+            "i18nGender": {
+              "nameKm": "ស្រី"
+            },
+            "id": "3a2b17fa-af8e-4a6d-b69a-2250297ef1a4",
+            "latin": "LAHAKLEY VOLEAK",
+            "name": "ឡាហាក់ឡី វល័ក្ខ",
+            "s3ProfileUri": "s3://pks-bucket-prod/uploads/9087fc88-b248-4ca6-a445-4cecaaaecf18-1ddf80e1-7998-4255-bfb9-dbb588354fe9-ឡា ហាក់ឡីវល័ក្ខ ៩A.jpg"
+          }
+        },
+        {
+          "gradeLevelNameKm": "ល្អបង្គួរ",
+          "newGpa": 31.615384615384617,
+          "newRank": 11,
+          "newTotalScore": 411,
+          "scores": [
+            {
+              "score": 55
+            },
+            {
+              "score": 54
+            },
+            {
+              "score": 15
+            },
+            {
+              "score": 24
+            },
+            {
+              "score": 12
+            },
+            {
+              "score": 40
+            },
+            {
+              "score": 25
+            },
+            {
+              "score": 50
+            },
+            {
+              "score": 38
+            },
+            {
+              "score": 50
+            },
+            {
+              "score": 48
+            }
+          ],
+          "student": {
+            "dob": "2010-09-08",
+            "i18nGender": {
+              "nameKm": "ស្រី"
+            },
+            "id": "f143978c-26a0-4ae2-939d-1d1fd00a0d75",
+            "latin": "HENG KIMHEANG",
+            "name": "ហេង គីមហ៊ាង",
+            "s3ProfileUri": "s3://pks-bucket-prod/uploads/1696394214-ហេង គិមហ៊ាង.jpg"
+          }
+        },
+        {
+          "gradeLevelNameKm": "ល្អបង្គួរ",
+          "newGpa": 31.384615384615383,
+          "newRank": 12,
+          "newTotalScore": 408,
+          "scores": [
+            {
+              "score": 80
+            },
+            {
+              "score": 15
+            },
+            {
+              "score": 35
+            },
+            {
+              "score": 16
+            },
+            {
+              "score": 20
+            },
+            {
+              "score": 39
+            },
+            {
+              "score": 30
+            },
+            {
+              "score": 35
+            },
+            {
+              "score": 50
+            },
+            {
+              "score": 45
+            },
+            {
+              "score": 43
+            }
+          ],
+          "student": {
+            "dob": "2010-01-03",
+            "i18nGender": {
+              "nameKm": "ស្រី"
+            },
+            "id": "34dab6f2-a2ba-49fd-8856-97322f7c5ce1",
+            "latin": "RIN SONITA",
+            "name": "រិន សុនីតា",
+            "s3ProfileUri": "s3://pks-bucket-prod/uploads/1696394179-រិន សុនីតា.jpg"
+          }
+        },
+        {
+          "gradeLevelNameKm": "ល្អបង្គួរ",
+          "newGpa": 31.30769230769231,
+          "newRank": 13,
+          "newTotalScore": 407,
+          "scores": [
+            {
+              "score": 75
+            },
+            {
+              "score": 26
+            },
+            {
+              "score": 35
+            },
+            {
+              "score": 41
+            },
+            {
+              "score": 19
+            },
+            {
+              "score": 38
+            },
+            {
+              "score": 35
+            },
+            {
+              "score": 5
+            },
+            {
+              "score": 48
+            },
+            {
+              "score": 40
+            },
+            {
+              "score": 45
+            }
+          ],
+          "student": {
+            "dob": "2011-03-07",
+            "i18nGender": {
+              "nameKm": "ស្រី"
+            },
+            "id": "d0ae5bff-2344-45d7-8962-f54bf42d44ef",
+            "latin": "VANA KIMHORNG",
+            "name": "វណ្ណា គីមហ័ង",
+            "s3ProfileUri": "s3://pks-bucket-prod/uploads/1696394209-វណ្ណា គីមហ័ង.jpg"
+          }
+        },
+        {
+          "gradeLevelNameKm": "ល្អបង្គួរ",
+          "newGpa": 31.153846153846153,
+          "newRank": 14,
+          "newTotalScore": 405,
+          "scores": [
+            {
+              "score": 70
+            },
+            {
+              "score": 64
+            },
+            {
+              "score": 5
+            },
+            {
+              "score": 28
+            },
+            {
+              "score": 33
+            },
+            {
+              "score": 35
+            },
+            {
+              "score": 5
+            },
+            {
+              "score": 30
+            },
+            {
+              "score": 45
+            },
+            {
+              "score": 45
+            },
+            {
+              "score": 45
+            }
+          ],
+          "student": {
+            "dob": "2010-01-01",
+            "i18nGender": {
+              "nameKm": "ប្រុស"
+            },
+            "id": "5253e4b1-a655-4a50-b091-329ddc1c21db",
+            "latin": "NGUON TOLA",
+            "name": "ងួន តុលា",
+            "s3ProfileUri": "s3://pks-bucket-prod/uploads/1696394174-ងួន តុលា.jpg"
+          }
+        },
+        {
+          "gradeLevelNameKm": "ល្អបង្គួរ",
+          "newGpa": 30.538461538461537,
+          "newRank": 15,
+          "newTotalScore": 397,
+          "scores": [
+            {
+              "score": 70
+            },
+            {
+              "score": 20
+            },
+            {
+              "score": 11
+            },
+            {
+              "score": 26
+            },
+            {
+              "score": 28
+            },
+            {
+              "score": 35
+            },
+            {
+              "score": 30
+            },
+            {
+              "score": 40
+            },
+            {
+              "score": 40
+            },
+            {
+              "score": 50
+            },
+            {
+              "score": 47
+            }
+          ],
+          "student": {
+            "dob": "2011-08-02",
+            "i18nGender": {
+              "nameKm": "ស្រី"
+            },
+            "id": "b6bc6ba8-53b6-4400-9d9d-b1af2b50c4f0",
+            "latin": "YEM SOKHANINA",
+            "name": "យ៉ែម សុខានីណា",
+            "s3ProfileUri": "s3://pks-bucket-prod/uploads/1696394178-យ៉ែម សុខានីណា.jpg"
+          }
+        },
+        {
+          "gradeLevelNameKm": "មធ្យម",
+          "newGpa": 28.846153846153843,
+          "newRank": 16,
+          "newTotalScore": 375,
+          "scores": [
+            {
+              "score": 52
+            },
+            {
+              "score": 35
+            },
+            {
+              "score": 23
+            },
+            {
+              "score": 20
+            },
+            {
+              "score": 25
+            },
+            {
+              "score": 38
+            },
+            {
+              "score": 28
+            },
+            {
+              "score": 28
+            },
+            {
+              "score": 44
+            },
+            {
+              "score": 50
+            },
+            {
+              "score": 32
+            }
+          ],
+          "student": {
+            "dob": "2011-06-01",
+            "i18nGender": {
+              "nameKm": "ស្រី"
+            },
+            "id": "bd486747-bbab-43b8-9664-bdd6b8abde52",
+            "latin": "ENG SIVING",
+            "name": "អេង ស៊ីវអ៊ីង",
+            "s3ProfileUri": "s3://pks-bucket-prod/uploads/1696394216-អេង ស៊ីវអ៊ីង.jpg"
+          }
+        },
+        {
+          "gradeLevelNameKm": "មធ្យម",
+          "newGpa": 28.384615384615387,
+          "newRank": 17,
+          "newTotalScore": 369,
+          "scores": [
+            {
+              "score": 45
+            },
+            {
+              "score": 30
+            },
+            {
+              "score": 28
+            },
+            {
+              "score": 39
+            },
+            {
+              "score": 32
+            },
+            {
+              "score": 36
+            },
+            {
+              "score": 35
+            },
+            {
+              "score": 28
+            },
+            {
+              "score": 28
+            },
+            {
+              "score": 30
+            },
+            {
+              "score": 38
+            }
+          ],
+          "student": {
+            "dob": "2009-04-26",
+            "i18nGender": {
+              "nameKm": "ប្រុស"
+            },
+            "id": "58d2ec2a-2790-4561-80e5-56c552947411",
+            "latin": "POV DANATT",
+            "name": "ពៅ ដាណាត់ ",
+            "s3ProfileUri": "s3://pks-bucket-prod/uploads/9d3ddd7f-f5b1-4ec2-95fc-7ace58c0d3a0-bea90c63-90e3-43de-a571-7bd1c6872a16-ពៅ ចាណាត់ 1x1.jpg"
+          }
+        },
+        {
+          "gradeLevelNameKm": "មធ្យម",
+          "newGpa": 27.53846153846154,
+          "newRank": 18,
+          "newTotalScore": 358,
+          "scores": [
+            {
+              "score": 84
+            },
+            {
+              "score": 5
+            },
+            {
+              "score": 11
+            },
+            {
+              "score": 12
+            },
+            {
+              "score": 25
+            },
+            {
+              "score": 38
+            },
+            {
+              "score": 25
+            },
+            {
+              "score": 30
+            },
+            {
+              "score": 43
+            },
+            {
+              "score": 45
+            },
+            {
+              "score": 40
+            }
+          ],
+          "student": {
+            "dob": "2009-11-02",
+            "i18nGender": {
+              "nameKm": "ស្រី"
+            },
+            "id": "68c623ab-23d3-4c16-a4ba-d92a7bcccaea",
+            "latin": "KHERM NAOMI",
+            "name": "ខឹម ណាអូមី",
+            "s3ProfileUri": "s3://pks-bucket-prod/uploads/1696394172-ខឹង ណាអូម៉ី.jpg"
+          }
+        },
+        {
+          "gradeLevelNameKm": "មធ្យម",
+          "newGpa": 27.307692307692307,
+          "newRank": 19,
+          "newTotalScore": 355,
+          "scores": [
+            {
+              "score": 69
+            },
+            {
+              "score": 45
+            },
+            {
+              "score": 11
+            },
+            {
+              "score": 45
+            },
+            {
+              "score": 12
+            },
+            {
+              "score": 38
+            },
+            {
+              "score": 30
+            },
+            {
+              "score": 40
+            },
+            {
+              "score": 35
+            },
+            {
+              "score": 5
+            },
+            {
+              "score": 25
+            }
+          ],
+          "student": {
+            "dob": "2010-11-18",
+            "i18nGender": {
+              "nameKm": "ប្រុស"
+            },
+            "id": "a683058a-8894-4f87-9f84-5c01a44bff96",
+            "latin": "REN SOPHEAREAK",
+            "name": "រ៉េន សុភារក្ស",
+            "s3ProfileUri": "s3://pks-bucket-prod/uploads/1696394208-រ៉េត សុភារក្សា.jpg"
+          }
+        },
+        {
+          "gradeLevelNameKm": "មធ្យម",
+          "newGpa": 27.153846153846157,
+          "newRank": 20,
+          "newTotalScore": 353,
+          "scores": [
+            {
+              "score": 57
+            },
+            {
+              "score": 30
+            },
+            {
+              "score": 11
+            },
+            {
+              "score": 27
+            },
+            {
+              "score": 20
+            },
+            {
+              "score": 37
+            },
+            {
+              "score": 25
+            },
+            {
+              "score": 40
+            },
+            {
+              "score": 26
+            },
+            {
+              "score": 50
+            },
+            {
+              "score": 30
+            }
+          ],
+          "student": {
+            "dob": "2010-08-07",
+            "i18nGender": {
+              "nameKm": "ប្រុស"
+            },
+            "id": "74e9aff3-807a-4dcf-852f-655723af6e29",
+            "latin": "BRAK VATHANA",
+            "name": "ប្រាក់ វឌ្ឍនា",
+            "s3ProfileUri": "s3://pks-bucket-prod/uploads/1696394178-ប្រាក់ វឌ្ឍនា.jpg"
+          }
+        },
+        {
+          "gradeLevelNameKm": "មធ្យម",
+          "newGpa": 26.384615384615383,
+          "newRank": 21,
+          "newTotalScore": 343,
+          "scores": [
+            {
+              "score": 53
+            },
+            {
+              "score": 15
+            },
+            {
+              "score": 10
+            },
+            {
+              "score": 18
+            },
+            {
+              "score": 15
+            },
+            {
+              "score": 37
+            },
+            {
+              "score": 25
+            },
+            {
+              "score": 30
+            },
+            {
+              "score": 46
+            },
+            {
+              "score": 50
+            },
+            {
+              "score": 44
+            }
+          ],
+          "student": {
+            "dob": "2010-01-31",
+            "i18nGender": {
+              "nameKm": "ស្រី"
+            },
+            "id": "0df80ee1-4812-4cf7-ac79-6f5cf5ca36b5",
+            "latin": "HAK SIV ER",
+            "name": "ហាក់ សៀវអ័រ",
+            "s3ProfileUri": "s3://pks-bucket-prod/uploads/dc46b7e9-1b40-4933-b5c3-af8bea841f5b-e3dfca85-2205-4046-b0dd-2a4c90972035-យ៉េង គីមហ៊ួ ១០B.jpg"
+          }
+        },
+        {
+          "gradeLevelNameKm": "មធ្យម",
+          "newGpa": 26.153846153846157,
+          "newRank": 22,
+          "newTotalScore": 340,
+          "scores": [
+            {
+              "score": 70
+            },
+            {
+              "score": 40
+            },
+            {
+              "score": 11
+            },
+            {
+              "score": 5
+            },
+            {
+              "score": 28
+            },
+            {
+              "score": 40
+            },
+            {
+              "score": 40
+            },
+            {
+              "score": 5
+            },
+            {
+              "score": 5
+            },
+            {
+              "score": 50
+            },
+            {
+              "score": 46
+            }
+          ],
+          "student": {
+            "dob": "2009-11-17",
+            "i18nGender": {
+              "nameKm": "ស្រី"
+            },
+            "id": "efde5ceb-93b9-459a-8ddc-a7071368a40b",
+            "latin": "LORN KIMCHHENG",
+            "name": "លន គីមឆេង",
+            "s3ProfileUri": "s3://pks-bucket-prod/uploads/1696394208-លន គីមឆេង.jpg"
+          }
+        },
+        {
+          "gradeLevelNameKm": "មធ្យម",
+          "newGpa": 26.076923076923077,
+          "newRank": 23,
+          "newTotalScore": 339,
+          "scores": [
+            {
+              "score": 55
+            },
+            {
+              "score": 40
+            },
+            {
+              "score": 20
+            },
+            {
+              "score": 15
+            },
+            {
+              "score": 20
+            },
+            {
+              "score": 36
+            },
+            {
+              "score": 18
+            },
+            {
+              "score": 20
+            },
+            {
+              "score": 20
+            },
+            {
+              "score": 50
+            },
+            {
+              "score": 45
+            }
+          ],
+          "student": {
+            "dob": "2011-05-19",
+            "i18nGender": {
+              "nameKm": "ប្រុស"
+            },
+            "id": "62ae2cd3-03da-4130-981a-e1417b526264",
+            "latin": "KHY REAKSASAMBATH",
+            "name": "ឃី រក្សាសម្បត្តិ",
+            "s3ProfileUri": "s3://pks-bucket-prod/uploads/1696394173-ឃី រក្សាសម្បត្តិ.jpg"
+          }
+        },
+        {
+          "gradeLevelNameKm": "មធ្យម",
+          "newGpa": 25.538461538461537,
+          "newRank": 24,
+          "newTotalScore": 332,
+          "scores": [
+            {
+              "score": 53
+            },
+            {
+              "score": 25
+            },
+            {
+              "score": 25
+            },
+            {
+              "score": 27
+            },
+            {
+              "score": 23
+            },
+            {
+              "score": 38
+            },
+            {
+              "score": 20
+            },
+            {
+              "score": 25
+            },
+            {
+              "score": 21
+            },
+            {
+              "score": 35
+            },
+            {
+              "score": 40
+            }
+          ],
+          "student": {
+            "dob": "2010-12-16",
+            "i18nGender": {
+              "nameKm": "ប្រុស"
+            },
+            "id": "4be1f74a-4501-41b7-8cbd-9bd0db1e5fd3",
+            "latin": "UN LAPY",
+            "name": "អ៊ុន​ ឡាពី",
+            "s3ProfileUri": "s3://pks-bucket-prod/uploads/1696394215-អ៊ុន ឡាពី.jpg"
+          }
+        },
+        {
+          "gradeLevelNameKm": "មធ្យម",
+          "newGpa": 25.153846153846153,
+          "newRank": 25,
+          "newTotalScore": 327,
+          "scores": [
+            {
+              "score": 40
+            },
+            {
+              "score": 40
+            },
+            {
+              "score": 25
+            },
+            {
+              "score": 28
+            },
+            {
+              "score": 20
+            },
+            {
+              "score": 37
+            },
+            {
+              "score": 30
+            },
+            {
+              "score": 22
+            },
+            {
+              "score": 22
+            },
+            {
+              "score": 38
+            },
+            {
+              "score": 25
+            }
+          ],
+          "student": {
+            "dob": "2009-03-13",
+            "i18nGender": {
+              "nameKm": "ប្រុស"
+            },
+            "id": "3346ce65-d6d5-40ef-99eb-dbae27254b39",
+            "latin": "EI HONGLENG",
+            "name": "អេ ហុងឡេង",
+            "s3ProfileUri": "s3://pks-bucket-prod/uploads/1696394215-អេ ហុងឡេង.jpg"
+          }
+        },
+        {
+          "gradeLevelNameKm": "ខ្សោយ",
+          "newGpa": 24.153846153846153,
+          "newRank": 26,
+          "newTotalScore": 314,
+          "scores": [
+            {
+              "score": 48
+            },
+            {
+              "score": 30
+            },
+            {
+              "score": 18
+            },
+            {
+              "score": 23
+            },
+            {
+              "score": 30
+            },
+            {
+              "score": 21
+            },
+            {
+              "score": 27
+            },
+            {
+              "score": 28
+            },
+            {
+              "score": 33
+            },
+            {
+              "score": 25
+            },
+            {
+              "score": 31
+            }
+          ],
+          "student": {
+            "dob": "2012-01-30",
+            "i18nGender": {
+              "nameKm": "ប្រុស"
+            },
+            "id": "a79bc87d-6d06-4eef-886b-6fefab3b8fd2",
+            "latin": "SONG TONGTHAI",
+            "name": "សុង តុងថៃ",
+            "s3ProfileUri": "s3://pks-bucket-prod/uploads/1696394211-សុង តុងថៃ.jpg"
+          }
+        },
+        {
+          "gradeLevelNameKm": "ខ្សោយ",
+          "newGpa": 23.923076923076923,
+          "newRank": 27,
+          "newTotalScore": 311,
+          "scores": [
+            {
+              "score": 70
+            },
+            {
+              "score": 35
+            },
+            {
+              "score": 5
+            },
+            {
+              "score": 31
+            },
+            {
+              "score": 10
+            },
+            {
+              "score": 39
+            },
+            {
+              "score": 5
+            },
+            {
+              "score": 35
+            },
+            {
+              "score": 36
+            },
+            {
+              "score": 5
+            },
+            {
+              "score": 40
+            }
+          ],
+          "student": {
+            "dob": "2011-03-28",
+            "i18nGender": {
+              "nameKm": "ប្រុស"
+            },
+            "id": "75d7cf50-bed8-4879-95b6-0b1a872a0147",
+            "latin": "TAING UONGMENG",
+            "name": "តាំង អ៊ួងម៉េង",
+            "s3ProfileUri": "s3://pks-bucket-prod/uploads/1696394177-តាំង អ៊ួងម៉េង.jpg"
+          }
+        },
+        {
+          "gradeLevelNameKm": "ខ្សោយ",
+          "newGpa": 23.46153846153846,
+          "newRank": 28,
+          "newTotalScore": 305,
+          "scores": [
+            {
+              "score": 35
+            },
+            {
+              "score": 20
+            },
+            {
+              "score": 25
+            },
+            {
+              "score": 25
+            },
+            {
+              "score": 30
+            },
+            {
+              "score": 28
+            },
+            {
+              "score": 20
+            },
+            {
+              "score": 25
+            },
+            {
+              "score": 42
+            },
+            {
+              "score": 30
+            },
+            {
+              "score": 25
+            }
+          ],
+          "student": {
+            "dob": "2010-04-10",
+            "i18nGender": {
+              "nameKm": "ប្រុស"
+            },
+            "id": "ea661d76-dae8-4218-bd68-b5f75aab22bf",
+            "latin": "SOMNANG LONG",
+            "name": "សំណាង ឡុង",
+            "s3ProfileUri": "s3://pks-bucket-prod/uploads/1700292002-សំណាង ឡុង (ថ្នាក់ទី៨A) 1x1.jpg"
+          }
+        },
+        {
+          "gradeLevelNameKm": "ខ្សោយ",
+          "newGpa": 22.538461538461537,
+          "newRank": 29,
+          "newTotalScore": 293,
+          "scores": [
+            {
+              "score": 52
+            },
+            {
+              "score": 15
+            },
+            {
+              "score": 18
+            },
+            {
+              "score": 18
+            },
+            {
+              "score": 20
+            },
+            {
+              "score": 40
+            },
+            {
+              "score": 20
+            },
+            {
+              "score": 25
+            },
+            {
+              "score": 20
+            },
+            {
+              "score": 45
+            },
+            {
+              "score": 20
+            }
+          ],
+          "student": {
+            "dob": "2011-05-13",
+            "i18nGender": {
+              "nameKm": "ប្រុស"
+            },
+            "id": "da6298f8-842c-4683-96f6-3ccf0f56f898",
+            "latin": "LIN PONLEU",
+            "name": "លីន ពន្លឺ",
+            "s3ProfileUri": "s3://pks-bucket-prod/uploads/1696394209-លីន ពន្លី.jpg"
+          }
+        },
+        {
+          "gradeLevelNameKm": "ខ្សោយ",
+          "newGpa": 22.46153846153846,
+          "newRank": 30,
+          "newTotalScore": 292,
+          "scores": [
+            {
+              "score": 55
+            },
+            {
+              "score": 25
+            },
+            {
+              "score": 18
+            },
+            {
+              "score": 24
+            },
+            {
+              "score": 12
+            },
+            {
+              "score": 13
+            },
+            {
+              "score": 24
+            },
+            {
+              "score": 31
+            },
+            {
+              "score": 20
+            },
+            {
+              "score": 40
+            },
+            {
+              "score": 30
+            }
+          ],
+          "student": {
+            "dob": "2010-08-24",
+            "i18nGender": {
+              "nameKm": "ប្រុស"
+            },
+            "id": "e74877d1-fd23-49ec-b9d2-b483031ae2d4",
+            "latin": "HEANG VENGHOUT",
+            "name": "ហៀង វែងហួត",
+            "s3ProfileUri": "s3://pks-bucket-prod/uploads/1696394213-ហៀង វែងហួត.jpg"
+          }
+        },
+        {
+          "gradeLevelNameKm": "ខ្សោយ",
+          "newGpa": 21.461538461538463,
+          "newRank": 31,
+          "newTotalScore": 279,
+          "scores": [
+            {
+              "score": 42
+            },
+            {
+              "score": 10
+            },
+            {
+              "score": 10
+            },
+            {
+              "score": 18
+            },
+            {
+              "score": 15
+            },
+            {
+              "score": 37
+            },
+            {
+              "score": 25
+            },
+            {
+              "score": 30
+            },
+            {
+              "score": 32
+            },
+            {
+              "score": 35
+            },
+            {
+              "score": 25
+            }
+          ],
+          "student": {
+            "dob": "2011-01-17",
+            "i18nGender": {
+              "nameKm": "ប្រុស"
+            },
+            "id": "9b08e4ca-5e71-40fe-8114-f89d3ee9fe85",
+            "latin": "CHANG KIMHENG",
+            "name": "ចាំង គីមហេង",
+            "s3ProfileUri": "s3://pks-bucket-prod/uploads/1696394174-ចាំង គីមហេង.jpg"
+          }
+        },
+        {
+          "gradeLevelNameKm": "ខ្សោយ",
+          "newGpa": 19.846153846153847,
+          "newRank": 32,
+          "newTotalScore": 258,
+          "scores": [
+            {
+              "score": 47
+            },
+            {
+              "score": 5
+            },
+            {
+              "score": 11
+            },
+            {
+              "score": 24
+            },
+            {
+              "score": 12
+            },
+            {
+              "score": 38
+            },
+            {
+              "score": 25
+            },
+            {
+              "score": 35
+            },
+            {
+              "score": 21
+            },
+            {
+              "score": 30
+            },
+            {
+              "score": 10
+            }
+          ],
+          "student": {
+            "dob": "2011-06-19",
+            "i18nGender": {
+              "nameKm": "ប្រុស"
+            },
+            "id": "9086affc-1623-4741-8502-bf56dad3d7fe",
+            "latin": "SAREY BOTH",
+            "name": "សារី បុត្ត",
+            "s3ProfileUri": "s3://pks-bucket-prod/uploads/1696394210-សារី បុត្ត.jpg"
+          }
+        },
+        {
+          "gradeLevelNameKm": "ខ្សោយ",
+          "newGpa": 19.230769230769234,
+          "newRank": 33,
+          "newTotalScore": 250,
+          "scores": [
+            {
+              "score": 62
+            },
+            {
+              "score": 15
+            },
+            {
+              "score": 15
+            },
+            {
+              "score": 9
+            },
+            {
+              "score": 11
+            },
+            {
+              "score": 36
+            },
+            {
+              "score": 15
+            },
+            {
+              "score": 30
+            },
+            {
+              "score": 47
+            },
+            {
+              "score": 5
+            },
+            {
+              "score": 5
+            }
+          ],
+          "student": {
+            "dob": "2010-03-06",
+            "i18nGender": {
+              "nameKm": "ប្រុស"
+            },
+            "id": "a9657222-73ba-4e50-b3a3-4f5618289ad7",
+            "latin": "ART LYSING",
+            "name": "អាត លីស៊ីង",
+            "s3ProfileUri": "s3://pks-bucket-prod/uploads/1700288812-អាត ថៃហ្គ័រ (8A).jpg"
+          }
+        },
+        {
+          "gradeLevelNameKm": "ខ្សោយ",
+          "newGpa": 16.846153846153847,
+          "newRank": 34,
+          "newTotalScore": 219,
+          "scores": [
+            {
+              "score": 39
+            },
+            {
+              "score": 10
+            },
+            {
+              "score": 11
+            },
+            {
+              "score": 13
+            },
+            {
+              "score": 5
+            },
+            {
+              "score": 40
+            },
+            {
+              "score": 10
+            },
+            {
+              "score": 10
+            },
+            {
+              "score": 46
+            },
+            {
+              "score": 30
+            },
+            {
+              "score": 5
+            }
+          ],
+          "student": {
+            "dob": "2009-06-21",
+            "i18nGender": {
+              "nameKm": "ស្រី"
+            },
+            "id": "d4268a1b-f564-4b5c-9aeb-6e40411b6f2f",
+            "latin": "HUN SEANGDY",
+            "name": "ហ៊ុន សៀងឌី",
+            "s3ProfileUri": "s3://pks-bucket-prod/uploads/bcd341e3-db9c-4175-899b-7fc057dbbb92-e9be12bd-3664-43fb-8f7d-4900ff275126-ហ៊ុន សៀងឌី 9A 1x1.jpg"
+          }
+        },
+        {
+          "gradeLevelNameKm": "ខ្សោយ",
+          "newGpa": 16.615384615384617,
+          "newRank": 35,
+          "newTotalScore": 216,
+          "scores": [
+            {
+              "score": 53
+            },
+            {
+              "score": 15
+            },
+            {
+              "score": 15
+            },
+            {
+              "score": 25
+            },
+            {
+              "score": 9
+            },
+            {
+              "score": 35
+            },
+            {
+              "score": 25
+            },
+            {
+              "score": 5
+            },
+            {
+              "score": 24
+            },
+            {
+              "score": 5
+            },
+            {
+              "score": 5
+            }
+          ],
+          "student": {
+            "dob": "2009-12-19",
+            "i18nGender": {
+              "nameKm": "ស្រី"
+            },
+            "id": "f6056d3c-37e3-4122-8780-e7cb14b1b619",
+            "latin": "CHUN HENGLY",
+            "name": "ជុន ហេងលី",
+            "s3ProfileUri": "s3://pks-bucket-prod/uploads/1705827082-ជុន ហេងលី 8A 1x1.jpg"
+          }
+        },
+        {
+          "gradeLevelNameKm": "ខ្សោយ",
+          "newGpa": 14.384615384615385,
+          "newRank": 36,
+          "newTotalScore": 187,
+          "scores": [
+            {
+              "score": 52
+            },
+            {
+              "score": 5
+            },
+            {
+              "score": 5
+            },
+            {
+              "score": 5
+            },
+            {
+              "score": 5
+            },
+            {
+              "score": 37
+            },
+            {
+              "score": 10
+            },
+            {
+              "score": 20
+            },
+            {
+              "score": 5
+            },
+            {
+              "score": 5
+            },
+            {
+              "score": 38
+            }
+          ],
+          "student": {
+            "dob": "2010-08-08",
+            "i18nGender": {
+              "nameKm": "ប្រុស"
+            },
+            "id": "a6dd2115-5eb8-49e4-94c7-88d16775c084",
+            "latin": "KIM SEIHA",
+            "name": "គីម សីហា",
+            "s3ProfileUri": "s3://pks-bucket-prod/uploads/1696394172-គីម សីហា.jpg"
+          }
+        },
+        {
+          "gradeLevelNameKm": "មិនចាត់ថ្នាក់",
+          "newGpa": 0,
+          "newRank": 37,
+          "newTotalScore": 0,
+          "scores": [
+            {
+              "score": 0
+            },
+            {
+              "score": 0
+            },
+            {
+              "score": 0
+            },
+            {
+              "score": 0
+            },
+            {
+              "score": 0
+            },
+            {
+              "score": 0
+            },
+            {
+              "score": 0
+            },
+            {
+              "score": 0
+            },
+            {
+              "score": 0
+            },
+            {
+              "score": 0
+            },
+            {
+              "score": 0
+            }
+          ],
+          "student": {
+            "dob": "2008-05-30",
+            "i18nGender": {
+              "nameKm": "ស្រី"
+            },
+            "id": "1a71f580-a684-4a39-bf9c-0867e7012c6b",
+            "latin": "KEO KIMLEANG",
+            "name": "កែវ គឹមលាង",
+            "s3ProfileUri": "s3://pks-bucket-prod/uploads/1696394141-កែវ គីមលាង.jpg"
+          }
+        },
+        {
+          "gradeLevelNameKm": "មិនចាត់ថ្នាក់",
+          "newGpa": 0,
+          "newRank": 37,
+          "newTotalScore": 0,
+          "scores": [
+            {
+              "score": 0
+            },
+            {
+              "score": 0
+            },
+            {
+              "score": 0
+            },
+            {
+              "score": 0
+            },
+            {
+              "score": 0
+            },
+            {
+              "score": 0
+            },
+            {
+              "score": 0
+            },
+            {
+              "score": 0
+            },
+            {
+              "score": 0
+            },
+            {
+              "score": 0
+            },
+            {
+              "score": 0
+            }
+          ],
+          "student": {
+            "dob": "2009-12-27",
+            "i18nGender": {
+              "nameKm": "ប្រុស"
+            },
+            "id": "93e8d0b1-d598-4e95-8aff-9b27317f6dfb",
+            "latin": "RONG CHINGVOR",
+            "name": "រ៉ុង ជីងវ័រ",
+            "s3ProfileUri": "s3://pks-bucket-prod/uploads/1696394207-រ៉ុង ជីងវ័រ.jpg"
+          }
+        },
+        {
+          "gradeLevelNameKm": "មិនចាត់ថ្នាក់",
+          "newGpa": 0,
+          "newRank": 37,
+          "newTotalScore": 0,
+          "scores": [
+            {
+              "score": 0
+            },
+            {
+              "score": 0
+            },
+            {
+              "score": 0
+            },
+            {
+              "score": 0
+            },
+            {
+              "score": 0
+            },
+            {
+              "score": 0
+            },
+            {
+              "score": 0
+            },
+            {
+              "score": 0
+            },
+            {
+              "score": 0
+            },
+            {
+              "score": 0
+            },
+            {
+              "score": 0
+            }
+          ],
+          "student": {
+            "dob": "2009-05-05",
+            "i18nGender": {
+              "nameKm": "ប្រុស"
+            },
+            "id": "90356469-f49d-4510-9184-bfb90cac170a",
+            "latin": "SAMIDI SOKHAVI",
+            "name": "សាមឺឌី សុខាវី",
+            "s3ProfileUri": "s3://pks-bucket-prod/placeholder.png"
+          }
+        }
+      ],
+      "subjectGroupingDetails": [
+        {
+          "subject": {
+            "nameEn": "Khmer",
+            "nameKm": "ភាសាខ្មែរ"
+          }
+        },
+        {
+          "subject": {
+            "nameEn": "Mathematics ",
+            "nameKm": "គណិតវិទ្យា"
+          }
+        },
+        {
+          "subject": {
+            "nameEn": "Physics ",
+            "nameKm": "រូបវិទ្យា"
+          }
+        },
+        {
+          "subject": {
+            "nameEn": "Chemistry ",
+            "nameKm": "គីមីវិទ្យា"
+          }
+        },
+        {
+          "subject": {
+            "nameEn": "Biology ",
+            "nameKm": "ជីវវិទ្យា"
+          }
+        },
+        {
+          "subject": {
+            "nameEn": "Earth Science",
+            "nameKm": "ផែនដីវិទ្យា"
+          }
+        },
+        {
+          "subject": {
+            "nameEn": "Geography ",
+            "nameKm": "ភូមិវិទ្យា"
+          }
+        },
+        {
+          "subject": {
+            "nameEn": "History ",
+            "nameKm": "ប្រវត្តិវិទ្យា"
+          }
+        },
+        {
+          "subject": {
+            "nameEn": "Morality ",
+            "nameKm": "សីលធម៌"
+          }
+        },
+        {
+          "subject": {
+            "nameEn": "English",
+            "nameKm": "ភាសាអង់គ្លេស"
+          }
+        },
+        {
+          "subject": {
+            "nameEn": "HOME EDUCATION",
+            "nameKm": "គេហវិទ្យា"
+          }
+        }
+      ]
+    }
+  ]
+}

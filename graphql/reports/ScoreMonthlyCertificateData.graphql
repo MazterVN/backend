@@ -1,0 +1,52 @@
+query ScoreMonthlyCertificateData(
+    $studyYearId: ID!
+    $serviceDetailIds: [ID!]!
+    $monthsOfYearId: ID!
+    $subjectGroupingId: ID!
+) {
+    scoreMonthlyCertificateData(
+        studyYearId: $studyYearId
+        serviceDetailIds: $serviceDetailIds
+        monthsOfYearId: $monthsOfYearId
+        subjectGroupingId: $subjectGroupingId
+    ) {
+        printAt
+        nameKm
+        nameEn
+        monthsOfYear {
+            nameKm
+            nameEn
+        }
+        studentServiceCount
+        studentServiceFemaleCount
+        studentServices(sort: [{ field: NEW_GPA, order: DESC }]) {
+            id
+            serviceName {
+                kmValue
+                enValue
+            }
+            newTotalScore
+            newGpa
+            newRank
+            gradeLevelNameKm
+            gradeLevelNameEn
+            student {
+                id
+                name
+                latin
+                i18nGender {
+                    nameKm
+                    nameEn
+                }
+                dob
+                s3ProfileUri
+            }
+        }
+    }
+}
+
+# {
+#   "serviceDetailIds": ["ac5c12eb-fe48-46c2-87fe-c3505b525427"],
+#   "monthsOfYearId": "682aa70d-5c64-4d71-90ec-8fd27f24bbb6",
+#   "studyYearId": "ab32b758-e0e0-4cdd-b9ee-3245e9498874"
+# }
