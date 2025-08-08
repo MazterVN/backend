@@ -19,7 +19,7 @@ config :sms, :sandbox, Ecto.Adapters.SQL.Sandbox
 # We don't run a server during test. If one is required,
 # you can enable the server option below.
 config :sms, SmsWeb.Endpoint,
-  http: [ip: {127, 0, 0, 1}, port: 4000],
+  http: [ip: {0, 0, 0, 0}, port: 4000],
   secret_key_base: "/kQSl4NTgYaPrLMuRi+hDZYgEKS0vlTYDgrX6lxJO3nl5F9d54FA37FSH13+fgyF",
   server: true
 
